@@ -103,9 +103,9 @@ const ALBUMS = [
   artist: 'The Beatles',
   title: "Sgt. Pepper's Lonely Hearts Club Band",
   year: 1967,
-  /* esta pagina no trae genero ni duracion */
+  /* esta pagina no trae genero */
   genre: '',
-  length: '',
+  length: '39 min',
   issue: '',
   navLabel: 'Sgt. Pepper',
   photo: 'assets/photos/sgtpepper.jpg',
@@ -517,9 +517,9 @@ const ALBUMS = [
   artist: 'Soda Stereo',
   title: 'Soda Stereo',
   year: 1984,
-  /* la pagina de este disco no trae genero ni duracion */
+  /* la pagina de este disco no trae genero */
   genre: '',
-  length: '',
+  length: '35 min',
   issue: 'N&deg; 08',
   navLabel: 'Soda Stereo',
   photo: 'assets/photos/soda84.jpg',
