@@ -293,7 +293,7 @@
     "disco": "La voz de los '80",
     "anio": 1984,
     "carpeta": "Los Prisioneros/La voz",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "nadapersonal",
@@ -317,7 +317,7 @@
     "disco": "Pateando piedras",
     "anio": 1986,
     "carpeta": "Los Prisioneros/Pateando",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "momentary",
@@ -333,7 +333,7 @@
     "disco": "La cultura de la basura",
     "anio": 1987,
     "carpeta": "Los Prisioneros/La cultura",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "doblevida",
@@ -357,7 +357,7 @@
     "disco": "Corazones",
     "anio": 1990,
     "carpeta": "Los Prisioneros/Corazones",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "dynamo",

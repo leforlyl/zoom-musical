@@ -36,7 +36,7 @@ ANCHO_FONDO = 1600.0
 ANCHO_FOTO = 900.0
 CALIDAD = 85
 
-IMAGENES = ('.jpg', '.jpeg', '.png', '.webp')
+IMAGENES = ('.jpg', '.jpeg', '.png', '.webp', '.avif')
 
 
 def _norm(texto):
@@ -120,6 +120,10 @@ LZ1 = carpeta('Led Zeppelin/Led Zeppelin I (')
 LZ2 = carpeta('Led Zeppelin/Led Zeppelin II (')
 LZ3 = carpeta('Led Zeppelin/Led Zeppelin III (')
 LZ4 = carpeta('Led Zeppelin/Led Zeppelin IV (')
+PRIS1 = carpeta('Los Prisioneros/La Voz')
+PRIS2 = carpeta('Los Prisioneros/Pateando')
+PRIS3 = carpeta('Los Prisioneros/La Cultura')
+PRIS4 = carpeta('Los Prisioneros/Corazones')
 
 # album -> de donde sale cada imagen (rutas relativas a esta carpeta)
 ALBUMES = {
@@ -273,6 +277,29 @@ ALBUMES = {
         'foto': LZ4 + '/led zeppelin iv foto.png',
     },
 
+    'lavozdelos80': {
+        'cover': PRIS1 + '/La voz de los 80 portada.jpg',
+        'fondo': PRIS1 + '/Zoom_Musical_Los_Prisioneros_La_voz_de_los_80_Fondo_Web.jpg',
+        'foto': PRIS1 + '/la voz de los 80 foto.avif',
+    },
+    'pateandopiedras': {
+        'cover': PRIS2 + '/pateando piedras portada.jpeg',
+        'fondo': PRIS2 + '/Zoom_Musical_Los_Prisioneros_Pateando_Piedras_Fondo_Web.jpg',
+        'foto': PRIS2 + '/pateando piedras foto.avif',
+    },
+    'culturabasura': {
+        'cover': PRIS3 + '/la cultura de la basura portada.jpeg',
+        'fondo': PRIS3 + '/Zoom_Musical_Los_Prisioneros_La_cultura_de_la_basura_Fondo_Web.jpg',
+        'foto': PRIS3 + '/la cultura de la basura foto.jpg',
+    },
+    'corazones': {
+        'cover': PRIS4 + '/corazones portada.jpeg',
+        # el archivo del fondo trae un nombre generico (exec-...), no dice
+        # que sea el fondo: se tomo por ser la unica imagen apaisada de 1672x941
+        'fondo': PRIS4 + '/exec-39700563-55c0-4587-a822-1ce3b95df3e8.png',
+        'foto': PRIS4 + '/corazones foto.jpg',
+    },
+
     # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---
     # (fin de maquetas)
 }
@@ -285,6 +312,15 @@ DESTINOS = {
 
 
 def redimensionar(origen, destino, ancho_max):
+    # pymupdf no abre .avif: esos archivos se pasan por Pillow
+    if origen.lower().endswith('.avif'):
+        from PIL import Image
+        im = Image.open(origen).convert('RGB')
+        if im.width > ancho_max:
+            alto = round(im.height * ancho_max / im.width)
+            im = im.resize((int(ancho_max), alto), Image.LANCZOS)
+        im.save(destino, 'JPEG', quality=CALIDAD)
+        return im.width, im.height
     # OJO: p.rect viene en puntos, no en pixeles. Para un png a 96 dpi son
     # tres cuartos del ancho real, asi que calcular la escala contra rect
     # achicaba todo un 25% de mas. La escala se saca del ancho REAL.

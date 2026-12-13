@@ -168,31 +168,27 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## La voz de los '80 (Los Prisioneros, 1984)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## Pateando piedras (Los Prisioneros, 1986)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## La cultura de la basura (Los Prisioneros, 1987)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## Corazones (Los Prisioneros, 1990)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## Los Prisioneros (Los Prisioneros, 2003)
 

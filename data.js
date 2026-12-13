@@ -1105,7 +1105,7 @@ const ALBUMS = [
   cover: 'assets/covers/soda84.jpg'
 },
 
-/* ---------- LA VOZ DE LOS '80 (MAQUETA) */
+/* ---------- LA VOZ DE LOS '80 */
 {
   id: 'lavozdelos80',
   artist: 'Los Prisioneros',
@@ -1115,11 +1115,31 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: "La voz de los '80",
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/lavozdelos80.jpg',
+  photoCaption: 'Los Prisioneros',
+  resena: [
+    "Con La voz de los '80, Los Prisioneros debutaron en 1984 con un pop de sonido austero y letras directas, escritas desde la mirada de jóvenes que veían su país sin adornos. Las canciones hablan de la calle, la televisión, el consumo y la identidad latinoamericana, con una ironía afilada y estribillos que se pegan al primer escucha.",
+    'El álbum fijó el tono del grupo: temas breves, humor ácido y una distancia crítica frente al mundo que los rodeaba. Con el tiempo se convirtió en un clásico del rock en español y en un retrato de su época.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ["La Voz de los '80", ''],
+      ['Brigada de Negro', ''],
+      ['Latinoamérica es un Pueblo al Sur de Estados Unidos', ''],
+      ['Eve-Evelyn', ''],
+      ['Sexo', ''],
+      ['¿Quién mató a Marilyn?', ''],
+      ['Paramar', ''],
+      ['No Necesitamos Banderas', ''],
+      ['Mentalidad Televisiva', ''],
+      ['Nunca Quedas Mal Con Nadie', '']
+    ]}
+  ],
+  picks: [
+    ["La Voz de los '80", 'La canción que da nombre al disco: un retrato rápido y sin rodeos de una generación que quiere hablar con voz propia.'],
+    ['Latinoamérica es un Pueblo al Sur de Estados Unidos', 'Un título que ya es una frase de manifiesto: ironía política y mirada latinoamericana en una canción que se queda en la cabeza.'],
+    ['Sexo', 'Una de las canciones más reconocibles del disco: directa, provocadora y pegajosa.']
+  ],
   cover: 'assets/covers/lavozdelos80.jpg'
 },
 
@@ -1198,7 +1218,7 @@ const ALBUMS = [
   cover: 'assets/covers/signos.jpg'
 },
 
-/* ---------- PATEANDO PIEDRAS (MAQUETA) */
+/* ---------- PATEANDO PIEDRAS */
 {
   id: 'pateandopiedras',
   artist: 'Los Prisioneros',
@@ -1208,11 +1228,31 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Pateando piedras',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/pateandopiedras.jpg',
+  photoCaption: 'Los Prisioneros',
+  resena: [
+    'Pateando piedras (1986) es el segundo disco de Los Prisioneros y el que los consolidó como la voz de toda una generación. Sus canciones miran de frente la desigualdad, la falta de oportunidades y las ganas de salir adelante, con un pop directo y melodías que se aprenden a la primera.',
+    'Entre himnos de estribillo claro, momentos más íntimos y letras de enojo contenido, el álbum se volvió una referencia del rock chileno y latinoamericano. Décadas después sigue siendo un símbolo de su época y de las que vinieron.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Muevan las industrias', ''],
+      ['¿Por qué no se van?', ''],
+      ['El baile de los que sobran', ''],
+      ['Estar solo', ''],
+      ['Exijo ser un héroe', ''],
+      ['Quieren dinero', ''],
+      ['Por favor', ''],
+      ['Por qué los ricos', ''],
+      ['Una mujer que no llame la atención', ''],
+      ['Independencia cultural', '']
+    ]}
+  ],
+  picks: [
+    ['Muevan las industrias', 'Un arranque enérgico que pone al disco en marcha con ritmo y urgencia.'],
+    ['El baile de los que sobran', 'Uno de los himnos más recordados del grupo: la mirada de quienes se sienten fuera de la fiesta, convertida en canción.'],
+    ['Por qué los ricos', 'Una pregunta incómoda hecha sin vueltas, con el tono directo que define al disco.']
+  ],
   cover: 'assets/covers/pateandopiedras.jpg'
 },
 
@@ -1234,7 +1274,7 @@ const ALBUMS = [
   cover: 'assets/covers/momentary.jpg'
 },
 
-/* ---------- LA CULTURA DE LA BASURA (MAQUETA) */
+/* ---------- LA CULTURA DE LA BASURA */
 {
   id: 'culturabasura',
   artist: 'Los Prisioneros',
@@ -1244,11 +1284,35 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'La cultura de la basura',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/culturabasura.jpg',
+  photoCaption: 'Los Prisioneros',
+  resena: [
+    'La cultura de la basura (1987) muestra a Los Prisioneros con una mirada todavía más ácida. El disco observa con humor y rabia el consumo, la televisión y la superficialidad, y lo hace con canciones de estribillo contundente.',
+    'Con catorce temas, alterna himnos directos, piezas más livianas y momentos de ironía. Es un álbum de ritmo ágil y letras que apuntan sin rodeos a la sociedad de su tiempo.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Somos sólo ruido', ''],
+      ['De la cultura de la basura', ''],
+      ['Que no destrocen tu vida', ''],
+      ['Usted y su ambición', ''],
+      ['Cuando te vayas', ''],
+      ['Jugar a la guerra', ''],
+      ['Algo tan moderno', ''],
+      ['Maldito sudaca', ''],
+      ['Lo estamos pasando muy bien', ''],
+      ['Él es mi ídolo', ''],
+      ['El vals', ''],
+      ['Otro día', ''],
+      ['Pa pa pa', ''],
+      ['Poder elegir', '']
+    ]}
+  ],
+  picks: [
+    ['Somos sólo ruido', 'Abre el disco con una declaración de principios: un grupo que se sabe ruido y lo asume con orgullo.'],
+    ['Que no destrocen tu vida', 'Un consejo directo en tono de himno, con un estribillo que se queda en la memoria.'],
+    ['Maldito sudaca', 'Ironía sobre la identidad latinoamericana, dicha sin rodeos.']
+  ],
   cover: 'assets/covers/culturabasura.jpg'
 },
 
@@ -1329,7 +1393,7 @@ const ALBUMS = [
   cover: 'assets/covers/cancionanimal.jpg'
 },
 
-/* ---------- CORAZONES (MAQUETA) */
+/* ---------- CORAZONES */
 {
   id: 'corazones',
   artist: 'Los Prisioneros',
@@ -1339,11 +1403,30 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Corazones',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/corazones.jpg',
+  photoCaption: 'Los Prisioneros',
+  resena: [
+    'Corazones (1990) cambia el tono: Los Prisioneros dejan atrás el enojo de sus primeros discos y se vuelven hacia el amor, el desencuentro y las relaciones íntimas. Producido por Gustavo Santaolalla, el álbum suena más cuidado y reflexivo.',
+    'Abre con "Tren al sur", una de sus canciones más recordadas, y cierra con un vals triste. Entre medio hay baladas y canciones de ritmo más vivo, con letras de corazón expuesto. Marcó un antes y un después para el grupo.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Tren al sur', ''],
+      ['Amiga mía', ''],
+      ['Con suavidad', ''],
+      ['Corazones rojos', ''],
+      ['Cuéntame una historia original', ''],
+      ['Estrechez de corazón', ''],
+      ['Por amarte', ''],
+      ['Noche en la ciudad (fiesta!)', ''],
+      ['Es demasiado triste', '']
+    ]}
+  ],
+  picks: [
+    ['Tren al sur', 'Una de las canciones más recordadas del grupo y el mejor comienzo para un disco más sensible.'],
+    ['Estrechez de corazón', 'La más larga del disco, de clima intenso y emocional.'],
+    ['Es demasiado triste', 'Un vals melancólico que cierra el álbum con aire de despedida.']
+  ],
   cover: 'assets/covers/corazones.jpg'
 },
 

@@ -757,64 +757,75 @@ body[data-theme="coda"]{
   --cover-radius:2px;
 }
 
-/* ---------- TEMA: LA VOZ DE LOS '80 (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LA VOZ DE LOS '80 (calle en blanco y negro, rojo) ---------- */
 body[data-theme="lavozdelos80"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#111111; --bg2:#1c1c1c;
+  --ink:#f4efe6; --ink-dim:#e6e0d3;
+  --paper:#f1ece1; --paper-ink:#171513; --paper-dim:#5f5a50;
+  --accent:#d41f24; --accent2:#f4efe6;
+  /* el rojo del acento se pierde sobre el fondo negro */
+  --ink-accent:#ff6b63;
+  --line:rgba(244,239,230,.24);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Archivo Black', sans-serif;
   --title-style:normal;
   --cover-radius:2px;
+  /* foto en blanco y negro con rasgaduras oscuras y rojas: velo oscuro */
+  --fondo:url('assets/backgrounds/lavozdelos80.jpg');
+  --velo-1:rgba(8,8,8,.66); --velo-2:rgba(8,8,8,.80);
 }
 
-/* ---------- TEMA: PATEANDO PIEDRAS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PATEANDO PIEDRAS (vagon de metro, ocre y naranja) ---------- */
 body[data-theme="pateandopiedras"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#241a10; --bg2:#33241a;
+  --ink:#f8ecd4; --ink-dim:#e8d2a8;
+  --paper:#f5e9cf; --paper-ink:#2a1c10; --paper-dim:#745f45;
+  --accent:#f26a1b; --accent2:#c9a24a;
+  --on-accent:#15100b;
+  --ink-accent:#ff9a4d;
+  --line:rgba(248,236,212,.26);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --font-title:'Archivo Black', sans-serif;
+  --title-style:italic;
   --cover-radius:2px;
+  /* la izquierda es un muro crema muy claro: velo marron fuerte */
+  --fondo:url('assets/backgrounds/pateandopiedras.jpg');
+  --velo-1:rgba(30,18,8,.66); --velo-2:rgba(30,18,8,.82);
 }
 
-/* ---------- TEMA: LA CULTURA DE LA BASURA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LA CULTURA DE LA BASURA (collage pop, violeta y amarillo) ---------- */
 body[data-theme="culturabasura"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1068; --bg2:#3b1a8a;
+  --ink:#fff4d8; --ink-dim:#e0d2ff;
+  --paper:#fdf3da; --paper-ink:#2b0f66; --paper-dim:#6e5a96;
+  --accent:#ffd21f; --accent2:#ff4fa3;
+  --on-accent:#15100b;
+  --line:rgba(255,244,216,.28);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Alfa Slab One', serif;
   --title-style:normal;
   --cover-radius:2px;
+  /* colores a pleno: velo violeta fuerte para que el texto se lea */
+  --fondo:url('assets/backgrounds/culturabasura.jpg');
+  --velo-1:rgba(24,6,62,.62); --velo-2:rgba(24,6,62,.82);
 }
 
-/* ---------- TEMA: CORAZONES (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: CORAZONES (habitacion en tonos gris verdoso, papel claro) ---------- */
 body[data-theme="corazones"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#e6e3da; --bg2:#f1eee6;
+  --ink:#24211c; --ink-dim:#24211c;
+  --paper:#f8f5ee; --paper-ink:#24211c; --paper-dim:#665f53;
+  --accent:#8c3a2b; --accent2:#6f7a6e;
+  --ink-accent:#7a2f21;
+  --line:rgba(36,33,28,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  /* tema claro: el velo tambien va claro; la silla y la mesa oscuras
+     piden bastante cuerpo */
+  --fondo:url('assets/backgrounds/corazones.jpg');
+  --velo-1:rgba(240,236,226,.70); --velo-2:rgba(240,236,226,.80);
 }
 
 /* ---------- TEMA: LOS PRISIONEROS (MAQUETA) ---------- */
@@ -857,6 +868,13 @@ body[data-theme="ledzeppelin3"] .cover{ border-color:rgba(43,36,23,.28); }
 body[data-theme="ledzeppelin3"] .cover-wrap,
 body[data-theme="ledzeppelin3"] .card .cover{ box-shadow:0 14px 34px rgba(43,36,23,.24); }
 body[data-theme="ledzeppelin3"] .block{ box-shadow:0 14px 34px rgba(43,36,23,.18); }
+
+/* corazones: tema claro, grano suave y sombras oscuras */
+body[data-theme="corazones"] #grain{ opacity:.1; mix-blend-mode:multiply; }
+body[data-theme="corazones"] .cover{ border-color:rgba(36,33,28,.28); }
+body[data-theme="corazones"] .cover-wrap,
+body[data-theme="corazones"] .card .cover{ box-shadow:0 14px 34px rgba(36,33,28,.24); }
+body[data-theme="corazones"] .block{ box-shadow:0 14px 34px rgba(36,33,28,.18); }
 
 /* =========================== BASE =========================== */
 html{ scroll-behavior:smooth; }
