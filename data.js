@@ -139,6 +139,108 @@ const ALBUMS = [
   cover: 'assets/covers/sgtpepper.jpg'
 },
 
+/* ------------------------------------------- MAGICAL MYSTERY TOUR */
+{
+  id: 'mmt',
+  artist: 'The Beatles',
+  title: 'Magical Mystery Tour',
+  year: 1967,
+  genre: 'Rock psicodélico',
+  length: '36 min',
+  /* la pagina no trae numero de edicion, trae esta bajada */
+  issue: 'LP Capitol &middot; 11 canciones',
+  navLabel: 'Magical Mystery Tour',
+  photo: 'assets/photos/mmt.jpg',
+  photoCaption: 'The Beatles, 1967',
+  resena: [
+    'Magical Mystery Tour muestra a The Beatles en pleno 1967, cuando el estudio se había convertido en un laboratorio de colores, texturas y posibilidades. Nacido junto a su película para televisión, el LP reúne la banda sonora con cinco canciones de los sencillos de aquel año.',
+    'Entre el humor surrealista, las melodías radiantes y los paisajes sonoros inquietantes, el disco transforma el pop en una excursión imprevisible. Es el retrato vibrante de una banda para la que la imaginación ya no tenía fronteras.'
+  ],
+  tracks: [
+    { side: 'Cara A &middot; Banda sonora', items: [
+      ['Magical Mystery Tour', ''],
+      ['The Fool on the Hill', ''],
+      ['Flying', ''],
+      ['Blue Jay Way', ''],
+      ['Your Mother Should Know', ''],
+      ['I Am the Walrus', '']
+    ]},
+    { side: 'Cara B &middot; Sencillos', start: 7, items: [
+      ['Hello, Goodbye', ''],
+      ['Strawberry Fields Forever', ''],
+      ['Penny Lane', ''],
+      ["Baby, You're a Rich Man", ''],
+      ['All You Need Is Love', '']
+    ]}
+  ],
+  picks: [
+    ['Strawberry Fields Forever', 'Un paisaje onírico de memoria, mellotrón y sonidos que se funden entre sí.'],
+    ['I Am the Walrus', 'El absurdo se vuelve música con una orquestación inquietante y desbordante.'],
+    ['Penny Lane', 'Una miniatura luminosa que convierte lo cotidiano en pop de precisión.']
+  ],
+  cover: 'assets/covers/mmt.jpg'
+},
+
+/* ------------------------------------------------------ WHITE ALBUM */
+{
+  id: 'whitealbum',
+  artist: 'The Beatles',
+  title: 'The Beatles (White Album)',
+  year: 1968,
+  genre: 'Rock &middot; Folk rock &middot; Art rock',
+  length: '93 min',
+  issue: 'N.&ordm; 46 &middot; Octubre 1968',
+  navLabel: 'White Album',
+  photo: 'assets/photos/whitealbum.jpg',
+  photoCaption: 'The Beatles, 1968',
+  resena: [
+    'El "White Album" es a la vez un gesto de despojamiento y una explosión de posibilidades. Tras la psicodelia orquestada de Sgt. Pepper y la aventura colectiva de Magical Mystery Tour, The Beatles vuelven con un disco que renuncia al concepto único y abraza la libertad absoluta: treinta canciones que conviven como un territorio abierto donde cada Beatle explora sus obsesiones, sombras y afinidades.',
+    'El resultado es desigual por diseño, pero inagotable en su riqueza: folk íntimo, rock áspero, sátira, melodía clásica, experimentación y ruido. Es un álbum de tensiones (creativas, personales, estilísticas) que deja ver a la banda en plena ebullición, dividida y todavía extraordinariamente unida por una ambición artística que pocos en la historia del rock han alcanzado.'
+  ],
+  tracks: [
+    { side: 'Disco 1', items: [
+      ['Back in the U.S.S.R.', ''],
+      ['Dear Prudence', ''],
+      ['Glass Onion', ''],
+      ['Ob-La-Di, Ob-La-Da', ''],
+      ['Wild Honey Pie', ''],
+      ['The Continuing Story of Bungalow Bill', ''],
+      ['While My Guitar Gently Weeps', ''],
+      ['Happiness Is a Warm Gun', ''],
+      ['Martha My Dear', ''],
+      ["I'm So Tired", ''],
+      ['Blackbird', ''],
+      ['Piggies', ''],
+      ['Rocky Raccoon', ''],
+      ["Don't Pass Me By", ''],
+      ["Why Don't We Do It in the Road?", '']
+    ]},
+    { side: 'Disco 2', start: 16, items: [
+      ['I Will', ''],
+      ['Julia', ''],
+      ['Birthday', ''],
+      ['Yer Blues', ''],
+      ["Mother Nature's Son", ''],
+      ["Everybody's Got Something to Hide Except Me and My Monkey", ''],
+      ['Sexy Sadie', ''],
+      ['Helter Skelter', ''],
+      ['Long, Long, Long', ''],
+      ['Revolution 1', ''],
+      ['Honey Pie', ''],
+      ['Savoy Truffle', ''],
+      ['Cry Baby Cry', ''],
+      ['Revolution 9', ''],
+      ['Good Night', '']
+    ]}
+  ],
+  picks: [
+    ['While My Guitar Gently Weeps', 'La cumbre espiritual del disco. George Harrison firma una canción de belleza conmovedora, donde la guitarra (con Eric Clapton) se vuelve la voz de una tristeza lúcida y universal.'],
+    ['Happiness Is a Warm Gun', 'Un rompecabezas brillante y perturbador que cambia de forma, ritmo y ánimo con una naturalidad asombrosa. Lennon condensa aquí la ambición y el lado más inquieto del álbum.'],
+    ['Blackbird', 'La prueba de que, en medio del caos, también habita la sencillez perfecta. McCartney entrega una pieza íntima y atemporal, apenas voz y guitarra, que sigue resonando como un mensaje de esperanza.']
+  ],
+  cover: 'assets/covers/whitealbum.jpg'
+},
+
 /* ------------------------------------------------------ ABBEY ROAD */
 {
   id: 'abbeyroad',

@@ -40,6 +40,8 @@ SGT = 'The Beatles/Sgt. Pepper Lonely Hearts Club Band'
 REVOLVER = 'The Beatles/Revolver'
 LETITBE = 'The Beatles/Let It Be'
 HELP = 'The Beatles/Help!'
+WHITE = 'The Beatles/White Album/The Beatles (Disco Blanco)'
+MMT = 'The Beatles/Magical Mistery Tour/Magical Mistery Tour'
 MEDDLE = 'Pink Floyd/Meddle (1971)'
 DARKSIDE = 'Pink Floyd/Dark side of the moon (1973)'
 WYWH = 'Pink Floyd/Wish you were here (1975)'
@@ -60,6 +62,20 @@ ALBUMES = {
         'fondo': SGT + '/Fondo Sgt Pepper.jpeg',
         # de las dos fotos, la 1 es apaisada y entra mejor en la polaroid
         'foto': SGT + '/Sgt pepper foto 1.jpg',
+    },
+    'mmt': {
+        'cover': MMT + '/magical mistery portada.jpeg',
+        'fondo': MMT + '/Fondo Magical Mistery Tour.jpeg',
+        # la foto 2 es la del piano blanco, la misma que usa la revista, y
+        # viene en alta resolucion; la 1 es mas chica (717 px)
+        'foto': MMT + '/magical mistery foto 2.jpg',
+    },
+    'whitealbum': {
+        'cover': WHITE + '/disco blanco portada.jpg',
+        'fondo': WHITE + '/Fondo White Album.jpeg',
+        # la foto 1 es el cuarteto de cuerpo entero, apaisada; la 2 es de
+        # solo 259x392 (Lennon con Yoko), muy chica para la polaroid
+        'foto': WHITE + '/disco blanco foto.jpeg',
     },
     'abbeyroad': {
         'cover': ABBEY + '/Abbey Road portada.jpeg',

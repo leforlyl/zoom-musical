@@ -76,6 +76,40 @@ body[data-theme="sgtpepper"]{
   --velo-1:rgba(42,8,62,.56); --velo-2:rgba(42,8,62,.76);
 }
 
+/* ---------- TEMA: MAGICAL MYSTERY TOUR (psicodelia, turquesa y naranja) ---------- */
+body[data-theme="mmt"]{
+  --bg:#0f3a4a; --bg2:#17566a;
+  --ink:#fff3d6; --ink-dim:#bfe8e4;
+  --paper:#fdf0d0; --paper-ink:#34104a; --paper-dim:#6f5a7a;
+  --accent:#ff9a1f; --accent2:#ff4fa3;
+  --on-accent:#15100b;
+  --line:rgba(255,243,214,.28);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Alfa Slab One', serif;
+  --title-style:normal;
+  --cover-radius:3px;
+  /* fondo muy cargado de color: necesita bastante velo */
+  --fondo:url('assets/backgrounds/mmt.jpg');
+  --velo-1:rgba(8,32,44,.58); --velo-2:rgba(8,32,44,.78);
+}
+
+/* ---------- TEMA: WHITE ALBUM (papel blanco, blanco y negro) ---------- */
+body[data-theme="whitealbum"]{
+  --bg:#ebe8e1; --bg2:#f6f4ef;
+  --ink:#161616; --ink-dim:#2c2a27;
+  --paper:#fbfaf7; --paper-ink:#161616; --paper-dim:#625d55;
+  --accent:#2a2a2a; --accent2:#8c857a;
+  --line:rgba(22,22,22,.24);
+  --font-display:'Archivo Black', sans-serif;
+  --font-title:'Archivo Black', sans-serif;
+  --title-style:normal;
+  --cover-radius:2px;
+  /* tema claro: el velo tambien va claro y bastante cerrado, porque las
+     cuatro caras de la foto son manchas oscuras justo bajo el titulo */
+  --fondo:url('assets/backgrounds/whitealbum.jpg');
+  --velo-1:rgba(244,241,234,.50); --velo-2:rgba(244,241,234,.66);
+}
+
 /* ---------- TEMA: ABBEY ROAD (papel crema, verde oliva) ---------- */
 body[data-theme="abbeyroad"]{
   --bg:#e9e3d2; --bg2:#f4efe2;
@@ -431,6 +465,13 @@ body[data-theme="wall"] .cover{ border-color:rgba(26,26,26,.3); }
 body[data-theme="wall"] .cover-wrap,
 body[data-theme="wall"] .card .cover{ box-shadow:0 14px 34px rgba(26,26,26,.22); }
 body[data-theme="wall"] .block{ box-shadow:0 14px 34px rgba(26,26,26,.16); }
+
+/* white album: tema claro, grano suave y sombras oscuras */
+body[data-theme="whitealbum"] #grain{ opacity:.1; mix-blend-mode:multiply; }
+body[data-theme="whitealbum"] .cover{ border-color:rgba(22,22,22,.28); }
+body[data-theme="whitealbum"] .cover-wrap,
+body[data-theme="whitealbum"] .card .cover{ box-shadow:0 14px 34px rgba(22,22,22,.24); }
+body[data-theme="whitealbum"] .block{ box-shadow:0 14px 34px rgba(22,22,22,.18); }
 
 /* las dos revistas de Soda usan bandas negras para los titulos */
 body[data-theme="soda84"] .h-sec,
