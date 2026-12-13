@@ -1,0 +1,218 @@
+[
+  {
+    "id": "pleasepleaseme",
+    "banda": "The Beatles",
+    "disco": "Please Please Me",
+    "anio": 1963,
+    "carpeta": "The Beatles/Please Please Me",
+    "estado": "maqueta"
+  },
+  {
+    "id": "withthebeatles",
+    "banda": "The Beatles",
+    "disco": "With the Beatles",
+    "anio": 1963,
+    "carpeta": "The Beatles/With the Beatles",
+    "estado": "maqueta"
+  },
+  {
+    "id": "harddaysnight",
+    "banda": "The Beatles",
+    "disco": "A Hard Day's Night",
+    "anio": 1964,
+    "carpeta": "The Beatles/A Hard Day",
+    "estado": "maqueta"
+  },
+  {
+    "id": "beatlesforsale",
+    "banda": "The Beatles",
+    "disco": "Beatles for Sale",
+    "anio": 1964,
+    "carpeta": "The Beatles/Beatles for Sale",
+    "estado": "maqueta"
+  },
+  {
+    "id": "help",
+    "banda": "The Beatles",
+    "disco": "Help!",
+    "anio": 1965,
+    "carpeta": "The Beatles/Help",
+    "estado": "publicado"
+  },
+  {
+    "id": "rubbersoul",
+    "banda": "The Beatles",
+    "disco": "Rubber Soul",
+    "anio": 1965,
+    "carpeta": "The Beatles/Rubber Soul",
+    "estado": "maqueta"
+  },
+  {
+    "id": "revolver",
+    "banda": "The Beatles",
+    "disco": "Revolver",
+    "anio": 1966,
+    "carpeta": "The Beatles/Revolver",
+    "estado": "publicado"
+  },
+  {
+    "id": "sgtpepper",
+    "banda": "The Beatles",
+    "disco": "Sgt. Pepper's Lonely Hearts Club Band",
+    "anio": 1967,
+    "carpeta": "The Beatles/Sgt",
+    "estado": "publicado"
+  },
+  {
+    "id": "mmt",
+    "banda": "The Beatles",
+    "disco": "Magical Mystery Tour",
+    "anio": 1967,
+    "carpeta": "The Beatles/Magical M",
+    "estado": "publicado"
+  },
+  {
+    "id": "whitealbum",
+    "banda": "The Beatles",
+    "disco": "The Beatles (White Album)",
+    "anio": 1968,
+    "carpeta": "The Beatles/White Album",
+    "estado": "publicado"
+  },
+  {
+    "id": "yellowsubmarine",
+    "banda": "The Beatles",
+    "disco": "Yellow Submarine",
+    "anio": 1969,
+    "carpeta": "The Beatles/Yellow Submarine",
+    "estado": "maqueta"
+  },
+  {
+    "id": "abbeyroad",
+    "banda": "The Beatles",
+    "disco": "Abbey Road",
+    "anio": 1969,
+    "carpeta": "The Beatles/Abbey Road",
+    "estado": "publicado"
+  },
+  {
+    "id": "letitbe",
+    "banda": "The Beatles",
+    "disco": "Let It Be",
+    "anio": 1970,
+    "carpeta": "The Beatles/Let It Be",
+    "estado": "publicado"
+  },
+  {
+    "id": "meddle",
+    "banda": "Pink Floyd",
+    "disco": "Meddle",
+    "anio": 1971,
+    "carpeta": "Pink Floyd/Meddle",
+    "estado": "publicado"
+  },
+  {
+    "id": "darkside",
+    "banda": "Pink Floyd",
+    "disco": "The Dark Side of the Moon",
+    "anio": 1973,
+    "carpeta": "Pink Floyd/Dark side",
+    "estado": "publicado"
+  },
+  {
+    "id": "wywh",
+    "banda": "Pink Floyd",
+    "disco": "Wish You Were Here",
+    "anio": 1975,
+    "carpeta": "Pink Floyd/Wish you",
+    "estado": "publicado"
+  },
+  {
+    "id": "songs",
+    "banda": "Stevie Wonder",
+    "disco": "Songs in the Key of Life",
+    "anio": 1976,
+    "carpeta": "Stevie Wonder/Songs",
+    "estado": "publicado"
+  },
+  {
+    "id": "animals",
+    "banda": "Pink Floyd",
+    "disco": "Animals",
+    "anio": 1977,
+    "carpeta": "Pink Floyd/Animals",
+    "estado": "publicado"
+  },
+  {
+    "id": "wall",
+    "banda": "Pink Floyd",
+    "disco": "The Wall",
+    "anio": 1979,
+    "carpeta": "Pink Floyd/The Wall",
+    "estado": "publicado"
+  },
+  {
+    "id": "finalcut",
+    "banda": "Pink Floyd",
+    "disco": "The Final Cut",
+    "anio": 1983,
+    "carpeta": "Pink Floyd/The Final Cut",
+    "estado": "publicado"
+  },
+  {
+    "id": "soda84",
+    "banda": "Soda Stereo",
+    "disco": "Soda Stereo",
+    "anio": 1984,
+    "carpeta": "Soda Stereo/1-",
+    "estado": "publicado"
+  },
+  {
+    "id": "nadapersonal",
+    "banda": "Soda Stereo",
+    "disco": "Nada Personal",
+    "anio": 1985,
+    "carpeta": "Soda Stereo/2-",
+    "estado": "publicado"
+  },
+  {
+    "id": "signos",
+    "banda": "Soda Stereo",
+    "disco": "Signos",
+    "anio": 1986,
+    "carpeta": "Soda Stereo/3-",
+    "estado": "publicado"
+  },
+  {
+    "id": "doblevida",
+    "banda": "Soda Stereo",
+    "disco": "Doble Vida",
+    "anio": 1988,
+    "carpeta": "Soda Stereo/4-",
+    "estado": "publicado"
+  },
+  {
+    "id": "cancionanimal",
+    "banda": "Soda Stereo",
+    "disco": "Canción Animal",
+    "anio": 1990,
+    "carpeta": "Soda Stereo/5-",
+    "estado": "publicado"
+  },
+  {
+    "id": "dynamo",
+    "banda": "Soda Stereo",
+    "disco": "Dynamo",
+    "anio": 1992,
+    "carpeta": "Soda Stereo/6-",
+    "estado": "publicado"
+  },
+  {
+    "id": "suenostereo",
+    "banda": "Soda Stereo",
+    "disco": "Sueño Stereo",
+    "anio": 1995,
+    "carpeta": "Soda Stereo/7-",
+    "estado": "publicado"
+  }
+]

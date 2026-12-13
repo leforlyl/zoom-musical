@@ -14,10 +14,19 @@ mismo por separado.
 
 Si agregan un disco: copien su carpeta al proyecto y sumen una fila
 a la tabla de abajo. Lo que no tenga foto o fondo, se deja sin poner.
+
+Las carpetas se buscan por el comienzo de su nombre (ver carpeta()), asi
+que si cambian un "(1971)" o mueven el disco un nivel mas adentro, no hay
+que corregir rutas. Los nombres de ARCHIVO de cada fila si van completos.
+
+Tambien se puede preparar solo algunos discos:
+    python build_assets.py revolver help
 """
 
 import os
 import shutil
+import sys
+import unicodedata
 
 import pymupdf
 
@@ -27,28 +36,86 @@ ANCHO_FONDO = 1600.0
 ANCHO_FOTO = 900.0
 CALIDAD = 85
 
+IMAGENES = ('.jpg', '.jpeg', '.png', '.webp')
+
+
+def _norm(texto):
+    """minusculas y sin tildes, para comparar nombres de carpeta"""
+    t = unicodedata.normalize('NFKD', texto)
+    return ''.join(c for c in t if not unicodedata.combining(c)).lower()
+
+
+def _paso(base, nombre):
+    """Subcarpeta de `base` que se llama `nombre`, o que empieza con el.
+    Devuelve None si no hay ninguna. Si hay varias que empiezan igual,
+    corta con un error que las nombra (no adivina)."""
+    try:
+        hijas = [d for d in os.listdir(base)
+                 if os.path.isdir(os.path.join(base, d))]
+    except OSError:
+        return None
+    if nombre in hijas:
+        return nombre
+    n = _norm(nombre)
+    cand = [d for d in hijas if _norm(d) == n]
+    if not cand:
+        cand = [d for d in hijas if _norm(d).startswith(n)]
+    if len(cand) > 1:
+        raise ValueError('"%s" es ambiguo en %s: %s' % (
+            nombre, os.path.relpath(base, RAIZ), ', '.join(sorted(cand))))
+    return cand[0] if cand else None
+
+
+def carpeta(ruta):
+    """Resuelve una ruta relativa a esta carpeta, buscando cada tramo por
+    el comienzo de su nombre. Ej: carpeta('Pink Floyd/Meddle') encuentra
+    'Pink Floyd/Meddle (1971)'. Si la carpeta resultante no tiene archivos
+    y solo contiene otra carpeta, baja a ella (asi 'White Album' llega a
+    'White Album/The Beatles (Disco Blanco)'). Si no la encuentra,
+    devuelve la ruta tal cual y el disco sale como FALTA al correr."""
+    actual = RAIZ
+    partes = []
+    for tramo in ruta.replace('\\', '/').split('/'):
+        if not tramo:
+            continue
+        hallado = _paso(actual, tramo)
+        if hallado is None:
+            return ruta
+        actual = os.path.join(actual, hallado)
+        partes.append(hallado)
+    while True:
+        contenido = os.listdir(actual)
+        carpetas = [c for c in contenido if os.path.isdir(os.path.join(actual, c))]
+        if len(carpetas) == 1 and len(contenido) == 1:
+            actual = os.path.join(actual, carpetas[0])
+            partes.append(carpetas[0])
+        else:
+            break
+    return '/'.join(partes)
+
+
 # una carpeta por disco, agrupadas por banda
-SODA84 = 'Soda Stereo/1- Soda Stereo (1984)'
-NADA = 'Soda Stereo/2- Nada Personal (1985)'
-SIGNOS = 'Soda Stereo/3- Signos (1986)'
-DOBLEVIDA = 'Soda Stereo/4- Doble Vida (1988)'
-CANCION = 'Soda Stereo/5- Cancion Animal (1990)'
-DYNAMO = 'Soda Stereo/6- Dynamo (1992)'
-SUENOSTEREO = 'Soda Stereo/7- Sueño Stereo (1995)'
-ABBEY = 'The Beatles/Abbey Road'
-SGT = 'The Beatles/Sgt. Pepper Lonely Hearts Club Band'
-REVOLVER = 'The Beatles/Revolver'
-LETITBE = 'The Beatles/Let It Be'
-HELP = 'The Beatles/Help!'
-WHITE = 'The Beatles/White Album/The Beatles (Disco Blanco)'
-MMT = 'The Beatles/Magical Mistery Tour/Magical Mistery Tour'
-MEDDLE = 'Pink Floyd/Meddle (1971)'
-DARKSIDE = 'Pink Floyd/Dark side of the moon (1973)'
-WYWH = 'Pink Floyd/Wish you were here (1975)'
-ANIMALS = 'Pink Floyd/Animals (1977)'
-WALL = 'Pink Floyd/The Wall (1979)'
-FINALCUT = 'Pink Floyd/The Final Cut (1983)'
-SONGS = 'Stevie Wonder/Songs in the key of life'
+SODA84 = carpeta('Soda Stereo/1-')
+NADA = carpeta('Soda Stereo/2-')
+SIGNOS = carpeta('Soda Stereo/3-')
+DOBLEVIDA = carpeta('Soda Stereo/4-')
+CANCION = carpeta('Soda Stereo/5-')
+DYNAMO = carpeta('Soda Stereo/6-')
+SUENOSTEREO = carpeta('Soda Stereo/7-')
+ABBEY = carpeta('The Beatles/Abbey Road')
+SGT = carpeta('The Beatles/Sgt')
+REVOLVER = carpeta('The Beatles/Revolver')
+LETITBE = carpeta('The Beatles/Let It Be')
+HELP = carpeta('The Beatles/Help')
+WHITE = carpeta('The Beatles/White Album')
+MMT = carpeta('The Beatles/Magical M')
+MEDDLE = carpeta('Pink Floyd/Meddle')
+DARKSIDE = carpeta('Pink Floyd/Dark side')
+WYWH = carpeta('Pink Floyd/Wish you')
+ANIMALS = carpeta('Pink Floyd/Animals')
+WALL = carpeta('Pink Floyd/The Wall')
+FINALCUT = carpeta('Pink Floyd/The Final Cut')
+SONGS = carpeta('Stevie Wonder/Songs')
 
 # album -> de donde sale cada imagen (rutas relativas a esta carpeta)
 ALBUMES = {
@@ -178,6 +245,9 @@ ALBUMES = {
         # en alta resolucion; entra mejor en la polaroid que la 1 y la 2
         'foto': SUENOSTEREO + '/sueño stereo foto 3.jpg',
     },
+
+    # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---
+    # (fin de maquetas)
 }
 
 DESTINOS = {
@@ -205,7 +275,12 @@ def main():
     for carpeta, _ in DESTINOS.values():
         os.makedirs(os.path.join(RAIZ, 'assets', carpeta), exist_ok=True)
 
-    for album in sorted(ALBUMES):
+    pedidos = sys.argv[1:]
+    desconocidos = [a for a in pedidos if a not in ALBUMES]
+    if desconocidos:
+        sys.exit('No hay fila para: ' + ', '.join(desconocidos))
+
+    for album in sorted(pedidos or ALBUMES):
         for tipo, origen_rel in sorted(ALBUMES[album].items()):
             carpeta, ancho = DESTINOS[tipo]
             origen = os.path.join(RAIZ, origen_rel.replace('/', os.sep))
