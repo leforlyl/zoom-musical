@@ -609,64 +609,77 @@ body[data-theme="endlessriver"]{
   --cover-radius:2px;
 }
 
-/* ---------- TEMA: LED ZEPPELIN (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LED ZEPPELIN (dirigible, negro y naranja) ---------- */
 body[data-theme="ledzeppelin1"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#0a0908; --bg2:#15110e;
+  --ink:#f4e8d0; --ink-dim:#c9b99c;
+  --paper:#f1e6cf; --paper-ink:#17110c; --paper-dim:#5f5444;
+  --accent:#e8601c; --accent2:#c9b99c;
+  --on-accent:#15100b;
+  --ink-accent:#f08a4b;
+  --line:rgba(244,232,208,.22);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Archivo Black', sans-serif;
   --title-style:normal;
   --cover-radius:2px;
+  /* la mitad izquierda de la foto ya es casi negra y la derecha trae
+     nubes claras: el velo es parejo y bastante cerrado */
+  --fondo:url('assets/backgrounds/ledzeppelin1.jpg');
+  --velo-1:rgba(8,6,5,.50); --velo-2:rgba(8,6,5,.72);
 }
 
-/* ---------- TEMA: LED ZEPPELIN II (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LED ZEPPELIN II (sepia, amplificadores y nubes) ---------- */
 body[data-theme="ledzeppelin2"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#3a1a0b; --bg2:#52260f;
+  --ink:#fbe9c8; --ink-dim:#f1d7ab;
+  --paper:#f7e8cb; --paper-ink:#3a1c0c; --paper-dim:#7a5a3c;
+  --accent:#f2a431; --accent2:#c8561c;
+  --on-accent:#15100b;
+  --line:rgba(251,233,200,.26);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Alfa Slab One', serif;
   --title-style:normal;
   --cover-radius:2px;
+  /* nubes casi blancas a la derecha: necesitan un velo marron fuerte */
+  --fondo:url('assets/backgrounds/ledzeppelin2.jpg');
+  --velo-1:rgba(46,20,8,.68); --velo-2:rgba(46,20,8,.82);
 }
 
-/* ---------- TEMA: LED ZEPPELIN III (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LED ZEPPELIN III (collage folk, papel claro) ---------- */
 body[data-theme="ledzeppelin3"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#efe6cf; --bg2:#f7f0de;
+  --ink:#2b2417; --ink-dim:#2b2417;
+  --paper:#fbf5e4; --paper-ink:#2b2417; --paper-dim:#6c6048;
+  --accent:#5d6b2a; --accent2:#8a3a2c;
+  --ink-accent:#3f4a18;
+  --line:rgba(43,36,23,.24);
+  --font-display:'Abril Fatface', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  /* tema claro: el velo tambien va claro, mas cargado a la izquierda
+     donde estan las mariposas y la rueda de imagenes */
+  --velo-dir:90deg;
+  --fondo:url('assets/backgrounds/ledzeppelin3.jpg');
+  --velo-1:rgba(246,238,218,.84); --velo-2:rgba(246,238,218,.56);
 }
 
-/* ---------- TEMA: LED ZEPPELIN IV (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: LED ZEPPELIN IV (pared descascarada, farol y camino) ---------- */
 body[data-theme="ledzeppelin4"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a2418; --bg2:#3a3122;
+  --ink:#f3e9d3; --ink-dim:#d3c3a2;
+  --paper:#ece2cb; --paper-ink:#2a2418; --paper-dim:#6e6249;
+  --accent:#d98f2e; --accent2:#7d8a4a;
+  --on-accent:#15100b;
+  --ink-accent:#efb25d;
+  --line:rgba(243,233,211,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  /* la pared de la izquierda es muy clara: velo oscuro y parejo */
+  --fondo:url('assets/backgrounds/ledzeppelin4.jpg');
+  --velo-1:rgba(20,16,10,.62); --velo-2:rgba(20,16,10,.80);
 }
 
 /* ---------- TEMA: HOUSES OF THE HOLY (MAQUETA) ---------- */
@@ -833,6 +846,17 @@ body[data-theme="manzana"]{
   --title-style:normal;
   --cover-radius:2px;
 }
+
+/* led zeppelin: la unica foto del 1 es vertical, se recorta desde arriba
+   para que el recuadro no corte las caras */
+body[data-theme="ledzeppelin1"] .photo-slot img{ object-position:center 8%; }
+
+/* led zeppelin III: tema claro, grano suave y sombras oscuras */
+body[data-theme="ledzeppelin3"] #grain{ opacity:.1; mix-blend-mode:multiply; }
+body[data-theme="ledzeppelin3"] .cover{ border-color:rgba(43,36,23,.28); }
+body[data-theme="ledzeppelin3"] .cover-wrap,
+body[data-theme="ledzeppelin3"] .card .cover{ box-shadow:0 14px 34px rgba(43,36,23,.24); }
+body[data-theme="ledzeppelin3"] .block{ box-shadow:0 14px 34px rgba(43,36,23,.18); }
 
 /* =========================== BASE =========================== */
 html{ scroll-behavior:smooth; }

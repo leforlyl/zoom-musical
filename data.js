@@ -466,7 +466,7 @@ const ALBUMS = [
   cover: 'assets/covers/ummagumma.jpg'
 },
 
-/* ---------- LED ZEPPELIN (MAQUETA) */
+/* ---------- LED ZEPPELIN */
 {
   id: 'ledzeppelin1',
   artist: 'Led Zeppelin',
@@ -475,16 +475,35 @@ const ALBUMS = [
   genre: '',
   length: '',
   issue: '',
-  navLabel: 'Led Zeppelin',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  navLabel: 'Led Zeppelin I',
+  photo: 'assets/photos/ledzeppelin1.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'El debut de Led Zeppelin llegó en 1969 como una declaración de principios: el blues de raíz llevado a un volumen y una intensidad que hasta entonces no se escuchaban. La guitarra y la producción de Jimmy Page marcan el rumbo, la voz de Robert Plant se mueve entre el susurro y el grito, y la base de John Paul Jones y John Bonham le da al disco un peso que parece venir de otro lugar.',
+    'Entre canciones eléctricas de ataque directo, momentos de calma casi folk y largas improvisaciones que dejan respirar a la banda, el álbum muestra un grupo que ya sabe lo que quiere ser. Es el punto de partida de una de las carreras más influyentes del rock, con el dirigible de la portada como emblema.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Good Times Bad Times', ''],
+      ["Babe I'm Gonna Leave You", ''],
+      ['You Shook Me', ''],
+      ['Dazed and Confused', ''],
+      ['Your Time Is Gonna Come', ''],
+      ['Black Mountain Side', ''],
+      ['Communication Breakdown', ''],
+      ["I Can't Quit You Baby", ''],
+      ['How Many More Times', '']
+    ]}
+  ],
+  picks: [
+    ['Good Times Bad Times', 'Un arranque seco y contundente: el riff y la batería de Bonham anuncian de entrada de qué está hecho el grupo.'],
+    ["Babe I'm Gonna Leave You", 'Pasa de la guitarra acústica delicada al estallido eléctrico, y muestra el contraste que sostiene todo el disco.'],
+    ['Dazed and Confused', 'Un blues oscuro y tenso que se estira y se transforma, con el arco de violín de Page como sello.']
+  ],
   cover: 'assets/covers/ledzeppelin1.jpg'
 },
 
-/* ---------- LED ZEPPELIN II (MAQUETA) */
+/* ---------- LED ZEPPELIN II */
 {
   id: 'ledzeppelin2',
   artist: 'Led Zeppelin',
@@ -494,11 +513,30 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Led Zeppelin II',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/ledzeppelin2.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'Led Zeppelin II salió el mismo año que el debut y lleva su fórmula todavía más lejos: riffs más pesados, una banda más ajustada y un sonido que se siente hecho para el escenario. Gestado entre giras, el disco captura la energía de un grupo en pleno ascenso y le da forma a lo que después se llamaría hard rock.',
+    'Hay cambios de dinámica, solos de guitarra de gran personalidad, un bajo y una batería que empujan sin descanso y una voz que se atreve con todo. Es un álbum directo y potente, con canciones que siguen marcando la pauta de cómo debe sonar una guitarra eléctrica.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Whole Lotta Love', ''],
+      ['What Is and What Should Never Be', ''],
+      ['The Lemon Song', ''],
+      ['Thank You', ''],
+      ['Heartbreaker', ''],
+      ["Living Loving Maid (She's Just a Woman)", ''],
+      ['Ramble On', ''],
+      ['Moby Dick', ''],
+      ['Bring It On Home', '']
+    ]}
+  ],
+  picks: [
+    ['Whole Lotta Love', 'Un riff que se volvió emblema del rock, con un tramo central psicodélico que rompe todas las reglas de una canción de radio.'],
+    ['Heartbreaker', 'Guitarra en primer plano, con un solo sin acompañamiento que se ganó su lugar propio en la historia del instrumento.'],
+    ['Ramble On', 'Folk y rock se mezclan en una canción de ritmo ligero y melodía memorable, con un bajo que no se detiene.']
+  ],
   cover: 'assets/covers/ledzeppelin2.jpg'
 },
 
@@ -561,7 +599,7 @@ const ALBUMS = [
   cover: 'assets/covers/atomheart.jpg'
 },
 
-/* ---------- LED ZEPPELIN III (MAQUETA) */
+/* ---------- LED ZEPPELIN III */
 {
   id: 'ledzeppelin3',
   artist: 'Led Zeppelin',
@@ -571,11 +609,31 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Led Zeppelin III',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/ledzeppelin3.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'Con Led Zeppelin III la banda sorprendió al girar hacia lo acústico. Tras una temporada de retiro en el campo, en una cabaña de Gales, el grupo cambió parte de la electricidad por guitarras acústicas, mandolinas y banjos, sin perder la fuerza que lo definía.',
+    'El resultado es un disco más variado y más íntimo: arranca con un grito de batalla, se detiene en baladas y piezas de aire folk, y vuelve al blues pesado cuando hace falta. Mostró que el grupo podía ser contundente sin subir el volumen, y abrió el camino hacia su obra más ambiciosa.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Immigrant Song', ''],
+      ['Friends', ''],
+      ['Celebration Day', ''],
+      ["Since I've Been Loving You", ''],
+      ['Out on the Tiles', ''],
+      ['Gallows Pole', ''],
+      ['Tangerine', ''],
+      ["That's the Way", ''],
+      ['Bron-Y-Aur Stomp', ''],
+      ['Hats Off to (Roy) Harper', '']
+    ]}
+  ],
+  picks: [
+    ['Immigrant Song', 'Un comienzo feroz y ritual, con un grito inicial y un riff que avanza como una marcha.'],
+    ["Since I've Been Loving You", 'Un blues lento y largo, donde la voz y la guitarra se entregan por completo a la emoción.'],
+    ['Gallows Pole', 'Un viejo tema tradicional que crece compás a compás, de la guitarra acústica solitaria a un final desbordante.']
+  ],
   cover: 'assets/covers/ledzeppelin3.jpg'
 },
 
@@ -613,7 +671,7 @@ const ALBUMS = [
   cover: 'assets/covers/meddle.jpg'
 },
 
-/* ---------- LED ZEPPELIN IV (MAQUETA) */
+/* ---------- LED ZEPPELIN IV */
 {
   id: 'ledzeppelin4',
   artist: 'Led Zeppelin',
@@ -623,11 +681,29 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: 'Led Zeppelin IV',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/ledzeppelin4.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'El cuarto disco de Led Zeppelin no lleva título ni el nombre de la banda en la carátula: cada integrante eligió un símbolo propio, y la música tuvo que hablar sola. Es el álbum donde todas las facetas del grupo (el rock pesado, el folk, el blues y un aire casi mítico) conviven en un equilibrio difícil de repetir.',
+    'Del golpe seco de la batería de Bonham a la suavidad de las guitarras acústicas, el disco pasa de la furia a la contemplación sin perder unidad. Contiene algunas de las canciones más conocidas del grupo, y suele figurar entre los discos de rock más queridos y citados de todos los tiempos.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Black Dog', ''],
+      ['Rock and Roll', ''],
+      ['The Battle of Evermore', ''],
+      ['Stairway to Heaven', ''],
+      ['Misty Mountain Hop', ''],
+      ['Four Sticks', ''],
+      ['Going to California', ''],
+      ['When the Levee Breaks', '']
+    ]}
+  ],
+  picks: [
+    ['Black Dog', 'Un riff retorcido que juega al diálogo entre la voz a capela y la banda, con un ritmo que no da tregua.'],
+    ['Stairway to Heaven', 'Una pieza que empieza como una balada acústica y crece por etapas hasta un cierre eléctrico, la más célebre del grupo.'],
+    ['When the Levee Breaks', 'Un ritmo de batería enorme y una atmósfera densa y hundida: cierra el disco con una sensación de inmensidad.']
+  ],
   cover: 'assets/covers/ledzeppelin4.jpg'
 },
 

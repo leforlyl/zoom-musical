@@ -116,6 +116,10 @@ ANIMALS = carpeta('Pink Floyd/Animals')
 WALL = carpeta('Pink Floyd/The Wall')
 FINALCUT = carpeta('Pink Floyd/The Final Cut')
 SONGS = carpeta('Stevie Wonder/Songs')
+LZ1 = carpeta('Led Zeppelin/Led Zeppelin I (')
+LZ2 = carpeta('Led Zeppelin/Led Zeppelin II (')
+LZ3 = carpeta('Led Zeppelin/Led Zeppelin III (')
+LZ4 = carpeta('Led Zeppelin/Led Zeppelin IV (')
 
 # album -> de donde sale cada imagen (rutas relativas a esta carpeta)
 ALBUMES = {
@@ -244,6 +248,29 @@ ALBUMES = {
         # la foto 3 es la de la sesion con el revolver gigante, apaisada y
         # en alta resolucion; entra mejor en la polaroid que la 1 y la 2
         'foto': SUENOSTEREO + '/sueño stereo foto 3.jpg',
+    },
+
+    'ledzeppelin1': {
+        'cover': LZ1 + '/led zeppelin I portada.jpg',
+        'fondo': LZ1 + '/Led Zeppelin I fondo.png',
+        # unica foto: es vertical (1280x1580), el recuadro la recorta desde
+        # arriba para no cortar las caras (ver styles.css)
+        'foto': LZ1 + '/Led zeppelin I foto.jpg',
+    },
+    'ledzeppelin2': {
+        'cover': LZ2 + '/led zeppelin II portada.jpeg',
+        'fondo': LZ2 + '/Led Zeppelin II fondo.png',
+        'foto': LZ2 + '/led zeppelin II foto.jpg',
+    },
+    'ledzeppelin3': {
+        'cover': LZ3 + '/led zeppelin III portada.jpeg',
+        'fondo': LZ3 + '/Led Zeppelin III fondo.png',
+        'foto': LZ3 + '/Led zeppelin III foto.jpg',
+    },
+    'ledzeppelin4': {
+        'cover': LZ4 + '/led zeppelin iv portada.jpg',
+        'fondo': LZ4 + '/Led Zeppelin IV fondo.png',
+        'foto': LZ4 + '/led zeppelin iv foto.png',
     },
 
     # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---

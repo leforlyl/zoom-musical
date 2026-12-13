@@ -132,16 +132,16 @@
     "banda": "Led Zeppelin",
     "disco": "Led Zeppelin",
     "anio": 1969,
-    "carpeta": "Led Zeppelin/Led Zeppelin",
-    "estado": "maqueta"
+    "carpeta": "Led Zeppelin/Led Zeppelin I (",
+    "estado": "publicado"
   },
   {
     "id": "ledzeppelin2",
     "banda": "Led Zeppelin",
     "disco": "Led Zeppelin II",
     "anio": 1969,
-    "carpeta": "Led Zeppelin/Led Zeppelin II",
-    "estado": "maqueta"
+    "carpeta": "Led Zeppelin/Led Zeppelin II (",
+    "estado": "publicado"
   },
   {
     "id": "letitbe",
@@ -164,8 +164,8 @@
     "banda": "Led Zeppelin",
     "disco": "Led Zeppelin III",
     "anio": 1970,
-    "carpeta": "Led Zeppelin/Led Zeppelin III",
-    "estado": "maqueta"
+    "carpeta": "Led Zeppelin/Led Zeppelin III (",
+    "estado": "publicado"
   },
   {
     "id": "meddle",
@@ -180,8 +180,8 @@
     "banda": "Led Zeppelin",
     "disco": "Led Zeppelin IV",
     "anio": 1971,
-    "carpeta": "Led Zeppelin/Led Zeppelin IV",
-    "estado": "maqueta"
+    "carpeta": "Led Zeppelin/Led Zeppelin IV (",
+    "estado": "publicado"
   },
   {
     "id": "obscured",

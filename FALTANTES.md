@@ -109,31 +109,27 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Led Zeppelin (Led Zeppelin, 1969)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
+- Duraciones de cada cancion
 
 ## Led Zeppelin II (Led Zeppelin, 1969)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
+- Duraciones de cada cancion
 
 ## Led Zeppelin III (Led Zeppelin, 1970)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
+- Duraciones de cada cancion
 
 ## Led Zeppelin IV (Led Zeppelin, 1971)
 
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
+- Duraciones de cada cancion
 
 ## Houses of the Holy (Led Zeppelin, 1973)
 
