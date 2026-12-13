@@ -12,6 +12,78 @@
 
 const ALBUMS = [
 
+/* ---------- PLEASE PLEASE ME (MAQUETA) */
+{
+  id: 'pleasepleaseme',
+  artist: 'The Beatles',
+  title: 'Please Please Me',
+  year: 1963,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Please Please Me',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/pleasepleaseme.jpg'
+},
+
+/* ---------- WITH THE BEATLES (MAQUETA) */
+{
+  id: 'withthebeatles',
+  artist: 'The Beatles',
+  title: 'With the Beatles',
+  year: 1963,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'With the Beatles',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/withthebeatles.jpg'
+},
+
+/* ---------- A HARD DAY'S NIGHT (MAQUETA) */
+{
+  id: 'harddaysnight',
+  artist: 'The Beatles',
+  title: "A Hard Day's Night",
+  year: 1964,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: "A Hard Day's Night",
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/harddaysnight.jpg'
+},
+
+/* ---------- BEATLES FOR SALE (MAQUETA) */
+{
+  id: 'beatlesforsale',
+  artist: 'The Beatles',
+  title: 'Beatles for Sale',
+  year: 1964,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Beatles for Sale',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/beatlesforsale.jpg'
+},
+
 /* ------------------------------------------------------------ HELP! */
 {
   id: 'help',
@@ -52,6 +124,24 @@ const ALBUMS = [
     ['Yesterday', 'Una de las melodías más perfectas jamás escritas: simple, emotiva y ya un clásico universal.']
   ],
   cover: 'assets/covers/help.jpg'
+},
+
+/* ---------- RUBBER SOUL (MAQUETA) */
+{
+  id: 'rubbersoul',
+  artist: 'The Beatles',
+  title: 'Rubber Soul',
+  year: 1965,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Rubber Soul',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/rubbersoul.jpg'
 },
 
 /* -------------------------------------------------------- REVOLVER */
@@ -239,6 +329,24 @@ const ALBUMS = [
     ['Blackbird', 'La prueba de que, en medio del caos, también habita la sencillez perfecta. McCartney entrega una pieza íntima y atemporal, apenas voz y guitarra, que sigue resonando como un mensaje de esperanza.']
   ],
   cover: 'assets/covers/whitealbum.jpg'
+},
+
+/* ---------- YELLOW SUBMARINE (MAQUETA) */
+{
+  id: 'yellowsubmarine',
+  artist: 'The Beatles',
+  title: 'Yellow Submarine',
+  year: 1969,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Yellow Submarine',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/yellowsubmarine.jpg'
 },
 
 /* ------------------------------------------------------ ABBEY ROAD */
