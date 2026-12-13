@@ -15,14 +15,14 @@ Armar la MAQUETA de cada disco: contenido cargado, sin diseño. El diseño se ag
 
 ## Herramientas (ya existen, úsalas)
 
-- `discos.json`: lista de todos los discos en orden, con `id`, `banda`, `disco`, `anio`, `carpeta` y `estado` (pendiente, maqueta, con-diseno, publicado). Si un disco de la lista no está, agrégalo en su lugar cronológico con estado `pendiente` (la `carpeta` se escribe como ruta relativa, el último tramo basta con su comienzo).
-- `python maqueta.py <comando>`: partes mecánicas. Comandos: `estado`, `buscar <id>`, `marcar <id> <estado>`, `portada <id> <archivo>`, `tema <id> [#acento]`, `datos <id> <archivo.js>`, `faltantes <id> "texto" ...`. Ejecútalo sin argumentos para ver el detalle.
+- `discos.json`: lista de todos los discos en orden, con `id`, `banda`, `disco`, `anio`, `carpeta` y `estado` (pendiente, maqueta, con-diseno, publicado). Si un disco de la lista no está, agrégalo con `python maqueta.py agregar` (queda en su lugar cronológico con estado `pendiente`; la `carpeta` es una ruta relativa y el último tramo basta con su comienzo).
+- `python maqueta.py <comando>`: partes mecánicas. Comandos: `estado`, `agregar <id> <banda> <disco> <anio> <carpeta>` (suma un disco a `discos.json` en orden por año), `solodatos <id>` (maqueta de un disco sin carpeta ni revista, solo con los datos de la lista), `buscar <id>`, `marcar <id> <estado>`, `portada <id> <archivo>`, `tema <id> [#acento]`, `datos <id> <archivo.js>`, `faltantes <id> "texto" ...`. Ejecútalo sin argumentos para ver el detalle.
 - `build_assets.py` encuentra las carpetas por el comienzo de su nombre. `python build_assets.py <id>` prepara solo ese disco.
 - La lectura de la revista y la redacción de los textos las haces tú.
 
 ## Proceso por disco
 
-1. `python maqueta.py buscar <id>`. Si no hay carpeta, deja el disco `pendiente`, anótalo en `FALTANTES.md` y pasa al siguiente. Si hay varias carpetas que calzan, pregúntame cuál.
+1. `python maqueta.py buscar <id>`. Si no hay carpeta, usa `python maqueta.py solodatos <id>`: el disco queda con los datos de la lista y anotado en `FALTANTES.md`. Pasa al siguiente. Si hay varias carpetas que calzan, pregúntame cuál.
 2. Necesitas como mínimo la imagen de la página de la revista y la portada. Si falta la imagen de la revista, deja el disco solo con los datos de la lista y anótalo. Si hay ambigüedad (varias fotos, portada ausente, imagen de baja resolución), pregúntame antes de decidir. Los nombres de archivo no siempre dicen qué es cada imagen: mira las que no queden clasificadas.
 3. Lee la imagen de la revista con la herramienta de lectura de imágenes.
 4. Portada: `python maqueta.py portada <id> "<archivo>"` (la registra en `build_assets.py` y la copia a `assets/covers/<id>.jpg`).

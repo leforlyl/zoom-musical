@@ -43,3 +43,171 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Portada
 - Edicion, genero y duracion
 - Resena, tracklist y La Seleccion
+
+## The Piper at the Gates of Dawn (Pink Floyd, 1967)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## A Saucerful of Secrets (Pink Floyd, 1968)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## More (Pink Floyd, 1969)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Ummagumma (Pink Floyd, 1969)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Atom Heart Mother (Pink Floyd, 1970)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Obscured by Clouds (Pink Floyd, 1972)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## A Momentary Lapse of Reason (Pink Floyd, 1987)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## The Division Bell (Pink Floyd, 1994)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## The Endless River (Pink Floyd, 2014)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Led Zeppelin (Led Zeppelin, 1969)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Led Zeppelin II (Led Zeppelin, 1969)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Led Zeppelin III (Led Zeppelin, 1970)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Led Zeppelin IV (Led Zeppelin, 1971)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Houses of the Holy (Led Zeppelin, 1973)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Physical Graffiti (Led Zeppelin, 1975)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Presence (Led Zeppelin, 1976)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## In Through the Out Door (Led Zeppelin, 1979)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Coda (Led Zeppelin, 1982)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## La voz de los '80 (Los Prisioneros, 1984)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Pateando piedras (Los Prisioneros, 1986)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## La cultura de la basura (Los Prisioneros, 1987)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Corazones (Los Prisioneros, 1990)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Los Prisioneros (Los Prisioneros, 2003)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion
+
+## Manzana (Los Prisioneros, 2004)
+
+- Carpeta del disco: no existe (sin imagen de la revista ni portada)
+- Portada
+- Edicion, genero y duracion
+- Resena, tracklist y La Seleccion

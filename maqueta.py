@@ -5,12 +5,16 @@ La lectura de la revista y la redaccion de los textos NO se hacen aqui.
 
 Uso:
   python maqueta.py estado                       tabla de discos.json
+  python maqueta.py agregar <id> <banda> <disco> <anio> <carpeta>
+                                                 suma un disco a discos.json (pendiente), en orden por anio
   python maqueta.py buscar <id>                  carpeta (por prefijo) y archivos
   python maqueta.py marcar <id> <estado>         pendiente|maqueta|con-diseno|publicado
   python maqueta.py portada <id> <archivo>       registra la portada y la copia a assets/
   python maqueta.py tema <id> [#acento]          agrega el tema neutro /* MAQUETA */
   python maqueta.py datos <id> <archivo.js>      inserta el objeto del disco en data.js
   python maqueta.py faltantes <id> "texto" ...   reemplaza la seccion del disco en FALTANTES.md
+  python maqueta.py solodatos <id>               maqueta de un disco SIN carpeta ni revista: solo los
+                                                 datos de la lista (datos + tema + faltantes + marcar)
 
 No toca Zoom_Musical.html (?v=N), no hace commit ni push.
 """
@@ -212,7 +216,11 @@ def cmd_datos(id_, archivo):
     cabecera = '/* ' + '-' * 10 + ' ' + titulo + ' */\n'
     if destino is None:
         fin = data.rindex('];')
-        nuevo = data[:fin] + cabecera + objeto + ',\n\n' + data[fin:]
+        antes = data[:fin].rstrip()
+        # el ultimo disco de la lista va sin coma final: se la ponemos
+        if antes.endswith('}'):
+            antes += ','
+        nuevo = antes + '\n\n' + cabecera + objeto + ',\n\n' + data[fin:]
     else:
         nuevo = data[:destino] + cabecera + objeto + ',\n\n' + data[destino:]
     escribir(DATA, nuevo)
@@ -240,6 +248,59 @@ def cmd_faltantes(id_, items):
     print('FALTANTES.md actualizado: ' + id_)
 
 
+# ----------------------------------------------------------------- agregar
+def cmd_agregar(id_, banda, nombre, anio, ruta):
+    lista = cargar()
+    if not re.fullmatch(r'[a-z0-9]+', id_):
+        sys.exit('El id va en minusculas y sin espacios ni signos')
+    if any(d['id'] == id_ for d in lista):
+        sys.exit('El id "%s" ya existe en discos.json' % id_)
+    anio = int(anio)
+    nuevo = dict(id=id_, banda=banda, disco=nombre, anio=anio,
+                 carpeta=ruta, estado='pendiente')
+    # despues del ultimo disco de ese anio o anterior: los ya existentes
+    # quedan primero y los empates entre nuevos siguen el orden de entrada
+    pos = 0
+    for i, d in enumerate(lista):
+        if d['anio'] <= anio:
+            pos = i + 1
+    lista.insert(pos, nuevo)
+    guardar(lista)
+    print('%s agregado en la posicion %d (despues de %s)' % (
+        id_, pos + 1, lista[pos - 1]['id'] if pos else 'nadie'))
+
+
+# --------------------------------------------------------------- solodatos
+def cmd_solodatos(id_):
+    d = disco(cargar(), id_)
+    titulo = d['disco']
+    q = '"' if "'" in titulo else "'"
+    objeto = (
+        "{\n  id: '%s',\n  artist: %s,\n  title: %s,\n  year: %d,\n"
+        "  genre: '',\n  length: '',\n  issue: '',\n  navLabel: %s,\n"
+        "  photo: '',\n  photoCaption: '',\n  resena: [],\n  tracks: [],\n"
+        "  picks: [],\n  cover: 'assets/covers/%s.jpg'\n}"
+    ) % (id_, _js(d['banda']), _js(titulo), d['anio'], _js(titulo), id_)
+    tmp = os.path.join(os.environ.get('TEMP', RAIZ), 'maqueta_%s.js' % id_)
+    escribir(tmp, objeto)
+    try:
+        cmd_datos(id_, tmp)
+    finally:
+        os.remove(tmp)
+    cmd_tema(id_)
+    cmd_faltantes(id_, [
+        'Carpeta del disco: no existe (sin imagen de la revista ni portada)',
+        'Portada',
+        'Edicion, genero y duracion',
+        'Resena, tracklist y La Seleccion'])
+    cmd_marcar(id_, 'maqueta')
+
+
+def _js(texto):
+    """cadena JS entre comillas simples o dobles segun lleve apostrofe"""
+    return '"%s"' % texto if "'" in texto else "'%s'" % texto
+
+
 def main():
     a = sys.argv[1:]
     if not a:
@@ -258,6 +319,10 @@ def main():
             cmd_tema(*r)
         elif c == 'datos' and len(r) == 2:
             cmd_datos(*r)
+        elif c == 'agregar' and len(r) == 5:
+            cmd_agregar(*r)
+        elif c == 'solodatos' and len(r) == 1:
+            cmd_solodatos(*r)
         elif c == 'faltantes' and len(r) >= 1:
             cmd_faltantes(r[0], r[1:])
         else:

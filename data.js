@@ -271,6 +271,24 @@ const ALBUMS = [
   cover: 'assets/covers/mmt.jpg'
 },
 
+/* ---------- THE PIPER AT THE GATES OF DAWN (MAQUETA) */
+{
+  id: 'pipergates',
+  artist: 'Pink Floyd',
+  title: 'The Piper at the Gates of Dawn',
+  year: 1967,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'The Piper at the Gates of Dawn',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/pipergates.jpg'
+},
+
 /* ------------------------------------------------------ WHITE ALBUM */
 {
   id: 'whitealbum',
@@ -329,6 +347,24 @@ const ALBUMS = [
     ['Blackbird', 'La prueba de que, en medio del caos, también habita la sencillez perfecta. McCartney entrega una pieza íntima y atemporal, apenas voz y guitarra, que sigue resonando como un mensaje de esperanza.']
   ],
   cover: 'assets/covers/whitealbum.jpg'
+},
+
+/* ---------- A SAUCERFUL OF SECRETS (MAQUETA) */
+{
+  id: 'saucerful',
+  artist: 'Pink Floyd',
+  title: 'A Saucerful of Secrets',
+  year: 1968,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'A Saucerful of Secrets',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/saucerful.jpg'
 },
 
 /* ---------- YELLOW SUBMARINE (MAQUETA) */
@@ -394,6 +430,78 @@ const ALBUMS = [
   cover: 'assets/covers/abbeyroad.jpg'
 },
 
+/* ---------- MORE (MAQUETA) */
+{
+  id: 'more',
+  artist: 'Pink Floyd',
+  title: 'More',
+  year: 1969,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'More',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/more.jpg'
+},
+
+/* ---------- UMMAGUMMA (MAQUETA) */
+{
+  id: 'ummagumma',
+  artist: 'Pink Floyd',
+  title: 'Ummagumma',
+  year: 1969,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Ummagumma',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/ummagumma.jpg'
+},
+
+/* ---------- LED ZEPPELIN (MAQUETA) */
+{
+  id: 'ledzeppelin1',
+  artist: 'Led Zeppelin',
+  title: 'Led Zeppelin',
+  year: 1969,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Led Zeppelin',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/ledzeppelin1.jpg'
+},
+
+/* ---------- LED ZEPPELIN II (MAQUETA) */
+{
+  id: 'ledzeppelin2',
+  artist: 'Led Zeppelin',
+  title: 'Led Zeppelin II',
+  year: 1969,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Led Zeppelin II',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/ledzeppelin2.jpg'
+},
+
 /* -------------------------------------------------------- LET IT BE */
 {
   id: 'letitbe',
@@ -435,6 +543,42 @@ const ALBUMS = [
   cover: 'assets/covers/letitbe.jpg'
 },
 
+/* ---------- ATOM HEART MOTHER (MAQUETA) */
+{
+  id: 'atomheart',
+  artist: 'Pink Floyd',
+  title: 'Atom Heart Mother',
+  year: 1970,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Atom Heart Mother',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/atomheart.jpg'
+},
+
+/* ---------- LED ZEPPELIN III (MAQUETA) */
+{
+  id: 'ledzeppelin3',
+  artist: 'Led Zeppelin',
+  title: 'Led Zeppelin III',
+  year: 1970,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Led Zeppelin III',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/ledzeppelin3.jpg'
+},
+
 /* ---------------------------------------------------------- MEDDLE */
 {
   id: 'meddle',
@@ -467,6 +611,42 @@ const ALBUMS = [
     ['One of These Days', 'Un arranque contundente.']
   ],
   cover: 'assets/covers/meddle.jpg'
+},
+
+/* ---------- LED ZEPPELIN IV (MAQUETA) */
+{
+  id: 'ledzeppelin4',
+  artist: 'Led Zeppelin',
+  title: 'Led Zeppelin IV',
+  year: 1971,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Led Zeppelin IV',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/ledzeppelin4.jpg'
+},
+
+/* ---------- OBSCURED BY CLOUDS (MAQUETA) */
+{
+  id: 'obscured',
+  artist: 'Pink Floyd',
+  title: 'Obscured by Clouds',
+  year: 1972,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Obscured by Clouds',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/obscured.jpg'
 },
 
 /* ------------------------------------------- DARK SIDE OF THE MOON */
@@ -507,6 +687,24 @@ const ALBUMS = [
   cover: 'assets/covers/darkside.jpg'
 },
 
+/* ---------- HOUSES OF THE HOLY (MAQUETA) */
+{
+  id: 'housesoftheholy',
+  artist: 'Led Zeppelin',
+  title: 'Houses of the Holy',
+  year: 1973,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Houses of the Holy',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/housesoftheholy.jpg'
+},
+
 /* ------------------------------------------------ WISH YOU WERE HERE */
 {
   id: 'wywh',
@@ -538,6 +736,24 @@ const ALBUMS = [
     ['Wish You Were Here', 'Una despedida cercana e inolvidable.']
   ],
   cover: 'assets/covers/wywh.jpg'
+},
+
+/* ---------- PHYSICAL GRAFFITI (MAQUETA) */
+{
+  id: 'physicalgraffiti',
+  artist: 'Led Zeppelin',
+  title: 'Physical Graffiti',
+  year: 1975,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Physical Graffiti',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/physicalgraffiti.jpg'
 },
 
 /* --------------------------------------------- SONGS IN THE KEY OF LIFE */
@@ -590,6 +806,24 @@ const ALBUMS = [
     ['Pastime Paradise', 'Una reflexión profunda y actual sobre la ilusión del éxito y la necesidad de buscar un sentido más auténtico en la vida.']
   ],
   cover: 'assets/covers/songs.jpg'
+},
+
+/* ---------- PRESENCE (MAQUETA) */
+{
+  id: 'presence',
+  artist: 'Led Zeppelin',
+  title: 'Presence',
+  year: 1976,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Presence',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/presence.jpg'
 },
 
 /* --------------------------------------------------------- ANIMALS */
@@ -680,6 +914,42 @@ const ALBUMS = [
   cover: 'assets/covers/wall.jpg'
 },
 
+/* ---------- IN THROUGH THE OUT DOOR (MAQUETA) */
+{
+  id: 'inthroughtheoutdoor',
+  artist: 'Led Zeppelin',
+  title: 'In Through the Out Door',
+  year: 1979,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'In Through the Out Door',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/inthroughtheoutdoor.jpg'
+},
+
+/* ---------- CODA (MAQUETA) */
+{
+  id: 'coda',
+  artist: 'Led Zeppelin',
+  title: 'Coda',
+  year: 1982,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Coda',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/coda.jpg'
+},
+
 /* --------------------------------------------------- THE FINAL CUT */
 {
   id: 'finalcut',
@@ -759,6 +1029,24 @@ const ALBUMS = [
   cover: 'assets/covers/soda84.jpg'
 },
 
+/* ---------- LA VOZ DE LOS '80 (MAQUETA) */
+{
+  id: 'lavozdelos80',
+  artist: 'Los Prisioneros',
+  title: "La voz de los '80",
+  year: 1984,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: "La voz de los '80",
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/lavozdelos80.jpg'
+},
+
 /* --------------------------------------------------- NADA PERSONAL */
 {
   id: 'nadapersonal',
@@ -832,6 +1120,60 @@ const ALBUMS = [
     ['Signos', 'El corazón conceptual del álbum: elegante, enigmática y cargada de esa sensibilidad nocturna que define todo el disco.']
   ],
   cover: 'assets/covers/signos.jpg'
+},
+
+/* ---------- PATEANDO PIEDRAS (MAQUETA) */
+{
+  id: 'pateandopiedras',
+  artist: 'Los Prisioneros',
+  title: 'Pateando piedras',
+  year: 1986,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Pateando piedras',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/pateandopiedras.jpg'
+},
+
+/* ---------- A MOMENTARY LAPSE OF REASON (MAQUETA) */
+{
+  id: 'momentary',
+  artist: 'Pink Floyd',
+  title: 'A Momentary Lapse of Reason',
+  year: 1987,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'A Momentary Lapse of Reason',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/momentary.jpg'
+},
+
+/* ---------- LA CULTURA DE LA BASURA (MAQUETA) */
+{
+  id: 'culturabasura',
+  artist: 'Los Prisioneros',
+  title: 'La cultura de la basura',
+  year: 1987,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'La cultura de la basura',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/culturabasura.jpg'
 },
 
 /* ----------------------------------------------------- DOBLE VIDA */
@@ -911,6 +1253,24 @@ const ALBUMS = [
   cover: 'assets/covers/cancionanimal.jpg'
 },
 
+/* ---------- CORAZONES (MAQUETA) */
+{
+  id: 'corazones',
+  artist: 'Los Prisioneros',
+  title: 'Corazones',
+  year: 1990,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Corazones',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/corazones.jpg'
+},
+
 /* ---------------------------------------------------------- DYNAMO */
 {
   id: 'dynamo',
@@ -951,6 +1311,24 @@ const ALBUMS = [
   cover: 'assets/covers/dynamo.jpg'
 },
 
+/* ---------- THE DIVISION BELL (MAQUETA) */
+{
+  id: 'divisionbell',
+  artist: 'Pink Floyd',
+  title: 'The Division Bell',
+  year: 1994,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'The Division Bell',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/divisionbell.jpg'
+},
+
 /* --------------------------------------------------- SUEÑO STEREO */
 {
   id: 'suenostereo',
@@ -989,6 +1367,60 @@ const ALBUMS = [
     ['Paseando por Roma', 'El costado más dream pop del trío: atmósfera, elegancia y pura ensoñación.']
   ],
   cover: 'assets/covers/suenostereo.jpg'
-}
+},
+
+/* ---------- LOS PRISIONEROS (MAQUETA) */
+{
+  id: 'losprisioneros2003',
+  artist: 'Los Prisioneros',
+  title: 'Los Prisioneros',
+  year: 2003,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Los Prisioneros',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/losprisioneros2003.jpg'
+},
+
+/* ---------- MANZANA (MAQUETA) */
+{
+  id: 'manzana',
+  artist: 'Los Prisioneros',
+  title: 'Manzana',
+  year: 2004,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'Manzana',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/manzana.jpg'
+},
+
+/* ---------- THE ENDLESS RIVER (MAQUETA) */
+{
+  id: 'endlessriver',
+  artist: 'Pink Floyd',
+  title: 'The Endless River',
+  year: 2014,
+  genre: '',
+  length: '',
+  issue: '',
+  navLabel: 'The Endless River',
+  photo: '',
+  photoCaption: '',
+  resena: [],
+  tracks: [],
+  picks: [],
+  cover: 'assets/covers/endlessriver.jpg'
+},
 
 ];

@@ -72,12 +72,28 @@
     "estado": "publicado"
   },
   {
+    "id": "pipergates",
+    "banda": "Pink Floyd",
+    "disco": "The Piper at the Gates of Dawn",
+    "anio": 1967,
+    "carpeta": "Pink Floyd/The Piper",
+    "estado": "maqueta"
+  },
+  {
     "id": "whitealbum",
     "banda": "The Beatles",
     "disco": "The Beatles (White Album)",
     "anio": 1968,
     "carpeta": "The Beatles/White Album",
     "estado": "publicado"
+  },
+  {
+    "id": "saucerful",
+    "banda": "Pink Floyd",
+    "disco": "A Saucerful of Secrets",
+    "anio": 1968,
+    "carpeta": "Pink Floyd/A Saucerful",
+    "estado": "maqueta"
   },
   {
     "id": "yellowsubmarine",
@@ -96,12 +112,60 @@
     "estado": "publicado"
   },
   {
+    "id": "more",
+    "banda": "Pink Floyd",
+    "disco": "More",
+    "anio": 1969,
+    "carpeta": "Pink Floyd/More",
+    "estado": "maqueta"
+  },
+  {
+    "id": "ummagumma",
+    "banda": "Pink Floyd",
+    "disco": "Ummagumma",
+    "anio": 1969,
+    "carpeta": "Pink Floyd/Ummagumma",
+    "estado": "maqueta"
+  },
+  {
+    "id": "ledzeppelin1",
+    "banda": "Led Zeppelin",
+    "disco": "Led Zeppelin",
+    "anio": 1969,
+    "carpeta": "Led Zeppelin/Led Zeppelin",
+    "estado": "maqueta"
+  },
+  {
+    "id": "ledzeppelin2",
+    "banda": "Led Zeppelin",
+    "disco": "Led Zeppelin II",
+    "anio": 1969,
+    "carpeta": "Led Zeppelin/Led Zeppelin II",
+    "estado": "maqueta"
+  },
+  {
     "id": "letitbe",
     "banda": "The Beatles",
     "disco": "Let It Be",
     "anio": 1970,
     "carpeta": "The Beatles/Let It Be",
     "estado": "publicado"
+  },
+  {
+    "id": "atomheart",
+    "banda": "Pink Floyd",
+    "disco": "Atom Heart Mother",
+    "anio": 1970,
+    "carpeta": "Pink Floyd/Atom Heart",
+    "estado": "maqueta"
+  },
+  {
+    "id": "ledzeppelin3",
+    "banda": "Led Zeppelin",
+    "disco": "Led Zeppelin III",
+    "anio": 1970,
+    "carpeta": "Led Zeppelin/Led Zeppelin III",
+    "estado": "maqueta"
   },
   {
     "id": "meddle",
@@ -112,12 +176,36 @@
     "estado": "publicado"
   },
   {
+    "id": "ledzeppelin4",
+    "banda": "Led Zeppelin",
+    "disco": "Led Zeppelin IV",
+    "anio": 1971,
+    "carpeta": "Led Zeppelin/Led Zeppelin IV",
+    "estado": "maqueta"
+  },
+  {
+    "id": "obscured",
+    "banda": "Pink Floyd",
+    "disco": "Obscured by Clouds",
+    "anio": 1972,
+    "carpeta": "Pink Floyd/Obscured",
+    "estado": "maqueta"
+  },
+  {
     "id": "darkside",
     "banda": "Pink Floyd",
     "disco": "The Dark Side of the Moon",
     "anio": 1973,
     "carpeta": "Pink Floyd/Dark side",
     "estado": "publicado"
+  },
+  {
+    "id": "housesoftheholy",
+    "banda": "Led Zeppelin",
+    "disco": "Houses of the Holy",
+    "anio": 1973,
+    "carpeta": "Led Zeppelin/Houses",
+    "estado": "maqueta"
   },
   {
     "id": "wywh",
@@ -128,12 +216,28 @@
     "estado": "publicado"
   },
   {
+    "id": "physicalgraffiti",
+    "banda": "Led Zeppelin",
+    "disco": "Physical Graffiti",
+    "anio": 1975,
+    "carpeta": "Led Zeppelin/Physical",
+    "estado": "maqueta"
+  },
+  {
     "id": "songs",
     "banda": "Stevie Wonder",
     "disco": "Songs in the Key of Life",
     "anio": 1976,
     "carpeta": "Stevie Wonder/Songs",
     "estado": "publicado"
+  },
+  {
+    "id": "presence",
+    "banda": "Led Zeppelin",
+    "disco": "Presence",
+    "anio": 1976,
+    "carpeta": "Led Zeppelin/Presence",
+    "estado": "maqueta"
   },
   {
     "id": "animals",
@@ -152,6 +256,22 @@
     "estado": "publicado"
   },
   {
+    "id": "inthroughtheoutdoor",
+    "banda": "Led Zeppelin",
+    "disco": "In Through the Out Door",
+    "anio": 1979,
+    "carpeta": "Led Zeppelin/In Through",
+    "estado": "maqueta"
+  },
+  {
+    "id": "coda",
+    "banda": "Led Zeppelin",
+    "disco": "Coda",
+    "anio": 1982,
+    "carpeta": "Led Zeppelin/Coda",
+    "estado": "maqueta"
+  },
+  {
     "id": "finalcut",
     "banda": "Pink Floyd",
     "disco": "The Final Cut",
@@ -166,6 +286,14 @@
     "anio": 1984,
     "carpeta": "Soda Stereo/1-",
     "estado": "publicado"
+  },
+  {
+    "id": "lavozdelos80",
+    "banda": "Los Prisioneros",
+    "disco": "La voz de los '80",
+    "anio": 1984,
+    "carpeta": "Los Prisioneros/La voz",
+    "estado": "maqueta"
   },
   {
     "id": "nadapersonal",
@@ -184,6 +312,30 @@
     "estado": "publicado"
   },
   {
+    "id": "pateandopiedras",
+    "banda": "Los Prisioneros",
+    "disco": "Pateando piedras",
+    "anio": 1986,
+    "carpeta": "Los Prisioneros/Pateando",
+    "estado": "maqueta"
+  },
+  {
+    "id": "momentary",
+    "banda": "Pink Floyd",
+    "disco": "A Momentary Lapse of Reason",
+    "anio": 1987,
+    "carpeta": "Pink Floyd/A Momentary",
+    "estado": "maqueta"
+  },
+  {
+    "id": "culturabasura",
+    "banda": "Los Prisioneros",
+    "disco": "La cultura de la basura",
+    "anio": 1987,
+    "carpeta": "Los Prisioneros/La cultura",
+    "estado": "maqueta"
+  },
+  {
     "id": "doblevida",
     "banda": "Soda Stereo",
     "disco": "Doble Vida",
@@ -200,6 +352,14 @@
     "estado": "publicado"
   },
   {
+    "id": "corazones",
+    "banda": "Los Prisioneros",
+    "disco": "Corazones",
+    "anio": 1990,
+    "carpeta": "Los Prisioneros/Corazones",
+    "estado": "maqueta"
+  },
+  {
     "id": "dynamo",
     "banda": "Soda Stereo",
     "disco": "Dynamo",
@@ -208,11 +368,43 @@
     "estado": "publicado"
   },
   {
+    "id": "divisionbell",
+    "banda": "Pink Floyd",
+    "disco": "The Division Bell",
+    "anio": 1994,
+    "carpeta": "Pink Floyd/The Division",
+    "estado": "maqueta"
+  },
+  {
     "id": "suenostereo",
     "banda": "Soda Stereo",
     "disco": "Sueño Stereo",
     "anio": 1995,
     "carpeta": "Soda Stereo/7-",
     "estado": "publicado"
+  },
+  {
+    "id": "losprisioneros2003",
+    "banda": "Los Prisioneros",
+    "disco": "Los Prisioneros",
+    "anio": 2003,
+    "carpeta": "Los Prisioneros/Los Prisioneros",
+    "estado": "maqueta"
+  },
+  {
+    "id": "manzana",
+    "banda": "Los Prisioneros",
+    "disco": "Manzana",
+    "anio": 2004,
+    "carpeta": "Los Prisioneros/Manzana",
+    "estado": "maqueta"
+  },
+  {
+    "id": "endlessriver",
+    "banda": "Pink Floyd",
+    "disco": "The Endless River",
+    "anio": 2014,
+    "carpeta": "Pink Floyd/The Endless",
+    "estado": "maqueta"
   }
 ]
