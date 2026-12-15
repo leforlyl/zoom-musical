@@ -187,6 +187,14 @@ function setTheme(id){
   document.body.dataset.theme = id;
   const fondo = getComputedStyle(document.body).getPropertyValue('--fondo').trim();
   document.body.dataset.fondo = fondo && fondo !== 'none' ? 'si' : 'no';
+  /* tono del fondo del tema: decide si "Zoom" va en negro o en blanco */
+  const bg = getComputedStyle(document.body).getPropertyValue('--bg').trim();
+  const px = document.createElement('canvas').getContext('2d');
+  px.fillStyle = '#000'; px.fillStyle = bg;
+  const n = parseInt(px.fillStyle.slice(1), 16);
+  const lin = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); };
+  const lum = .2126 * lin(n >> 16 & 255) + .7152 * lin(n >> 8 & 255) + .0722 * lin(n & 255);
+  document.body.dataset.tone = lum > .18 ? 'light' : 'dark';
 }
 
 function transition(fn){

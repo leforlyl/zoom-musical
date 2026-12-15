@@ -1060,10 +1060,10 @@ body[data-fondo="si"] .year{
 }
 
 /* =========================== HEADER =========================== */
-/* "Musical" va en el rojo de la M del logo; en los temas donde ese rojo no
-   se distingue del fondo se usa el color de acento del propio tema */
-body[data-theme="meddle"], body[data-theme="mmt"], body[data-theme="nadapersonal"],
-body[data-theme="cancionanimal"], body[data-theme="sgtpepper"]{ --musical:var(--ink-accent); }
+/* "Musical" va siempre en el rojo de la M del logo; "Zoom" va en negro sobre
+   fondos claros y en blanco sobre fondos oscuros (app.js fija data-tone) */
+body[data-tone="light"] .brand-zoom{ color:#000; }
+body[data-tone="dark"] .brand-zoom{ color:#fff; }
 /* el logo mide lo mismo que el bloque nombre + frase */
 .site-head{ --brand-fs:clamp(30px,4.2vw,48px); --logo-size:calc(var(--brand-fs) * 1.84 + 32px); }
 .site-head{
@@ -1080,8 +1080,8 @@ body[data-theme="cancionanimal"], body[data-theme="sgtpepper"]{ --musical:var(--
   line-height:.92; letter-spacing:-.5px; text-decoration:none; color:var(--ink);
   transition:color .7s cubic-bezier(.4,.1,.2,1);
 }
-.brand-zoom{ display:block; }
-.brand-musical{ display:block; color:var(--musical, #e0182f); transition:color .7s cubic-bezier(.4,.1,.2,1); }
+.brand-zoom{ display:block; transition:color .7s cubic-bezier(.4,.1,.2,1); }
+.brand-musical{ display:block; color:#e0182f; transition:color .7s cubic-bezier(.4,.1,.2,1); }
 .brand-tag{
   margin:0 0 6px; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
   color:var(--ink-dim); line-height:1.5; transition:color .7s cubic-bezier(.4,.1,.2,1);
