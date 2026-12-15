@@ -145,7 +145,7 @@ function paint(a){
   el('cover').innerHTML  = coverHTML(a);
   el('artist').innerHTML = a.artist;
   el('title').innerHTML  = a.title;
-  el('year').innerHTML   = a.year;
+  el('year').innerHTML   = a.released || a.year;  /* fecha exacta en su pais de origen, si se conoce */
   /* hay paginas que no traen genero o duracion: se arma solo con lo que hay */
   const meta = [a.genre, a.length].filter(Boolean).join(' &middot; ');
   el('meta').innerHTML   = meta;
