@@ -12,43 +12,95 @@
 
 const ALBUMS = [
 
-/* ---------- PLEASE PLEASE ME (MAQUETA) */
+/* ---------- PLEASE PLEASE ME */
 {
   id: 'pleasepleaseme',
   artist: 'The Beatles',
-  title: 'Please Please Me',
+  title: "Please Please Me",
   year: 1963,
   genre: '',
   length: '',
   issue: '',
-  navLabel: 'Please Please Me',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  navLabel: "Please Please Me",
+  photo: 'assets/photos/pleasepleaseme.jpg',
+  photoCaption: 'The Beatles',
+  resena: [
+    "Please Please Me (1963) es el disco con el que The Beatles debutaron en larga duración. Abre con \"I Saw Her Standing There\" y cierra con \"Twist and Shout\", y en el medio reúne catorce canciones de ritmo directo, coros pegajosos y una energía de banda que toca en vivo.",
+    "Es un álbum corto y sin adornos, hecho de estribillos simples y guitarras al frente. Incluye \"Love Me Do\" y la canción que le da título, y deja ver el sonido con el que el grupo empezó a conquistar al público británico."
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['I Saw Her Standing There', ''],
+      ['Misery', ''],
+      ['Anna (Go to Him)', ''],
+      ['Chains', ''],
+      ['Boys', ''],
+      ['Ask Me Why', ''],
+      ['Please Please Me', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Love Me Do', ''],
+      ['P.S. I Love You', ''],
+      ["Baby It's You", ''],
+      ['Do You Want to Know a Secret', ''],
+      ['A Taste of Honey', ''],
+      ["There's a Place", ''],
+      ['Twist and Shout', '']
+    ]}
+  ],
+  picks: [
+    ["I Saw Her Standing There", "El disco parte con esta canción: ritmo directo y mucha energía desde el primer compás."],
+    ["Please Please Me", "La canción que da nombre al álbum, con un estribillo que se queda en la cabeza."],
+    ["Twist and Shout", "El cierre del disco, de los momentos más intensos de todo el repertorio temprano del grupo."]
+  ],
   cover: 'assets/covers/pleasepleaseme.jpg'
 },
 
-/* ---------- WITH THE BEATLES (MAQUETA) */
+/* ---------- WITH THE BEATLES */
 {
   id: 'withthebeatles',
   artist: 'The Beatles',
-  title: 'With the Beatles',
+  title: "With the Beatles",
   year: 1963,
   genre: '',
   length: '',
   issue: '',
-  navLabel: 'With the Beatles',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  navLabel: "With the Beatles",
+  photo: 'assets/photos/withthebeatles.jpg',
+  photoCaption: 'The Beatles',
+  resena: [
+    "With the Beatles (1963) es el segundo disco de The Beatles y salió en noviembre de ese año. Reúne catorce canciones que mezclan composiciones propias, como \"It Won't Be Long\" y \"All My Loving\", con versiones de temas de otros autores, como \"Roll Over Beethoven\" y \"Money (That's What I Want)\".",
+    "Su portada en blanco y negro, con los cuatro rostros medio en sombra, se volvió una de las imágenes más reconocibles del grupo. El disco suena más seguro y más pulido que el debut, con coros más trabajados y un cierre muy enérgico."
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ["It Won't Be Long", ''],
+      ["All I've Got to Do", ''],
+      ['All My Loving', ''],
+      ["Don't Bother Me", ''],
+      ['Little Child', ''],
+      ['Till There Was You', ''],
+      ['Please Mr. Postman', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Roll Over Beethoven', ''],
+      ['Hold Me Tight', ''],
+      ['You Really Got a Hold on Me', ''],
+      ['I Wanna Be Your Man', ''],
+      ['Devil in Her Heart', ''],
+      ['Not a Second Time', ''],
+      ["Money (That's What I Want)", '']
+    ]}
+  ],
+  picks: [
+    ["It Won't Be Long", "Abre el disco con un estribillo repetido y mucha fuerza en las voces."],
+    ["All My Loving", "Una de las canciones más recordadas del álbum, melódica y fácil de cantar."],
+    ["Money (That's What I Want)", "Cierra el disco con un tema de ritmo duro y voz al límite."]
+  ],
   cover: 'assets/covers/withthebeatles.jpg'
 },
 
-/* ---------- A HARD DAY'S NIGHT (MAQUETA) */
+/* ---------- A HARD DAY'S NIGHT */
 {
   id: 'harddaysnight',
   artist: 'The Beatles',
@@ -58,29 +110,80 @@ const ALBUMS = [
   length: '',
   issue: '',
   navLabel: "A Hard Day's Night",
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/harddaysnight.jpg',
+  photoCaption: 'The Beatles',
+  resena: [
+    "A Hard Day's Night (1964) es el disco que acompaña la película del mismo nombre. En su versión británica tiene trece canciones, todas firmadas por Lennon y McCartney, y abre con ese acorde inicial de guitarra que lo hizo inmediatamente reconocible.",
+    "El álbum pasa de temas rápidos como \"Can't Buy Me Love\" a baladas como \"If I Fell\" y \"And I Love Her\". Es un disco compacto, ágil y lleno de melodías, que muestra al grupo ya con una voz propia como compositor."
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ["A Hard Day's Night", ''],
+      ['I Should Have Known Better', ''],
+      ['If I Fell', ''],
+      ["I'm Happy Just to Dance with You", ''],
+      ['And I Love Her', ''],
+      ['Tell Me Why', ''],
+      ["Can't Buy Me Love", '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Any Time at All', ''],
+      ["I'll Cry Instead", ''],
+      ['Things We Said Today', ''],
+      ['When I Get Home', ''],
+      ["You Can't Do That", ''],
+      ["I'll Be Back", '']
+    ]}
+  ],
+  picks: [
+    ["A Hard Day's Night", "La canción que abre el disco y le da su título, con un acorde inicial inconfundible."],
+    ["If I Fell", "Una balada de armonías vocales cuidadas, que muestra el lado más suave del álbum."],
+    ["Can't Buy Me Love", "Uno de los temas más rápidos y conocidos del disco."]
+  ],
   cover: 'assets/covers/harddaysnight.jpg'
 },
 
-/* ---------- BEATLES FOR SALE (MAQUETA) */
+/* ---------- BEATLES FOR SALE */
 {
   id: 'beatlesforsale',
   artist: 'The Beatles',
-  title: 'Beatles for Sale',
+  title: "Beatles for Sale",
   year: 1964,
   genre: '',
   length: '',
   issue: '',
-  navLabel: 'Beatles for Sale',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  navLabel: "Beatles for Sale",
+  photo: 'assets/photos/beatlesforsale.jpg',
+  photoCaption: 'The Beatles',
+  resena: [
+    "Beatles for Sale (1964) salió en diciembre, apenas meses después de A Hard Day's Night. Tiene catorce canciones entre temas propios, como \"No Reply\" y \"Eight Days a Week\", y versiones de clásicos del rock and roll, como \"Rock and Roll Music\" y \"Kansas City / Hey-Hey-Hey-Hey!\".",
+    "Su tono es más sobrio que el de los discos anteriores, con letras más melancólicas en canciones como \"I'm a Loser\" y \"Baby's in Black\". La portada, con los cuatro integrantes de cerca y con gesto serio, acompaña ese ánimo más reposado."
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['No Reply', ''],
+      ["I'm a Loser", ''],
+      ["Baby's in Black", ''],
+      ['Rock and Roll Music', ''],
+      ["I'll Follow the Sun", ''],
+      ['Mr. Moonlight', ''],
+      ['Kansas City / Hey-Hey-Hey-Hey!', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Eight Days a Week', ''],
+      ['Words of Love', ''],
+      ["Honey Don't", ''],
+      ['Every Little Thing', ''],
+      ["I Don't Want to Spoil the Party", ''],
+      ["What You're Doing", ''],
+      ["Everybody's Trying to Be My Baby", '']
+    ]}
+  ],
+  picks: [
+    ["No Reply", "Abre el disco con una letra más melancólica de lo que se esperaba del grupo en esos años."],
+    ["I'll Follow the Sun", "Una canción tranquila y melódica, de las más suaves del álbum."],
+    ["Eight Days a Week", "Uno de los temas más conocidos del disco, con un arranque que se reconoce al instante."]
+  ],
   cover: 'assets/covers/beatlesforsale.jpg'
 },
 
@@ -126,21 +229,47 @@ const ALBUMS = [
   cover: 'assets/covers/help.jpg'
 },
 
-/* ---------- RUBBER SOUL (MAQUETA) */
+/* ---------- RUBBER SOUL */
 {
   id: 'rubbersoul',
   artist: 'The Beatles',
-  title: 'Rubber Soul',
+  title: "Rubber Soul",
   year: 1965,
   genre: '',
   length: '',
   issue: '',
-  navLabel: 'Rubber Soul',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  navLabel: "Rubber Soul",
+  photo: 'assets/photos/rubbersoul.jpg',
+  photoCaption: 'The Beatles',
+  resena: [
+    "Rubber Soul (1965) es el disco en que The Beatles empezaron a sonar distinto. Con catorce canciones, mezcla guitarras acústicas, armonías vocales y letras más personales, en temas como \"Norwegian Wood (This Bird Has Flown)\", \"Nowhere Man\" e \"In My Life\".",
+    "Se nota un grupo que ya no busca solo el estribillo rápido: hay más matices, arreglos más cuidados y canciones que piden escucharse con calma. Muchos lo consideran el paso previo a sus discos más experimentales."
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Drive My Car', ''],
+      ['Norwegian Wood (This Bird Has Flown)', ''],
+      ["You Won't See Me", ''],
+      ['Nowhere Man', ''],
+      ['Think for Yourself', ''],
+      ['The Word', ''],
+      ['Michelle', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['What Goes On', ''],
+      ['Girl', ''],
+      ["I'm Looking Through You", ''],
+      ['In My Life', ''],
+      ['Wait', ''],
+      ['If I Needed Someone', ''],
+      ['Run for Your Life', '']
+    ]}
+  ],
+  picks: [
+    ["Norwegian Wood (This Bird Has Flown)", "Una de las canciones que dan al disco su sonido más acústico y distinto."],
+    ["In My Life", "Una canción de tono nostálgico, de las más recordadas de todo el álbum."],
+    ["Nowhere Man", "Una letra reflexiva y una melodía suave que muestran un grupo más maduro."]
+  ],
   cover: 'assets/covers/rubbersoul.jpg'
 },
 
@@ -365,24 +494,6 @@ const ALBUMS = [
   tracks: [],
   picks: [],
   cover: 'assets/covers/saucerful.jpg'
-},
-
-/* ---------- YELLOW SUBMARINE (MAQUETA) */
-{
-  id: 'yellowsubmarine',
-  artist: 'The Beatles',
-  title: 'Yellow Submarine',
-  year: 1969,
-  genre: '',
-  length: '',
-  issue: '',
-  navLabel: 'Yellow Submarine',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
-  cover: 'assets/covers/yellowsubmarine.jpg'
 },
 
 /* ------------------------------------------------------ ABBEY ROAD */

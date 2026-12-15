@@ -4,45 +4,33 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Please Please Me (The Beatles, 1963)
 
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## With the Beatles (The Beatles, 1963)
 
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## A Hard Day's Night (The Beatles, 1964)
 
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## Beatles for Sale (The Beatles, 1964)
 
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones); verificado solo en parte, revisar los titulos de las versiones
 
 ## Rubber Soul (The Beatles, 1965)
 
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Yellow Submarine (The Beatles, 1969)
-
-- Carpeta del disco: no existe en The Beatles/ (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
+- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
+- Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## The Piper at the Gates of Dawn (Pink Floyd, 1967)
 

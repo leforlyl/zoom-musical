@@ -384,94 +384,84 @@ body[data-theme="suenostereo"]{
   --velo-1:rgba(240,238,248,.62); --velo-2:rgba(240,238,248,.8);
 }
 
-/* ---------- TEMA: PLEASE PLEASE ME (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PLEASE PLEASE ME (galeria vista desde abajo, amarillo y rojo) ---------- */
 body[data-theme="pleasepleaseme"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#16171d; --bg2:#222430;
+  --ink:#f6f1e4; --ink-dim:#e6e0d0;
+  --paper:#f7f1e1; --paper-ink:#1b1a18; --paper-dim:#625b4d;
+  --accent:#f1c81c; --accent2:#d9322a;
+  --on-accent:#17140a; --ink-accent:#f6d34a;
+  --line:rgba(246,241,228,.24);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Archivo Black', sans-serif;
   --title-style:normal;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/pleasepleaseme.jpg');
+  --velo-1:rgba(14,14,20,.80); --velo-2:rgba(14,14,20,.86);
 }
 
-/* ---------- TEMA: WITH THE BEATLES (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: WITH THE BEATLES (escenario en blanco y negro) ---------- */
 body[data-theme="withthebeatles"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#0d0d0e; --bg2:#1a1a1c;
+  --ink:#f3f0e8; --ink-dim:#e0dccf;
+  --paper:#f2efe6; --paper-ink:#141414; --paper-dim:#5b5850;
+  --accent:#e6e0d0; --accent2:#9a9588;
+  --on-accent:#0d0d0e; --ink-accent:#e6e0d0;
+  --line:rgba(243,240,232,.26);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
   --title-style:normal;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/withthebeatles.jpg');
+  --velo-1:rgba(6,6,6,.58); --velo-2:rgba(6,6,6,.78);
 }
 
-/* ---------- TEMA: A HARD DAY'S NIGHT (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: A HARD DAY'S NIGHT (rollo de pelicula, azul y rojo) ---------- */
 body[data-theme="harddaysnight"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#0e2145; --bg2:#173366;
+  --ink:#f6f2e6; --ink-dim:#e4e0d2;
+  --paper:#f4efe0; --paper-ink:#14213d; --paper-dim:#56607a;
+  --accent:#d93a2f; --accent2:#f6f2e6;
+  --on-accent:#fff7ea; --ink-accent:#ff8173;
+  --line:rgba(246,242,230,.26);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Archivo Black', sans-serif;
   --title-style:normal;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/harddaysnight.jpg');
+  --velo-1:rgba(8,20,48,.76); --velo-2:rgba(8,20,48,.84);
 }
 
-/* ---------- TEMA: BEATLES FOR SALE (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: BEATLES FOR SALE (parque en otono, ocres) ---------- */
 body[data-theme="beatlesforsale"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#1f160d; --bg2:#33261a;
+  --ink:#f8ecd6; --ink-dim:#e8d5b0;
+  --paper:#f5e9d0; --paper-ink:#2a1d10; --paper-dim:#715c43;
+  --accent:#d98a2b; --accent2:#b8651c;
+  --on-accent:#1c1208; --ink-accent:#f2b35c;
+  --line:rgba(248,236,214,.26);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
   --title-style:normal;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/beatlesforsale.jpg');
+  --velo-1:rgba(26,16,8,.62); --velo-2:rgba(26,16,8,.82);
 }
 
-/* ---------- TEMA: RUBBER SOUL (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: RUBBER SOUL (guitarra entre hojas, naranja y verde) ---------- */
 body[data-theme="rubbersoul"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#13200f; --bg2:#1f3318;
+  --ink:#f7efdc; --ink-dim:#e5dcc2;
+  --paper:#f4ecd6; --paper-ink:#1e2a16; --paper-dim:#5d6548;
+  --accent:#e8721c; --accent2:#9bb44a;
+  --on-accent:#1a0e05; --ink-accent:#ff9a4a;
+  --line:rgba(247,239,220,.26);
   --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
+  --font-title:'Alfa Slab One', serif;
   --title-style:normal;
   --cover-radius:2px;
-}
-
-/* ---------- TEMA: YELLOW SUBMARINE (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
-body[data-theme="yellowsubmarine"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
-  --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --fondo:url('assets/backgrounds/rubbersoul.jpg');
+  --velo-1:rgba(10,22,8,.62); --velo-2:rgba(10,22,8,.82);
 }
 
 /* ---------- TEMA: THE PIPER AT THE GATES OF DAWN (MAQUETA) ---------- */

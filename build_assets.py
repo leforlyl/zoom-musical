@@ -300,6 +300,33 @@ ALBUMES = {
         'foto': PRIS4 + '/corazones foto.jpg',
     },
 
+    'pleasepleaseme': {
+        'cover': carpeta('The Beatles/Please Please Me') + '/please please me portada.jpeg',
+        # fondo: png de nombre generico (exec-...), unica imagen apaisada de 1672x941
+        'fondo': carpeta('The Beatles/Please Please Me') + '/exec-693508c1-581e-4b75-b5b3-833c73389d22.png',
+        'foto': carpeta('The Beatles/Please Please Me') + '/please please me foto 1.avif',
+    },
+    'withthebeatles': {
+        'cover': carpeta('The Beatles/With The Beatles') + '/with the beatles portada.jpeg',
+        'fondo': carpeta('The Beatles/With The Beatles') + '/exec-4e7f071c-0d25-455f-b417-febf9ae96c08.png',
+        'foto': carpeta('The Beatles/With The Beatles') + '/with the beatles foto 1.jpeg',
+    },
+    'harddaysnight': {
+        'cover': carpeta('The Beatles/A Hard Day') + '/a hard days night portada.jpeg',
+        'fondo': carpeta('The Beatles/A Hard Day') + '/exec-6438324c-e242-4894-8de8-56e7c3faa242.png',
+        'foto': carpeta('The Beatles/A Hard Day') + '/a hard days night foto 1.jpg',
+    },
+    'beatlesforsale': {
+        'cover': carpeta('The Beatles/Beatles For Sale') + '/beatles for sale portada.jpeg',
+        'fondo': carpeta('The Beatles/Beatles For Sale') + '/exec-56a82faa-2c3b-4faf-a3f4-2aa994ef7a94.png',
+        'foto': carpeta('The Beatles/Beatles For Sale') + '/beatles for sale foto 1.jpg',
+    },
+    'rubbersoul': {
+        'cover': carpeta('The Beatles/Rubber Soul') + '/rubber soul portada.jpeg',
+        'fondo': carpeta('The Beatles/Rubber Soul') + '/exec-2d41f42d-eb7c-44e3-93e1-7ccc026a55e5.png',
+        'foto': carpeta('The Beatles/Rubber Soul') + '/rubber soul foto 1.jpg',
+    },
+
     # --- MAQUETAS: las agrega maqueta.py, solo con la portada ---
     # (fin de maquetas)
 }

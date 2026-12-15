@@ -5,7 +5,7 @@
     "disco": "Please Please Me",
     "anio": 1963,
     "carpeta": "The Beatles/Please Please Me",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "withthebeatles",
@@ -13,7 +13,7 @@
     "disco": "With the Beatles",
     "anio": 1963,
     "carpeta": "The Beatles/With the Beatles",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "harddaysnight",
@@ -21,7 +21,7 @@
     "disco": "A Hard Day's Night",
     "anio": 1964,
     "carpeta": "The Beatles/A Hard Day",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "beatlesforsale",
@@ -29,7 +29,7 @@
     "disco": "Beatles for Sale",
     "anio": 1964,
     "carpeta": "The Beatles/Beatles for Sale",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "help",
@@ -45,7 +45,7 @@
     "disco": "Rubber Soul",
     "anio": 1965,
     "carpeta": "The Beatles/Rubber Soul",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "revolver",
@@ -93,14 +93,6 @@
     "disco": "A Saucerful of Secrets",
     "anio": 1968,
     "carpeta": "Pink Floyd/A Saucerful",
-    "estado": "maqueta"
-  },
-  {
-    "id": "yellowsubmarine",
-    "banda": "The Beatles",
-    "disco": "Yellow Submarine",
-    "anio": 1969,
-    "carpeta": "The Beatles/Yellow Submarine",
     "estado": "maqueta"
   },
   {
