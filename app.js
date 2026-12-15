@@ -35,7 +35,7 @@ function buildGrid(){
 /* ------------------------------------------- nav superior
    Barra de cabecera: Grupos y Decadas abren un panel con chips (bandas o
    decadas) y la lista de discos; las demas secciones todavia no tienen
-   contenido y muestran "Pendiente". */
+   contenido y muestran "Próximamente". */
 const MENU = [
   { id: 'inicio',    label: 'Inicio',        tipo: 'inicio' },
   { id: 'grupos',    label: 'Grupos',        tipo: 'panel' },
@@ -66,7 +66,7 @@ function renderPanel(){
   const m = MENU.find(x => x.id === menuAbierto);
   if (!m){ panel.hidden = true; return; }
   if (m.tipo === 'pendiente'){
-    panel.innerHTML = `<p class="sw-title">${m.label}</p><p class="sw-pending">Pendiente</p>`;
+    panel.innerHTML = `<p class="sw-title">${m.label}</p><p class="sw-pending">Próximamente</p>`;
     panel.hidden = false;
     return;
   }
