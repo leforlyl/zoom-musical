@@ -36,14 +36,21 @@ function buildGrid(){
    Barra de cabecera: Grupos y Decadas abren un panel con chips (bandas o
    decadas) y la lista de discos; las demas secciones todavia no tienen
    contenido y muestran "Próximamente". */
+const ICONO = {
+  lupa: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>'
+};
 const MENU = [
-  { id: 'inicio',    label: 'Inicio',        tipo: 'inicio' },
-  { id: 'grupos',    label: 'Grupos',        tipo: 'panel' },
-  { id: 'decadas',   label: 'Décadas',       tipo: 'panel' },
-  { id: 'quienes',   label: 'Quiénes somos', tipo: 'pendiente' },
-  { id: 'como',      label: 'Cómo se hace',  tipo: 'pendiente' },
-  { id: 'instagram', label: 'Instagram',     tipo: 'pendiente' }
+  { id: 'inicio',    label: 'Inicio',    tipo: 'inicio' },
+  { id: 'grupos',    label: 'Grupos',    tipo: 'panel' },
+  { id: 'solistas',  label: 'Solistas',  tipo: 'pendiente' },
+  { id: 'decadas',   label: 'Décadas',   tipo: 'panel' },
+  { id: 'generos',   label: 'Géneros',   tipo: 'pendiente' },
+  { id: 'ranking',   label: 'Ranking',   tipo: 'pendiente' },
+  { id: 'buscar',    label: 'Buscar',    tipo: 'buscar',    icono: 'lupa' },
+  { id: 'instagram', label: 'Instagram', tipo: 'pendiente', icono: 'instagram' }
 ];
+const sinTildes = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const grupos  = () => [...new Set(ALBUMS.map(a => a.artist))];
 const decadaDe = (a) => Math.floor(a.year / 10) * 10;
 const decadas = () => [...new Set(ALBUMS.map(decadaDe))].sort((x, y) => x - y);
@@ -56,7 +63,7 @@ function buildSwitcher(){
   el('switcher').innerHTML = `
     <button type="button" class="sw-burger" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="sw-menu">${MENU.map(m =>
-      `<li><button type="button" class="sw-item" ${m.tipo === 'inicio' ? 'data-go-home' : `data-menu="${m.id}"`} aria-expanded="false">${m.label}${m.tipo === 'panel' ? '<span class="sw-caret" aria-hidden="true">&#9662;</span>' : ''}</button></li>`
+      `<li><button type="button" class="sw-item${m.icono ? ' sw-icon' : ''}"${m.icono ? ` aria-label="${m.label}"` : ''} ${m.tipo === 'inicio' ? 'data-go-home' : `data-menu="${m.id}"`} aria-expanded="false">${m.icono ? `${ICONO[m.icono]}<span class="sw-text">${m.label}</span>` : m.label}${m.tipo === 'panel' ? '<span class="sw-caret" aria-hidden="true">&#9662;</span>' : ''}</button></li>`
     ).join('')}</ul>
     <div class="sw-panel" id="swPanel" hidden></div>`;
 }
@@ -68,6 +75,13 @@ function renderPanel(){
   if (m.tipo === 'pendiente'){
     panel.innerHTML = `<p class="sw-title">${m.label}</p><p class="sw-pending">Próximamente</p>`;
     panel.hidden = false;
+    return;
+  }
+  if (m.tipo === 'buscar'){
+    panel.innerHTML = `<input type="search" id="swSearch" class="sw-search" placeholder="Buscar disco o artista" autocomplete="off" aria-label="Buscar disco o artista"><div class="sw-albums" id="swResults"></div>`;
+    panel.hidden = false;
+    renderResultados('');
+    el('swSearch').focus();
     return;
   }
   const esGrupos = m.id === 'grupos';
@@ -82,6 +96,15 @@ function renderPanel(){
       <button type="button" data-album="${a.id}">${a.navLabel}<small>${esGrupos ? a.year : a.artist + ' · ' + a.year}</small></button>`
     ).join('')}</div>`;
   panel.hidden = false;
+}
+
+function renderResultados(q){
+  const t = sinTildes(q.trim());
+  const lista = t ? ALBUMS.filter(a => sinTildes(a.title + ' ' + a.artist + ' ' + a.navLabel).includes(t)) : [];
+  el('swResults').innerHTML = !t ? '' : lista.length
+    ? lista.map(a => `<button type="button" data-album="${a.id}">${a.navLabel}<small>${a.artist} · ${a.year}</small></button>`).join('')
+    : '<p class="sw-pending">Sin resultados</p>';
+  markSwitcher();
 }
 
 function abrirMenu(id){
@@ -206,6 +229,10 @@ function goHome(push = true){
 }
 
 /* ------------------------------------------- eventos */
+document.addEventListener('input', (e) => {
+  if (e.target.id === 'swSearch') renderResultados(e.target.value);
+});
+
 document.addEventListener('click', (e) => {
   const home = e.target.closest('[data-go-home]');
   if (home){ e.preventDefault(); abrirMenu(null); cerrarBurger(); goHome(); return; }
