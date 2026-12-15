@@ -1060,22 +1060,28 @@ body[data-fondo="si"] .year{
 }
 
 /* =========================== HEADER =========================== */
+/* "Musical" va en el rojo de la M del logo; en los temas donde ese rojo no
+   se distingue del fondo se usa el color de acento del propio tema */
+body[data-theme="meddle"], body[data-theme="mmt"], body[data-theme="nadapersonal"],
+body[data-theme="cancionanimal"], body[data-theme="sgtpepper"]{ --musical:var(--ink-accent); }
+/* el logo mide lo mismo que el bloque nombre + frase */
+.site-head{ --brand-fs:clamp(30px,4.2vw,48px); --logo-size:calc(var(--brand-fs) * 1.84 + 32px); }
 .site-head{
   max-width:var(--maxw); margin:0 auto; padding:22px 24px 14px;
   display:grid; grid-template-columns:auto auto 1fr; grid-template-areas:"logo brand nav" "logo tag nav";
   gap:4px 18px; align-items:center;
 }
-.brand-logo{ grid-area:logo; display:block; line-height:0; }
-.brand-logo img{ width:96px; height:96px; display:block; }
+.brand-logo{ grid-area:logo; display:block; line-height:0; align-self:start; margin-top:4px; }
+.brand-logo img{ width:var(--logo-size); height:var(--logo-size); display:block; }
 .brand{ grid-area:brand; align-self:end; }
 .brand-tag{ grid-area:tag; align-self:start; }
 .brand{
-  font-family:var(--font-display); font-size:clamp(30px,4.2vw,48px);
+  font-family:var(--font-display); font-size:var(--brand-fs);
   line-height:.92; letter-spacing:-.5px; text-decoration:none; color:var(--ink);
   transition:color .7s cubic-bezier(.4,.1,.2,1);
 }
 .brand-zoom{ display:block; }
-.brand-musical{ display:block; color:var(--ink-accent); transition:color .7s cubic-bezier(.4,.1,.2,1); }
+.brand-musical{ display:block; color:var(--musical, #e0182f); transition:color .7s cubic-bezier(.4,.1,.2,1); }
 .brand-tag{
   margin:0 0 6px; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
   color:var(--ink-dim); line-height:1.5; transition:color .7s cubic-bezier(.4,.1,.2,1);
@@ -1358,7 +1364,7 @@ body.is-switching main{ opacity:0; transform:translateY(10px); }
 }
 @media (max-width:640px){
   .brand-tag{ margin-bottom:0; }
-  .brand-logo img{ width:68px; height:68px; }
+  
   .photo{ float:none; width:100%; max-width:240px; margin:0 auto 18px; }
   .grid{ grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:16px; }
   main{ padding-left:16px; padding-right:16px; }
