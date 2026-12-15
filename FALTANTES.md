@@ -197,7 +197,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Fechas de lanzamiento (todas de Wikipedia, fecha en el pais de origen de la banda)
 
-- Led Zeppelin III: sin fecha exacta. La pagina da 5 de octubre de 1970 sin pais y la fecha britanica no se pudo comprobar.
+- Led Zeppelin III: 23 de octubre de 1970 (Reino Unido), segun varias fuentes de la web (EE. UU.: 5 de octubre); una fuente menor da el 22. Wikipedia en ingles solo muestra el 5 de octubre sin pais.
 - Cancion Animal: sin fecha exacta. La pagina da 7 de agosto de 1990 solo para EE. UU. y Mexico, no para Argentina.
 - Magical Mystery Tour: se muestra 8 de diciembre de 1967, que es la del doble EP britanico. El LP salio en EE. UU. el 27 de noviembre de 1967.
 - Signos (noviembre de 1986) y Doble Vida (septiembre de 1988): solo mes y ano. La pagina de Signos dice que la fecha exacta se desconoce, y la de Doble Vida da dos dias distintos (15 y 23).

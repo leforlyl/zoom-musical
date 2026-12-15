@@ -730,6 +730,7 @@ const ALBUMS = [
   artist: 'Led Zeppelin',
   title: 'Led Zeppelin III',
   year: 1970,
+  released: '23 de octubre de 1970',
   genre: 'Hard rock &middot; Folk rock &middot; Folk psicodélico',
   length: '43 min',
   issue: '',
