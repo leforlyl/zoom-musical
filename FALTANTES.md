@@ -198,8 +198,9 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 ## Fechas de lanzamiento (todas de Wikipedia, fecha en el pais de origen de la banda)
 
 - Led Zeppelin III: 23 de octubre de 1970 (Reino Unido), segun varias fuentes de la web (EE. UU.: 5 de octubre); una fuente menor da el 22. Wikipedia en ingles solo muestra el 5 de octubre sin pais.
-- Cancion Animal: sin fecha exacta. La pagina da 7 de agosto de 1990 solo para EE. UU. y Mexico, no para Argentina.
+- Cancion Animal: 7 de agosto de 1990 (Argentina), segun Wikipedia en espanol; Wikipedia en ingles la da solo para EE. UU. y Mexico y otras fuentes mencionan el 17 de septiembre como inicio de venta
 - Magical Mystery Tour: se muestra 8 de diciembre de 1967, que es la del doble EP britanico. El LP salio en EE. UU. el 27 de noviembre de 1967.
-- Signos (noviembre de 1986) y Doble Vida (septiembre de 1988): solo mes y ano. La pagina de Signos dice que la fecha exacta se desconoce, y la de Doble Vida da dos dias distintos (15 y 23).
+- Doble Vida: 15 de septiembre de 1988 (Argentina), segun Wikipedia en espanol y otras fuentes; Wikipedia en ingles da tambien el 23 en otro pasaje.
+- Signos: 10 de noviembre de 1986, segun Wikipedia en espanol (no nombra el pais) y otras fuentes; Wikipedia en ingles solo da el mes
 - Nada Personal, Let It Be, Help!, Revolver, White Album, Abbey Road, A Hard Day's Night, Led Zeppelin IV, The Wall, Sueno Stereo, Corazones, Cultura de la basura: la pagina da la fecha sin nombrar el pais, se tomo la fecha principal.
 

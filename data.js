@@ -1324,7 +1324,7 @@ const ALBUMS = [
   artist: 'Soda Stereo',
   title: 'Signos',
   year: 1986,
-  released: 'Noviembre de 1986',
+  released: '10 de noviembre de 1986',
   genre: 'Rock en español &middot; New wave',
   length: '38 min',
   /* la pagina no trae numero de edicion, trae esta bajada */
@@ -1462,7 +1462,7 @@ const ALBUMS = [
   artist: 'Soda Stereo',
   title: 'Doble Vida',
   year: 1988,
-  released: 'Septiembre de 1988',
+  released: '15 de septiembre de 1988',
   genre: 'Rock en español &middot; New wave &middot; Pop rock',
   length: '42 min',
   /* la pagina no trae numero de edicion, trae esta bajada */
@@ -1501,6 +1501,7 @@ const ALBUMS = [
   artist: 'Soda Stereo',
   title: 'Canción Animal',
   year: 1990,
+  released: '7 de agosto de 1990',
   genre: 'Rock alternativo &middot; Rock en español',
   length: '41 min',
   /* la pagina no trae numero de edicion, trae esta bajada */
