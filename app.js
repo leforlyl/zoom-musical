@@ -142,8 +142,6 @@ function cerrarBurger(){
 
 /* ------------------------------------------- pintar la ficha */
 function paint(a){
-  el('issue').innerHTML  = a.issue || '';
-  el('issue').hidden     = !a.issue;
   el('cover').innerHTML  = coverHTML(a);
   el('artist').innerHTML = a.artist;
   el('title').innerHTML  = a.title;

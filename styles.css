@@ -286,7 +286,7 @@ body[data-theme="nadapersonal"]{
   --bg:#1a18cf; --bg2:#2a22e8;
   --ink:#f6f3ea; --ink-dim:#b9b4ff;
   --paper:#f3f0e6; --paper-ink:#15151f; --paper-dim:#63606e;
-  --accent:#ff22b0; --accent2:#15151f;
+  --ink-accent:#ff6fcb; --accent:#ff22b0; --accent2:#15151f;
   --on-accent:#15100b;
   --line:rgba(246,243,234,.26);
   --font-display:'Archivo Black', sans-serif;
@@ -335,7 +335,7 @@ body[data-theme="doblevida"]{
 /* ---------- TEMA: CANCION ANIMAL (naranja y violeta) ---------- */
 body[data-theme="cancionanimal"]{
   --bg:#c2400d; --bg2:#e05a12;
-  --ink:#fff1dd; --ink-dim:#ffc894;
+  --ink:#fff1dd; --ink-dim:#fff1dd;
   --paper:#fdf3e2; --paper-ink:#2b1205; --paper-dim:#7d5231;
   --accent:#4b2fa8; --accent2:#f2b22b;
   /* el violeta no contrasta con el naranja: va en crema */
@@ -1047,6 +1047,18 @@ body[data-theme="dynamo"] .h-sec{
   transform:skewX(-8deg);
 }
 
+/* Texto suelto sobre la foto de fondo: un halo del color del tema lo separa
+   de las zonas muy claras u oscuras de la imagen */
+body[data-fondo="si"] .brand,
+body[data-fondo="si"] .brand-tag,
+body[data-fondo="si"] .sw-item,
+body[data-fondo="si"] .meta,
+body[data-fondo="si"] .artist,
+body[data-fondo="si"] .title,
+body[data-fondo="si"] .year{
+  text-shadow:0 0 2px var(--bg), 0 0 6px var(--bg), 0 0 12px var(--bg), 0 0 22px var(--bg);
+}
+
 /* =========================== HEADER =========================== */
 .site-head{
   max-width:var(--maxw); margin:0 auto; padding:22px 24px 14px;
@@ -1186,10 +1198,6 @@ main{ max-width:var(--maxw); margin:0 auto; padding:10px 24px 60px; }
   align-items:start;
 }
 .page-left{ position:sticky; top:20px; }
-.issue{
-  margin:0 0 14px; font-family:'Oswald',sans-serif; font-size:11px;
-  letter-spacing:.2em; text-transform:uppercase; color:var(--ink-dim);
-}
 .cover-wrap{ box-shadow:0 26px 60px rgba(0,0,0,.55); margin-bottom:24px; }
 .artist{
   margin:0; font-family:var(--font-display);
