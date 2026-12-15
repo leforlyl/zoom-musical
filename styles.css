@@ -920,6 +920,8 @@ body.is-switching #decor{ opacity:0; }
 }
 
 main, .site-head, .site-foot{ position:relative; z-index:2; }
+/* la cabecera va por encima de la pagina para que el desplegable de Grupos la tape */
+.site-head{ z-index:5; }
 
 /* ------- DECOR por tema -------
    Los albumes que tienen foto declaran --fondo y los dos tonos del velo
@@ -1057,9 +1059,12 @@ body[data-theme="dynamo"] .h-sec{
 
 /* =========================== HEADER =========================== */
 .site-head{
-  max-width:var(--maxw); margin:0 auto; padding:26px 24px 10px;
-  display:grid; grid-template-columns:auto 1fr; gap:4px 18px; align-items:end;
+  max-width:var(--maxw); margin:0 auto; padding:22px 24px 14px;
+  display:grid; grid-template-columns:auto 1fr; grid-template-areas:"brand nav" "tag nav";
+  gap:4px 48px; align-items:center;
 }
+.brand{ grid-area:brand; }
+.brand-tag{ grid-area:tag; }
 .brand{
   font-family:var(--font-display); font-size:clamp(30px,4.2vw,48px);
   line-height:.92; letter-spacing:-.5px; text-decoration:none; color:var(--ink);
@@ -1071,21 +1076,58 @@ body[data-theme="dynamo"] .h-sec{
   margin:0 0 6px; font-size:11px; letter-spacing:.14em; text-transform:uppercase;
   color:var(--ink-dim); line-height:1.5; transition:color .7s cubic-bezier(.4,.1,.2,1);
 }
-.switcher{
-  grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:8px;
-  margin-top:14px; padding-top:14px; border-top:1px solid var(--line);
-  transition:border-color .7s cubic-bezier(.4,.1,.2,1);
+.switcher{ grid-area:nav; justify-self:end; display:flex; align-items:center; }
+.sw-burger{ display:none; }
+.sw-menu{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 6px; }
+.sw-item{
+  font-family:'Oswald', sans-serif; font-size:15px; letter-spacing:.1em; text-transform:uppercase;
+  background:transparent; color:var(--ink); border:0; border-bottom:2px solid transparent;
+  padding:10px 14px; cursor:pointer;
+  display:inline-flex; align-items:center; gap:7px;
+  transition:color .3s ease, border-color .3s ease;
 }
-.switcher button{
-  font-family:'Oswald', sans-serif; font-size:12px; letter-spacing:.1em; text-transform:uppercase;
-  background:transparent; color:var(--ink-dim); border:1px solid var(--line);
-  padding:7px 13px; border-radius:999px; cursor:pointer;
-  transition:all .3s ease;
+.sw-caret{ font-size:11px; transition:transform .25s ease; }
+.sw-item:hover{ border-bottom-color:var(--accent); }
+.sw-item[aria-expanded="true"]{ border-bottom-color:var(--accent); }
+.sw-item[aria-expanded="true"] .sw-caret{ transform:rotate(180deg); }
+
+/* panel desplegable: va bajo toda la cabecera */
+.sw-panel{
+  position:absolute; top:100%; left:24px; right:24px; z-index:30; margin-top:4px;
+  background:var(--paper); color:var(--paper-ink);
+  border:1px solid var(--line); border-radius:12px; padding:16px 18px 18px;
+  box-shadow:0 18px 44px rgba(0,0,0,.4);
+  max-height:min(62vh, 440px); overflow:auto;
 }
-.switcher button:hover{ color:var(--ink); border-color:var(--accent); }
-.switcher button[aria-current="true"]{
+.sw-panel[hidden]{ display:none; }
+.sw-title{
+  margin:0 0 10px; font-family:'Oswald', sans-serif; font-size:12px;
+  letter-spacing:.22em; text-transform:uppercase; color:var(--paper-dim);
+}
+.sw-pending{ margin:0; font-size:18px; color:var(--paper-ink); }
+.sw-chips{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; padding-bottom:14px; border-bottom:1px solid var(--block-line); }
+.sw-chip{
+  font-family:'Oswald', sans-serif; font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+  background:transparent; color:var(--paper-ink); border:1px solid var(--block-line);
+  padding:7px 14px; border-radius:999px; cursor:pointer;
+  transition:background-color .2s ease, border-color .2s ease;
+}
+.sw-chip:hover{ border-color:var(--accent); }
+.sw-chip[aria-pressed="true"]{ background:var(--paper-ink); border-color:var(--paper-ink); color:var(--paper); }
+.sw-albums{ display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:8px; }
+.sw-albums button{
+  display:flex; justify-content:space-between; align-items:baseline; gap:10px; text-align:left;
+  font-family:'Oswald', sans-serif; font-size:14px; letter-spacing:.06em; text-transform:uppercase;
+  background:transparent; color:var(--paper-ink); border:1px solid var(--block-line);
+  padding:9px 12px; border-radius:8px; cursor:pointer;
+  transition:background-color .2s ease, border-color .2s ease;
+}
+.sw-albums button small{ font-size:11px; letter-spacing:.08em; color:var(--paper-dim); white-space:nowrap; }
+.sw-albums button:hover{ border-color:var(--accent); }
+.sw-albums button[aria-current="true"]{
   background:var(--accent); border-color:var(--accent); color:var(--on-accent);
 }
+.sw-albums button[aria-current="true"] small{ color:inherit; }
 
 /* =========================== HOME =========================== */
 main{ max-width:var(--maxw); margin:0 auto; padding:10px 24px 60px; }
@@ -1296,8 +1338,24 @@ body.is-switching main{ opacity:0; transform:translateY(10px); }
   .page-left{ position:static; }
   .cols{ grid-template-columns:1fr; }
 }
+@media (max-width:760px){
+  .site-head{
+    grid-template-columns:1fr auto; grid-template-areas:"brand burger" "tag tag" "nav nav";
+    gap:4px 12px; align-items:center;
+  }
+  .switcher{ display:contents; }
+  .sw-burger{
+    grid-area:burger; display:flex; flex-direction:column; justify-content:center; gap:5px;
+    width:44px; height:44px; padding:0 11px; background:transparent; border:1px solid var(--line);
+    border-radius:10px; cursor:pointer;
+  }
+  .sw-burger span{ display:block; height:2px; background:var(--ink); border-radius:2px; }
+  .sw-menu{ grid-area:nav; display:none; flex-direction:column; align-items:stretch; gap:0; margin-top:10px; border-top:1px solid var(--line); }
+  .switcher.is-open .sw-menu{ display:flex; }
+  .sw-item{ width:100%; justify-content:space-between; padding:13px 4px; border-bottom:1px solid var(--line); font-size:16px; }
+  .sw-panel{ left:16px; right:16px; }
+}
 @media (max-width:640px){
-  .site-head{ grid-template-columns:1fr; }
   .brand-tag{ margin-bottom:0; }
   .photo{ float:none; width:100%; max-width:240px; margin:0 auto 18px; }
   .grid{ grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:16px; }

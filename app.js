@@ -32,17 +32,89 @@ function buildGrid(){
     </button>`).join('');
 }
 
-/* ------------------------------------------- nav superior */
+/* ------------------------------------------- nav superior
+   Barra de cabecera: Grupos y Decadas abren un panel con chips (bandas o
+   decadas) y la lista de discos; las demas secciones todavia no tienen
+   contenido y muestran "Pendiente". */
+const MENU = [
+  { id: 'inicio',    label: 'Inicio',        tipo: 'inicio' },
+  { id: 'grupos',    label: 'Grupos',        tipo: 'panel' },
+  { id: 'decadas',   label: 'Décadas',       tipo: 'panel' },
+  { id: 'quienes',   label: 'Quiénes somos', tipo: 'pendiente' },
+  { id: 'como',      label: 'Cómo se hace',  tipo: 'pendiente' },
+  { id: 'instagram', label: 'Instagram',     tipo: 'pendiente' }
+];
+const grupos  = () => [...new Set(ALBUMS.map(a => a.artist))];
+const decadaDe = (a) => Math.floor(a.year / 10) * 10;
+const decadas = () => [...new Set(ALBUMS.map(decadaDe))].sort((x, y) => x - y);
+const etiquetaDecada = (d) => 'Años ' + (d >= 2000 ? d : d % 100);
+
+let menuAbierto = null;          // id de MENU abierto, o null
+let chipActivo = { grupos: null, decadas: null };
+
 function buildSwitcher(){
-  el('switcher').innerHTML = ALBUMS.map(a =>
-    `<button type="button" data-album="${a.id}">${a.navLabel}</button>`
-  ).join('');
+  el('switcher').innerHTML = `
+    <button type="button" class="sw-burger" aria-label="Menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="sw-menu">${MENU.map(m =>
+      `<li><button type="button" class="sw-item" ${m.tipo === 'inicio' ? 'data-go-home' : `data-menu="${m.id}"`} aria-expanded="false">${m.label}${m.tipo === 'panel' ? '<span class="sw-caret" aria-hidden="true">&#9662;</span>' : ''}</button></li>`
+    ).join('')}</ul>
+    <div class="sw-panel" id="swPanel" hidden></div>`;
+}
+
+function renderPanel(){
+  const panel = el('swPanel');
+  const m = MENU.find(x => x.id === menuAbierto);
+  if (!m){ panel.hidden = true; return; }
+  if (m.tipo === 'pendiente'){
+    panel.innerHTML = `<p class="sw-title">${m.label}</p><p class="sw-pending">Pendiente</p>`;
+    panel.hidden = false;
+    return;
+  }
+  const esGrupos = m.id === 'grupos';
+  const chips = esGrupos ? grupos() : decadas();
+  const chip = chipActivo[m.id];
+  const lista = ALBUMS.filter(a => esGrupos ? a.artist === chip : decadaDe(a) === chip);
+  panel.innerHTML = `
+    <div class="sw-chips" role="tablist">${chips.map(c => `
+      <button type="button" class="sw-chip" data-chip="${c}" aria-pressed="${c === chip}">${esGrupos ? c : etiquetaDecada(c)}</button>`
+    ).join('')}</div>
+    <div class="sw-albums">${lista.map(a => `
+      <button type="button" data-album="${a.id}">${a.navLabel}<small>${esGrupos ? a.year : a.artist + ' · ' + a.year}</small></button>`
+    ).join('')}</div>`;
+  panel.hidden = false;
+}
+
+function abrirMenu(id){
+  if (id === null || id === menuAbierto){
+    menuAbierto = null;
+  } else {
+    menuAbierto = id;
+    /* al abrir, el chip parte en el del disco que se esta viendo */
+    const actual = current ? byId(current) : null;
+    if (id === 'grupos' && chipActivo.grupos === null)
+      chipActivo.grupos = actual ? actual.artist : grupos()[0];
+    if (id === 'decadas' && chipActivo.decadas === null)
+      chipActivo.decadas = actual ? decadaDe(actual) : decadas()[0];
+    if (actual && id === 'grupos') chipActivo.grupos = actual.artist;
+    if (actual && id === 'decadas') chipActivo.decadas = decadaDe(actual);
+  }
+  renderPanel();
+  markSwitcher();
 }
 
 function markSwitcher(){
-  el('switcher').querySelectorAll('button').forEach(b => {
+  el('switcher').querySelectorAll('.sw-item').forEach(b => {
+    b.setAttribute('aria-expanded', String(b.dataset.menu === menuAbierto));
+  });
+  el('swPanel').querySelectorAll('[data-album]').forEach(b => {
     b.setAttribute('aria-current', String(b.dataset.album === current));
   });
+}
+
+function cerrarBurger(){
+  const b = el('switcher').querySelector('.sw-burger');
+  el('switcher').classList.remove('is-open');
+  b.setAttribute('aria-expanded', 'false');
 }
 
 /* ------------------------------------------- pintar la ficha */
@@ -136,13 +208,40 @@ function goHome(push = true){
 /* ------------------------------------------- eventos */
 document.addEventListener('click', (e) => {
   const home = e.target.closest('[data-go-home]');
-  if (home){ e.preventDefault(); goHome(); return; }
+  if (home){ e.preventDefault(); abrirMenu(null); cerrarBurger(); goHome(); return; }
+
+  const burger = e.target.closest('.sw-burger');
+  if (burger){
+    const abierto = el('switcher').classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', String(abierto));
+    if (!abierto) abrirMenu(null);
+    return;
+  }
+
+  const item = e.target.closest('[data-menu]');
+  if (item){ abrirMenu(item.dataset.menu); return; }
+
+  const chip = e.target.closest('[data-chip]');
+  if (chip){
+    const v = menuAbierto === 'decadas' ? Number(chip.dataset.chip) : chip.dataset.chip;
+    chipActivo[menuAbierto] = v;
+    renderPanel(); markSwitcher();
+    return;
+  }
 
   const pick = e.target.closest('[data-album]');
-  if (pick) openAlbum(pick.dataset.album);
+  if (pick){
+    if (pick.closest('#swPanel')){ abrirMenu(null); cerrarBurger(); }   // elegir un disco cierra el panel
+    openAlbum(pick.dataset.album);
+    return;
+  }
+
+  /* un clic fuera de la barra cierra el panel */
+  if (menuAbierto !== null && !e.target.closest('#switcher')) abrirMenu(null);
 });
 
 document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && menuAbierto !== null){ abrirMenu(null); return; }
   if (current === null) return;
   if (e.key === 'Escape') goHome();
   if (e.key === 'ArrowRight') el('next').click();
