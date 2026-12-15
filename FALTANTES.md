@@ -4,31 +4,33 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Please Please Me (The Beatles, 1963)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## With the Beatles (The Beatles, 1963)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## A Hard Day's Night (The Beatles, 1964)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Duracion (30 min): la pagina no aclara si es la del disco britanico o la del estadounidense
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
 ## Beatles for Sale (The Beatles, 1964)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones); verificado solo en parte, revisar los titulos de las versiones
 
 ## Rubber Soul (The Beatles, 1965)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Duracion (35 min): la pagina no dice expresamente que sea la version britanica
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
@@ -97,25 +99,25 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## Led Zeppelin (Led Zeppelin, 1969)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
 - Duraciones de cada cancion
 
 ## Led Zeppelin II (Led Zeppelin, 1969)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
 - Duraciones de cada cancion
 
 ## Led Zeppelin III (Led Zeppelin, 1970)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
 - Duraciones de cada cancion
 
 ## Led Zeppelin IV (Led Zeppelin, 1971)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron de memoria)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
 - Duraciones de cada cancion
 
@@ -156,25 +158,26 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## La voz de los '80 (Los Prisioneros, 1984)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## Pateando piedras (Los Prisioneros, 1986)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## La cultura de la basura (Los Prisioneros, 1987)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Duracion total: la pagina de Wikipedia no la trae, queda vacia
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 
 ## Corazones (Los Prisioneros, 1990)
 
-- Edicion, genero y duracion (no hay imagen de revista, no se completaron)
+- Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)
 

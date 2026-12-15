@@ -1181,14 +1181,6 @@ main{ max-width:var(--maxw); margin:0 auto; padding:10px 24px 60px; }
 
 /* =========================== FICHA =========================== */
 .album{ padding-top:18px; }
-.back{
-  font-family:'Oswald',sans-serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
-  background:transparent; border:1px solid var(--line); color:var(--ink-dim);
-  padding:8px 15px; border-radius:999px; cursor:pointer; margin-bottom:22px;
-  transition:all .3s ease;
-}
-.back:hover{ color:var(--ink); border-color:var(--accent); }
-
 .spread{
   display:grid; grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr); gap:34px;
   align-items:start;
@@ -1214,7 +1206,7 @@ main{ max-width:var(--maxw); margin:0 auto; padding:10px 24px 60px; }
   padding-top:12px; border-top:1px solid var(--line);
   display:inline-block; padding-right:40px;
 }
-.meta{ margin:6px 0 0; font-style:italic; color:var(--ink-dim); font-size:15px; }
+.meta{ margin:0 0 10px; font-style:italic; color:var(--ink-dim); font-size:15px; }
 
 /* bloques de papel */
 .block{
