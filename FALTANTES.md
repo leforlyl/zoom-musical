@@ -93,7 +93,7 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 
 ## La cultura de la basura (Los Prisioneros, 1987)
 
-- Duracion total: la pagina de Wikipedia no la trae, queda vacia
+- Duracion total: 59 min, tomada de la ficha de Wikipedia en espanol (58:47, version original). La suma de los tiempos por tema de esa misma pagina da cerca de 59:39 y sus subtotales por lado dan 56:32, asi que el dato no es del todo consistente
 - Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de la pagina de Wikipedia en ingles de cada disco (sin duraciones)

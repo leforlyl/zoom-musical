@@ -6,6 +6,9 @@
 const $  = (s) => document.querySelector(s);
 const el = (id) => document.getElementById(id);
 
+/* Los discos con oculto: true no se muestran (grid, menu, busqueda, portada). */
+for (let i = ALBUMS.length - 1; i >= 0; i--) if (ALBUMS[i].oculto) ALBUMS.splice(i, 1);
+
 const byId = (id) => ALBUMS.find(a => a.id === id);
 
 /* Version de las imagenes. Subir este numero cuando se reemplace una

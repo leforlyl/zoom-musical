@@ -599,6 +599,7 @@ const ALBUMS = [
 /* ---------- MORE (MAQUETA) */
 {
   id: 'more',
+  oculto: true,  /* oculto por ahora: quitar esta linea para mostrarlo */
   artist: 'Pink Floyd',
   title: 'More',
   year: 1969,
@@ -617,6 +618,7 @@ const ALBUMS = [
 /* ---------- UMMAGUMMA (MAQUETA) */
 {
   id: 'ummagumma',
+  oculto: true,  /* oculto por ahora: quitar esta linea para mostrarlo */
   artist: 'Pink Floyd',
   title: 'Ummagumma',
   year: 1969,
@@ -1640,7 +1642,7 @@ const ALBUMS = [
   year: 1987,
   released: '3 de diciembre de 1987',
   genre: 'Rock &middot; New wave &middot; Techno &middot; Ska',
-  length: '',
+  length: '59 min',
   issue: '',
   navLabel: 'La cultura de la basura',
   photo: 'assets/photos/culturabasura.jpg',
@@ -1917,6 +1919,7 @@ const ALBUMS = [
 /* ---------- LOS PRISIONEROS (MAQUETA) */
 {
   id: 'losprisioneros2003',
+  oculto: true,  /* oculto por ahora: quitar esta linea para mostrarlo */
   artist: 'Los Prisioneros',
   title: 'Los Prisioneros',
   year: 2003,
@@ -1935,6 +1938,7 @@ const ALBUMS = [
 /* ---------- MANZANA (MAQUETA) */
 {
   id: 'manzana',
+  oculto: true,  /* oculto por ahora: quitar esta linea para mostrarlo */
   artist: 'Los Prisioneros',
   title: 'Manzana',
   year: 2004,
@@ -1953,6 +1957,7 @@ const ALBUMS = [
 /* ---------- THE ENDLESS RIVER (MAQUETA) */
 {
   id: 'endlessriver',
+  oculto: true,  /* oculto por ahora: quitar esta linea para mostrarlo */
   artist: 'Pink Floyd',
   title: 'The Endless River',
   year: 2014,
