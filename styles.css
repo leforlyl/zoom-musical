@@ -464,34 +464,38 @@ body[data-theme="rubbersoul"]{
   --velo-1:rgba(10,22,8,.62); --velo-2:rgba(10,22,8,.82);
 }
 
-/* ---------- TEMA: THE PIPER AT THE GATES OF DAWN (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: THE PIPER AT THE GATES OF DAWN ---------- */
 body[data-theme="pipergates"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#2a1710; --bg2:#1d0f09;
+  --ink:#f6ead2; --ink-dim:#dcc8a6;
+  --paper:#f3e6cc; --paper-ink:#2b160d; --paper-dim:#76604a;
+  --accent:#e8502d; --accent2:#f0c36a;
+  --on-accent:#1a0d07;
+  --ink-accent:#ff8a63;
+  --line:rgba(246,234,210,.24);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/pipergates.jpg');
+  --velo-1:rgba(32,14,8,.5); --velo-2:rgba(32,14,8,.8);
 }
 
-/* ---------- TEMA: A SAUCERFUL OF SECRETS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: A SAUCERFUL OF SECRETS ---------- */
 body[data-theme="saucerful"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#0e1f1a; --bg2:#08150f;
+  --ink:#f1ead6; --ink-dim:#bfcdb8;
+  --paper:#e8e0c8; --paper-ink:#14241c; --paper-dim:#5d6b5a;
+  --accent:#e9863a; --accent2:#8fcf9a;
+  --on-accent:#150d06;
+  --ink-accent:#f6a566;
+  --line:rgba(241,234,214,.22);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/saucerful.jpg');
+  --velo-1:rgba(7,22,18,.55); --velo-2:rgba(7,22,18,.82);
 }
 
 /* ---------- TEMA: MORE (MAQUETA) ---------- */
@@ -524,64 +528,72 @@ body[data-theme="ummagumma"]{
   --cover-radius:2px;
 }
 
-/* ---------- TEMA: ATOM HEART MOTHER (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: ATOM HEART MOTHER ---------- */
 body[data-theme="atomheart"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#1f3d2b; --bg2:#16301f;
+  --ink:#f6f1dc; --ink-dim:#cfe0c9;
+  --paper:#f4eed8; --paper-ink:#1b3324; --paper-dim:#5f7463;
+  --accent:#f2c84b; --accent2:#8ec5f0;
+  --on-accent:#1a1507;
+  --ink-accent:#ffdc7a;
+  --line:rgba(246,241,220,.24);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/atomheart.jpg');
+  --velo-1:rgba(14,38,24,.5); --velo-2:rgba(14,38,24,.8);
 }
 
-/* ---------- TEMA: OBSCURED BY CLOUDS (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: OBSCURED BY CLOUDS ---------- */
 body[data-theme="obscured"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#101c17; --bg2:#09130f;
+  --ink:#eee8d6; --ink-dim:#b4c0b0;
+  --paper:#e6e0cc; --paper-ink:#15221c; --paper-dim:#5c685f;
+  --accent:#ee6b5a; --accent2:#b9c98a;
+  --on-accent:#18090a;
+  --ink-accent:#ff9a8a;
+  --line:rgba(238,232,214,.22);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/obscured.jpg');
+  --velo-1:rgba(8,16,13,.55); --velo-2:rgba(8,16,13,.84);
 }
 
-/* ---------- TEMA: A MOMENTARY LAPSE OF REASON (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: A MOMENTARY LAPSE OF REASON ---------- */
 body[data-theme="momentary"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#2a1636; --bg2:#1d0e27;
+  --ink:#f6ebdc; --ink-dim:#d4c1dc;
+  --paper:#efe0c8; --paper-ink:#2a1636; --paper-dim:#715a78;
+  --accent:#e8a15a; --accent2:#c9a4e8;
+  --on-accent:#1b0f08;
+  --ink-accent:#ffc283;
+  --line:rgba(246,235,220,.24);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/momentary.jpg');
+  --velo-1:rgba(34,16,46,.5); --velo-2:rgba(34,16,46,.8);
 }
 
-/* ---------- TEMA: THE DIVISION BELL (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: THE DIVISION BELL ---------- */
 body[data-theme="divisionbell"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
-  --font-display:'Archivo Black', sans-serif;
+  --bg:#1c2632; --bg2:#121a24;
+  --ink:#eef0ec; --ink-dim:#b9c4cf;
+  --paper:#e9e6dc; --paper-ink:#1a2430; --paper-dim:#5d6873;
+  --accent:#d9763b; --accent2:#9fbad6;
+  --on-accent:#160b05;
+  --ink-accent:#f09a62;
+  --line:rgba(238,240,236,.24);
+  --font-display:'Alfa Slab One', serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
-  --cover-radius:2px;
+  --title-style:italic;
+  --cover-radius:3px;
+  --fondo:url('assets/backgrounds/divisionbell.jpg');
+  --velo-1:rgba(14,21,31,.55); --velo-2:rgba(14,21,31,.82);
 }
 
 /* ---------- TEMA: THE ENDLESS RIVER (MAQUETA) ---------- */

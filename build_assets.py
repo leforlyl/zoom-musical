@@ -115,6 +115,12 @@ WYWH = carpeta('Pink Floyd/Wish you')
 ANIMALS = carpeta('Pink Floyd/Animals')
 WALL = carpeta('Pink Floyd/The Wall')
 FINALCUT = carpeta('Pink Floyd/The Final Cut')
+PIPER = carpeta('Pink Floyd/The Piper')
+SAUCER = carpeta('Pink Floyd/A Saucerful')
+ATOMH = carpeta('Pink Floyd/Atom Heart')
+OBSCURED = carpeta('Pink Floyd/Obscured')
+MOMENT = carpeta('Pink Floyd/A Momentary')
+DIVBELL = carpeta('Pink Floyd/The Division')
 SONGS = carpeta('Stevie Wonder/Songs')
 LZ1 = carpeta('Led Zeppelin/Led Zeppelin I (')
 LZ2 = carpeta('Led Zeppelin/Led Zeppelin II (')
@@ -195,6 +201,37 @@ ALBUMES = {
         'cover': ANIMALS + '/Portada_Pink_Floyd_Animals_1977.jpg',
         'fondo': ANIMALS + '/Fondo Animals.jpeg',
         'foto': ANIMALS + '/Foto_Pink_Floyd_Animals.jpg',
+    },
+    # el fondo trae nombre generico (exec-...): se tomo por ser la imagen apaisada de 1672x941
+    'pipergates': {
+        'cover': PIPER + '/gates of dawn portada.jpeg',
+        'fondo': PIPER + '/exec-aebed971-c05f-4b75-932c-49dd48a1cc20.png',
+        'foto': PIPER + '/gates of dawn foto.jpg',
+    },
+    'saucerful': {
+        'cover': SAUCER + '/saucerful of secrets portada.jpeg',
+        'fondo': SAUCER + '/exec-df27fb21-7e97-4121-ac98-16171abf4b76.png',
+        'foto': SAUCER + '/saucerful of secrets foto 1.webp',
+    },
+    'atomheart': {
+        'cover': ATOMH + '/atom heart mother portada.jpeg',
+        'fondo': ATOMH + '/exec-135166a4-3b44-4a76-82cc-add90b91d3c0.png',
+        'foto': ATOMH + '/atom heart mother foto.jpg',
+    },
+    'obscured': {
+        'cover': OBSCURED + '/obscured by cloud portada.jpg',
+        'fondo': OBSCURED + '/exec-a0006391-8529-40d3-8cad-01d31b27153e.png',
+        'foto': OBSCURED + '/obscured by cloud foto 1.webp',
+    },
+    'momentary': {
+        'cover': MOMENT + '/a momentary lapse portada.jpeg',
+        'fondo': MOMENT + '/exec-e6a45103-50dc-48f5-8404-eef255084ac9.png',
+        'foto': MOMENT + '/a momentary lapse foto.jpeg',
+    },
+    'divisionbell': {
+        'cover': DIVBELL + '/the division bell portada.jpeg',
+        'fondo': DIVBELL + '/exec-f8fa0ca7-a9a2-4b8d-96a6-b0c0d249eba7.png',
+        'foto': DIVBELL + '/the division bell foto.webp',
     },
     'wall': {
         'cover': WALL + '/Portada_Pink_Floyd_The_Wall_1979.jpg',
@@ -339,8 +376,8 @@ DESTINOS = {
 
 
 def redimensionar(origen, destino, ancho_max):
-    # pymupdf no abre .avif: esos archivos se pasan por Pillow
-    if origen.lower().endswith('.avif'):
+    # pymupdf no abre .avif ni .webp: esos archivos se pasan por Pillow
+    if origen.lower().endswith(('.avif', '.webp')):
         from PIL import Image
         im = Image.open(origen).convert('RGB')
         if im.width > ancho_max:

@@ -77,7 +77,7 @@
     "disco": "The Piper at the Gates of Dawn",
     "anio": 1967,
     "carpeta": "Pink Floyd/The Piper",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "whitealbum",
@@ -93,7 +93,7 @@
     "disco": "A Saucerful of Secrets",
     "anio": 1968,
     "carpeta": "Pink Floyd/A Saucerful",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "abbeyroad",
@@ -149,7 +149,7 @@
     "disco": "Atom Heart Mother",
     "anio": 1970,
     "carpeta": "Pink Floyd/Atom Heart",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "ledzeppelin3",
@@ -181,7 +181,7 @@
     "disco": "Obscured by Clouds",
     "anio": 1972,
     "carpeta": "Pink Floyd/Obscured",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "darkside",
@@ -317,7 +317,7 @@
     "disco": "A Momentary Lapse of Reason",
     "anio": 1987,
     "carpeta": "Pink Floyd/A Momentary",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "culturabasura",
@@ -365,7 +365,7 @@
     "disco": "The Division Bell",
     "anio": 1994,
     "carpeta": "Pink Floyd/The Division",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "suenostereo",

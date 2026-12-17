@@ -11,7 +11,7 @@ const byId = (id) => ALBUMS.find(a => a.id === id);
 /* Version de las imagenes. Subir este numero cuando se reemplace una
    portada o una foto, si no el navegador sigue mostrando la vieja.
    En el archivo portable las rutas son data: y no se les agrega nada. */
-const ASSET_V = 20;
+const ASSET_V = 21;
 const conVersion = (ruta) =>
   ruta.startsWith('data:') ? ruta : ruta + '?v=' + ASSET_V;
 

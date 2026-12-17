@@ -34,20 +34,6 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Resena y La Seleccion: redactadas sin revista de origen, pendientes de revision
 - Tracklist: tomado de Wikipedia en ingles (version UK original, sin duraciones)
 
-## The Piper at the Gates of Dawn (Pink Floyd, 1967)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## A Saucerful of Secrets (Pink Floyd, 1968)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
 ## More (Pink Floyd, 1969)
 
 - Carpeta del disco: no existe (sin imagen de la revista ni portada)
@@ -56,34 +42,6 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Resena, tracklist y La Seleccion
 
 ## Ummagumma (Pink Floyd, 1969)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Atom Heart Mother (Pink Floyd, 1970)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Obscured by Clouds (Pink Floyd, 1972)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## A Momentary Lapse of Reason (Pink Floyd, 1987)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## The Division Bell (Pink Floyd, 1994)
 
 - Carpeta del disco: no existe (sin imagen de la revista ni portada)
 - Portada
@@ -204,3 +162,13 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Signos: 10 de noviembre de 1986, segun Wikipedia en espanol (no nombra el pais) y otras fuentes; Wikipedia en ingles solo da el mes
 - Nada Personal, Let It Be, Help!, Revolver, White Album, Abbey Road, A Hard Day's Night, Led Zeppelin IV, The Wall, Sueno Stereo, Corazones, Cultura de la basura: la pagina da la fecha sin nombrar el pais, se tomo la fecha principal.
 
+
+## Pink Floyd, seis discos publicados sin revista (Piper, Saucerful, Atom Heart Mother, Obscured, Momentary Lapse, Division Bell)
+
+- Fechas, duraciones, generos y tracklists vienen de Wikipedia en ingles (fecha del Reino Unido). Los tracklists de cinco discos (todos menos Obscured by Clouds) no se leyeron literalmente en la pagina: conviene revisarlos.
+- Resenas y La Seleccion redactadas por Claude a partir de datos de Wikipedia; sin pasada de revision del usuario.
+- Edicion (issue): vacia, no hay revista.
+- Obscured by Clouds: la portada que llego mide solo 300x300 px (baja resolucion).
+- A Momentary Lapse of Reason: el pie de la foto dice "Camas en una playa" porque no consta quien aparece.
+- Pies de foto "Pink Floyd" sin ano: no se verifico cuando se tomaron.
+- Los fondos son imagenes de 1672x941 con nombre generico (exec-...), tomadas como fondo por tamano.

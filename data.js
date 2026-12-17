@@ -409,21 +409,45 @@ const ALBUMS = [
   cover: 'assets/covers/mmt.jpg'
 },
 
-/* ---------- THE PIPER AT THE GATES OF DAWN (MAQUETA) */
+/* ---------- THE PIPER AT THE GATES OF DAWN */
 {
   id: 'pipergates',
   artist: 'Pink Floyd',
   title: 'The Piper at the Gates of Dawn',
   year: 1967,
-  genre: '',
-  length: '',
+  released: '4 de agosto de 1967',
+  genre: 'Rock psicodélico &middot; Space rock &middot; Rock experimental',
+  length: '42 min',
   issue: '',
   navLabel: 'The Piper at the Gates of Dawn',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/pipergates.jpg',
+  photoCaption: 'Pink Floyd',
+  resena: [
+    'El debut de Pink Floyd se grabó en los estudios EMI de Abbey Road, en Londres, entre febrero y mayo de 1967, con Norman Smith como productor. Syd Barrett escribió casi todas las canciones, y su mirada de cuento infantil, de espacio y de fantasía le da al disco un tono que no se parece a ningún otro de la época.',
+    'Entre canciones breves y juguetonas aparece Interstellar Overdrive, una pieza de casi diez minutos que deja a la banda improvisar sin red. Ese contraste entre lo ingenuo y lo vertiginoso es lo que hace de este álbum el retrato de un grupo recién nacido, todavía con Barrett al frente.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Astronomy Dominé', ''],
+      ['Lucifer Sam', ''],
+      ['Matilda Mother', ''],
+      ['Flaming', ''],
+      ['Pow R. Toc H.', ''],
+      ['Take Up Thy Stethoscope and Walk', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Interstellar Overdrive', ''],
+      ['The Gnome', ''],
+      ['Chapter 24', ''],
+      ['The Scarecrow', ''],
+      ['Bike', '']
+    ]}
+  ],
+  picks: [
+    ['Interstellar Overdrive', 'Casi diez minutos de improvisación que abren el camino al sonido espacial de la banda.'],
+    ['Astronomy Dominé', 'Una apertura lenta y brumosa que ya muestra el universo propio de Barrett.'],
+    ['Lucifer Sam', 'Un rock ágil y misterioso, con una guitarra que merodea como el gato del título.']
+  ],
   cover: 'assets/covers/pipergates.jpg'
 },
 
@@ -488,21 +512,41 @@ const ALBUMS = [
   cover: 'assets/covers/whitealbum.jpg'
 },
 
-/* ---------- A SAUCERFUL OF SECRETS (MAQUETA) */
+/* ---------- A SAUCERFUL OF SECRETS */
 {
   id: 'saucerful',
   artist: 'Pink Floyd',
   title: 'A Saucerful of Secrets',
   year: 1968,
-  genre: '',
-  length: '',
+  released: '28 de junio de 1968',
+  genre: 'Rock psicodélico &middot; Space rock &middot; Rock experimental',
+  length: '39 min',
   issue: '',
   navLabel: 'A Saucerful of Secrets',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/saucerful.jpg',
+  photoCaption: 'Pink Floyd',
+  resena: [
+    'El segundo disco de Pink Floyd es un álbum de transición. David Gilmour se sumó en diciembre de 1967 como quinto integrante y Syd Barrett dejó la banda a fines de enero de 1968, así que el grupo grabó este trabajo entre dos épocas. Norman Smith produjo de nuevo, y Gilmour participa en todas las canciones salvo dos.',
+    'La pieza que da nombre al disco, de casi doce minutos y dividida en cuatro secciones, muestra a la banda cambiando las canciones cortas por construcciones largas de ruido, silencio y coros. Set the Controls for the Heart of the Sun es el único tema en el que tocan los cinco.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Let There Be More Light', ''],
+      ['Remember a Day', ''],
+      ['Set the Controls for the Heart of the Sun', ''],
+      ['Corporal Clegg', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['A Saucerful of Secrets', ''],
+      ['See-Saw', ''],
+      ['Jugband Blues', '']
+    ]}
+  ],
+  picks: [
+    ['A Saucerful of Secrets', 'Una suite en cuatro secciones que va del caos a un final coral y solemne.'],
+    ['Set the Controls for the Heart of the Sun', 'Un pulso hipnótico y percusivo, tocado por los cinco integrantes.'],
+    ['Remember a Day', 'Una balada suave y nostálgica, con un aire de recuerdo de infancia.']
+  ],
   cover: 'assets/covers/saucerful.jpg'
 },
 
@@ -706,21 +750,39 @@ const ALBUMS = [
   cover: 'assets/covers/letitbe.jpg'
 },
 
-/* ---------- ATOM HEART MOTHER (MAQUETA) */
+/* ---------- ATOM HEART MOTHER */
 {
   id: 'atomheart',
   artist: 'Pink Floyd',
   title: 'Atom Heart Mother',
   year: 1970,
-  genre: '',
-  length: '',
+  released: '2 de octubre de 1970',
+  genre: 'Rock progresivo &middot; Rock experimental',
+  length: '52 min',
   issue: '',
   navLabel: 'Atom Heart Mother',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/atomheart.jpg',
+  photoCaption: 'Pink Floyd',
+  resena: [
+    'Atom Heart Mother se grabó en los estudios EMI de Abbey Road entre marzo y julio de 1970, y fue el primer disco de Pink Floyd en llegar al número uno de las listas británicas. Ocupa todo el primer lado una suite con el mismo nombre del álbum, de casi veinticuatro minutos y seis partes.',
+    'Para esa pieza la banda trabajó con Ron Geesin, coautor de la composición, y con el coro de John Alldis, que toma buena parte de las melodías principales. El segundo lado vuelve a un formato más cercano a la canción, con tres temas del grupo y el collage sonoro de Alan\'s Psychedelic Breakfast, de trece minutos.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Atom Heart Mother', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['If', ''],
+      ['Summer \'68', ''],
+      ['Fat Old Sun', ''],
+      ['Alan\'s Psychedelic Breakfast', '']
+    ]}
+  ],
+  picks: [
+    ['Atom Heart Mother', 'Una suite de casi veinticuatro minutos donde conviven rock, orquesta y coro.'],
+    ['Fat Old Sun', 'Una canción tranquila y luminosa, con una guitarra que crece despacio hacia el final.'],
+    ['Alan\'s Psychedelic Breakfast', 'Un desayuno convertido en música, en tres partes y con ruidos cotidianos de cocina.']
+  ],
   cover: 'assets/covers/atomheart.jpg'
 },
 
@@ -835,21 +897,44 @@ const ALBUMS = [
   cover: 'assets/covers/ledzeppelin4.jpg'
 },
 
-/* ---------- OBSCURED BY CLOUDS (MAQUETA) */
+/* ---------- OBSCURED BY CLOUDS */
 {
   id: 'obscured',
   artist: 'Pink Floyd',
   title: 'Obscured by Clouds',
   year: 1972,
-  genre: '',
-  length: '',
+  released: '2 de junio de 1972',
+  genre: 'Rock progresivo &middot; Folk rock',
+  length: '40 min',
   issue: '',
   navLabel: 'Obscured by Clouds',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/obscured.jpg',
+  photoCaption: 'Pink Floyd',
+  resena: [
+    'Obscured by Clouds nació como banda sonora de la película La Vallée. Pink Floyd lo grabó entre febrero y abril de 1972 en el Château d\'Hérouville, en Francia, y lo mezcló en Londres a comienzos de abril. La producción corrió por cuenta de la propia banda.',
+    'Al ser música pensada para el cine, el disco alterna temas instrumentales con canciones más breves y directas, de aire folk y rock. Es un álbum corto y sin grandes pretensiones, que muestra a un grupo trabajando con calma entre dos de sus discos más ambiciosos.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Obscured by Clouds', ''],
+      ['When You\'re In', ''],
+      ['Burning Bridges', ''],
+      ['The Gold It\'s in the...', ''],
+      ['Wot\'s... Uh the Deal?', ''],
+      ['Mudmen', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Childhood\'s End', ''],
+      ['Free Four', ''],
+      ['Stay', ''],
+      ['Absolutely Curtains', '']
+    ]}
+  ],
+  picks: [
+    ['Wot\'s... Uh the Deal?', 'Una balada acústica de coros suaves y una guitarra muy cuidada.'],
+    ['Free Four', 'El tema más directo del disco, con un ritmo ligero y una letra inquieta.'],
+    ['Childhood\'s End', 'Un rock de guitarras y teclados que abre la segunda cara con más fuerza.']
+  ],
   cover: 'assets/covers/obscured.jpg'
 },
 
@@ -1395,21 +1480,45 @@ const ALBUMS = [
   cover: 'assets/covers/pateandopiedras.jpg'
 },
 
-/* ---------- A MOMENTARY LAPSE OF REASON (MAQUETA) */
+/* ---------- A MOMENTARY LAPSE OF REASON */
 {
   id: 'momentary',
   artist: 'Pink Floyd',
   title: 'A Momentary Lapse of Reason',
   year: 1987,
-  genre: '',
-  length: '',
+  released: '7 de septiembre de 1987',
+  genre: 'Rock progresivo',
+  length: '51 min',
   issue: '',
   navLabel: 'A Momentary Lapse of Reason',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/momentary.jpg',
+  photoCaption: 'Camas en una playa',
+  resena: [
+    'A Momentary Lapse of Reason es el primer disco de Pink Floyd grabado sin Roger Waters. David Gilmour lo produjo junto a Bob Ezrin, y Richard Wright volvió a la banda como músico de sesión pagado. Gran parte de las grabaciones se hizo en Astoria, la casa flotante de Gilmour, además de Mayfair Studios en Londres y A&M Studios en Los Ángeles.',
+    'El resultado es un disco de sonido pulido y de ritmos más medidos, con canciones largas que alternan guitarras amplias y teclados. Cierra con Sorrow, de casi nueve minutos, uno de los temas más intensos del álbum.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Signs of Life', ''],
+      ['Learning to Fly', ''],
+      ['The Dogs of War', ''],
+      ['One Slip', ''],
+      ['On the Turning Away', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Yet Another Movie', ''],
+      ['Round and Around', ''],
+      ['A New Machine, Part 1', ''],
+      ['Terminal Frost', ''],
+      ['A New Machine, Part 2', ''],
+      ['Sorrow', '']
+    ]}
+  ],
+  picks: [
+    ['Learning to Fly', 'Una canción luminosa y con mucho aire, que abre el disco con paso firme.'],
+    ['On the Turning Away', 'Una balada que parte contenida y termina en un solo largo de guitarra.'],
+    ['Sorrow', 'Un cierre pesado y lento, con guitarras que se despliegan durante casi nueve minutos.']
+  ],
   cover: 'assets/covers/momentary.jpg'
 },
 
@@ -1614,21 +1723,43 @@ const ALBUMS = [
   cover: 'assets/covers/dynamo.jpg'
 },
 
-/* ---------- THE DIVISION BELL (MAQUETA) */
+/* ---------- THE DIVISION BELL */
 {
   id: 'divisionbell',
   artist: 'Pink Floyd',
   title: 'The Division Bell',
   year: 1994,
-  genre: '',
-  length: '',
+  released: '28 de marzo de 1994',
+  genre: 'Rock progresivo &middot; New age',
+  length: '66 min',
   issue: '',
   navLabel: 'The Division Bell',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/divisionbell.jpg',
+  photoCaption: 'Pink Floyd',
+  resena: [
+    'The Division Bell se grabó a lo largo de 1993, entre enero y diciembre, en varios lugares de Londres como Britannia Row, Astoria y Abbey Road, además de Metropolis y The Creek. David Gilmour y Bob Ezrin firmaron la producción.',
+    'Es un disco de tonos calmados y atmósferas amplias, con letras escritas en parte por Polly Samson. Richard Wright canta en Wearing the Inside Out, Keep Talking incluye fragmentos de la voz de Stephen Hawking, y el álbum termina con High Hopes, el tema más largo, de más de ocho minutos.'
+  ],
+  tracks: [
+    { side: null, items: [
+      ['Cluster One', ''],
+      ['What Do You Want from Me', ''],
+      ['Poles Apart', ''],
+      ['Marooned', ''],
+      ['A Great Day for Freedom', ''],
+      ['Wearing the Inside Out', ''],
+      ['Take It Back', ''],
+      ['Coming Back to Life', ''],
+      ['Keep Talking', ''],
+      ['Lost for Words', ''],
+      ['High Hopes', '']
+    ]}
+  ],
+  picks: [
+    ['High Hopes', 'Un cierre solemne de ocho minutos y medio, con una campana que marca el paso.'],
+    ['Keep Talking', 'Un tema de ritmo firme donde la voz de Hawking dialoga con la guitarra.'],
+    ['Marooned', 'Un instrumental de guitarra lenta y espaciosa, hecho de silencios y eco.']
+  ],
   cover: 'assets/covers/divisionbell.jpg'
 },
 
