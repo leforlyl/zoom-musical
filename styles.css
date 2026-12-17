@@ -684,79 +684,89 @@ body[data-theme="ledzeppelin4"]{
   --velo-1:rgba(20,16,10,.62); --velo-2:rgba(20,16,10,.80);
 }
 
-/* ---------- TEMA: HOUSES OF THE HOLY (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: HOUSES OF THE HOLY ---------- */
 body[data-theme="housesoftheholy"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2a1a14; --bg2:#1d110c;
+  --ink:#f7ecd8; --ink-dim:#dcc7ad;
+  --paper:#f1e3c8; --paper-ink:#2a1810; --paper-dim:#7a5f48;
+  --accent:#f08a3c; --accent2:#5fc2b0;
+  --on-accent:#1a0e07;
+  --ink-accent:#ffab6a;
+  --line:rgba(247,236,216,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/housesoftheholy.jpg');
+  --velo-1:rgba(30,12,6,.5); --velo-2:rgba(30,12,6,.8);
 }
 
-/* ---------- TEMA: PHYSICAL GRAFFITI (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PHYSICAL GRAFFITI ---------- */
 body[data-theme="physicalgraffiti"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#1e1712; --bg2:#140f0b;
+  --ink:#f3e8d3; --ink-dim:#cdbb9e;
+  --paper:#ebdfc6; --paper-ink:#21180f; --paper-dim:#6e5d45;
+  --accent:#e0a64a; --accent2:#c4562c;
+  --on-accent:#17100a;
+  --ink-accent:#f2c274;
+  --line:rgba(243,232,211,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/physicalgraffiti.jpg');
+  --velo-1:rgba(18,12,8,.55); --velo-2:rgba(18,12,8,.82);
 }
 
-/* ---------- TEMA: PRESENCE (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: PRESENCE ---------- */
 body[data-theme="presence"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#17302c; --bg2:#0f221f;
+  --ink:#f2efe2; --ink-dim:#c3d1c7;
+  --paper:#ece6d6; --paper-ink:#17302c; --paper-dim:#5d7068;
+  --accent:#c04a7e; --accent2:#cfd8c8;
+  --on-accent:#fff6f0;
+  --ink-accent:#e883ab;
+  --line:rgba(242,239,226,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/presence.jpg');
+  --velo-1:rgba(14,34,31,.55); --velo-2:rgba(14,34,31,.82);
 }
 
-/* ---------- TEMA: IN THROUGH THE OUT DOOR (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: IN THROUGH THE OUT DOOR ---------- */
 body[data-theme="inthroughtheoutdoor"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#2b1a10; --bg2:#1d110a;
+  --ink:#f5e8d2; --ink-dim:#d3bd9c;
+  --paper:#eddcbc; --paper-ink:#2b1a10; --paper-dim:#765f45;
+  --accent:#e0b070; --accent2:#b5382a;
+  --on-accent:#1a0f07;
+  --ink-accent:#f2cb92;
+  --line:rgba(245,232,210,.24);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/inthroughtheoutdoor.jpg');
+  --velo-1:rgba(26,14,8,.55); --velo-2:rgba(26,14,8,.82);
 }
 
-/* ---------- TEMA: CODA (MAQUETA) ---------- */
-/* MAQUETA: fondo liso y claro, solo para que la pagina se lea.
-   Sin --fondo, velos, grano ni sombras: eso va en la segunda pasada. */
+/* ---------- TEMA: CODA ---------- */
 body[data-theme="coda"]{
-  --bg:#f1ede4; --bg2:#f7f4ee;
-  --ink:#1f1d1a; --ink-dim:#4d483f;
-  --paper:#fbf9f4; --paper-ink:#1f1d1a; --paper-dim:#625c52;
-  --accent:#8a2f1d; --accent2:#8a2f1d;
-  --line:rgba(31,29,26,.22);
+  --bg:#16130d; --bg2:#0d0b07;
+  --ink:#f1e8d4; --ink-dim:#c4b799;
+  --paper:#e9dfc6; --paper-ink:#1d1810; --paper-dim:#6b5f45;
+  --accent:#d6a24a; --accent2:#8c2a22;
+  --on-accent:#16100a;
+  --ink-accent:#ecc078;
+  --line:rgba(241,232,212,.22);
   --font-display:'Archivo Black', sans-serif;
   --font-title:'Abril Fatface', serif;
-  --title-style:normal;
+  --title-style:italic;
   --cover-radius:2px;
+  --fondo:url('assets/backgrounds/coda.jpg');
+  --velo-1:rgba(10,9,6,.4); --velo-2:rgba(10,9,6,.75);
 }
 
 /* ---------- TEMA: LA VOZ DE LOS '80 (calle en blanco y negro, rojo) ---------- */

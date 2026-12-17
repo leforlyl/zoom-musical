@@ -977,21 +977,42 @@ const ALBUMS = [
   cover: 'assets/covers/darkside.jpg'
 },
 
-/* ---------- HOUSES OF THE HOLY (MAQUETA) */
+/* ---------- HOUSES OF THE HOLY */
 {
   id: 'housesoftheholy',
   artist: 'Led Zeppelin',
   title: 'Houses of the Holy',
   year: 1973,
-  genre: '',
-  length: '',
+  released: '30 de marzo de 1973',
+  genre: 'Hard rock &middot; Art rock',
+  length: '41 min',
   issue: '',
   navLabel: 'Houses of the Holy',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/housesoftheholy.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'Houses of the Holy se grabó entre diciembre de 1971 y agosto de 1972, en parte con el estudio móvil de los Rolling Stones instalado en Stargroves y en Headley Grange, y en parte en los estudios Island y Olympic de Londres. Jimmy Page produjo el disco y Eddie Kramer se encargó de la mezcla.',
+    'La canción que da nombre al álbum se grabó en esas sesiones pero quedó fuera, y recién se publicó en Physical Graffiti, en 1975. Aun así, el disco muestra a la banda abriéndose a terrenos nuevos dentro del hard rock, con pasajes de aire más cercano al art rock.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['The Song Remains the Same', ''],
+      ['The Rain Song', ''],
+      ['Over the Hills and Far Away', ''],
+      ['The Crunge', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Dancing Days', ''],
+      ['D\'yer Mak\'er', ''],
+      ['No Quarter', ''],
+      ['The Ocean', '']
+    ]}
+  ],
+  picks: [
+    ['No Quarter', 'Siete minutos de atmósfera densa, con teclados lentos y una guitarra que se desliza entre ellos.'],
+    ['The Rain Song', 'Una balada larga y delicada, que crece en capas hasta un cierre amplio.'],
+    ['The Song Remains the Same', 'Un arranque veloz y brillante, lleno de guitarras entrelazadas.']
+  ],
   cover: 'assets/covers/housesoftheholy.jpg'
 },
 
@@ -1029,21 +1050,49 @@ const ALBUMS = [
   cover: 'assets/covers/wywh.jpg'
 },
 
-/* ---------- PHYSICAL GRAFFITI (MAQUETA) */
+/* ---------- PHYSICAL GRAFFITI */
 {
   id: 'physicalgraffiti',
   artist: 'Led Zeppelin',
   title: 'Physical Graffiti',
   year: 1975,
-  genre: '',
-  length: '',
+  released: '28 de febrero de 1975',
+  genre: 'Hard rock',
+  length: '83 min',
   issue: '',
   navLabel: 'Physical Graffiti',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/physicalgraffiti.jpg',
+  photoCaption: 'Led Zeppelin en concierto',
+  resena: [
+    'Physical Graffiti es un álbum doble. Ocho canciones nuevas se grabaron en enero y febrero de 1974 en Headley Grange, con Ron Nevison como ingeniero, y la mezcla final se hizo en julio de ese año en los estudios Olympic de Londres, a cargo de Keith Harwood. Jimmy Page figura como productor.',
+    'Su salida se retrasó porque la carátula troquelada, con las ventanas de un edificio que dejan ver distintas imágenes, resultó difícil de fabricar. Quince canciones repartidas en cuatro lados reúnen el rock pesado, el blues y pasajes más lentos y atmosféricos.'
+  ],
+  tracks: [
+    { side: 'Disco 1', items: [
+      ['Custard Pie', ''],
+      ['The Rover', ''],
+      ['In My Time of Dying', ''],
+      ['Houses of the Holy', ''],
+      ['Trampled Under Foot', ''],
+      ['Kashmir', '']
+    ]},
+    { side: 'Disco 2', start: 7, items: [
+      ['In the Light', ''],
+      ['Bron-Yr-Aur', ''],
+      ['Down by the Seaside', ''],
+      ['Ten Years Gone', ''],
+      ['Night Flight', ''],
+      ['The Wanton Song', ''],
+      ['Boogie with Stu', ''],
+      ['Black Country Woman', ''],
+      ['Sick Again', '']
+    ]}
+  ],
+  picks: [
+    ['Kashmir', 'Un riff circular y majestuoso, apoyado en un ritmo que avanza sin apuro.'],
+    ['In My Time of Dying', 'Más de once minutos de blues pesado, con slide y una banda a pleno ritmo.'],
+    ['Ten Years Gone', 'Una canción melancólica de guitarras superpuestas y un tono de recuerdo.']
+  ],
   cover: 'assets/covers/physicalgraffiti.jpg'
 },
 
@@ -1100,21 +1149,41 @@ const ALBUMS = [
   cover: 'assets/covers/songs.jpg'
 },
 
-/* ---------- PRESENCE (MAQUETA) */
+/* ---------- PRESENCE */
 {
   id: 'presence',
   artist: 'Led Zeppelin',
   title: 'Presence',
   year: 1976,
-  genre: '',
-  length: '',
+  released: '2 de abril de 1976',
+  genre: 'Hard rock &middot; Blues rock',
+  length: '45 min',
   issue: '',
   navLabel: 'Presence',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/presence.jpg',
+  photoCaption: 'Led Zeppelin en directo',
+  resena: [
+    'Presence se grabó en solo dieciocho días, entre el 9 y el 27 de noviembre de 1975, en los estudios Musicland de Múnich. Robert Plant cantó sus partes en silla de ruedas, y Jimmy Page figura como productor.',
+    'Es un disco de guitarras en primer plano, que abre con Achilles Last Stand, de más de diez minutos, y cierra con Tea for One, de casi diez. Entre ambos hay rock directo, blues y un tono áspero que lo distingue de otros trabajos de la banda.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['Achilles Last Stand', ''],
+      ['For Your Life', ''],
+      ['Royal Orleans', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Nobody\'s Fault but Mine', ''],
+      ['Candy Store Rock', ''],
+      ['Hots on for Nowhere', ''],
+      ['Tea for One', '']
+    ]}
+  ],
+  picks: [
+    ['Achilles Last Stand', 'Una carrera de más de diez minutos, con guitarras superpuestas y un ritmo que no afloja.'],
+    ['Nobody\'s Fault but Mine', 'Un blues nervioso y rápido, con la guitarra y la armónica en pleno empuje.'],
+    ['Tea for One', 'Un blues lento y melancólico que cierra el disco con calma.']
+  ],
   cover: 'assets/covers/presence.jpg'
 },
 
@@ -1208,39 +1277,80 @@ const ALBUMS = [
   cover: 'assets/covers/wall.jpg'
 },
 
-/* ---------- IN THROUGH THE OUT DOOR (MAQUETA) */
+/* ---------- IN THROUGH THE OUT DOOR */
 {
   id: 'inthroughtheoutdoor',
   artist: 'Led Zeppelin',
   title: 'In Through the Out Door',
   year: 1979,
-  genre: '',
-  length: '',
+  released: '24 de agosto de 1979',
+  genre: 'Hard rock &middot; Art rock',
+  length: '43 min',
   issue: '',
   navLabel: 'In Through the Out Door',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/inthroughtheoutdoor.jpg',
+  photoCaption: 'Led Zeppelin',
+  resena: [
+    'In Through the Out Door se grabó en tres semanas, entre noviembre y diciembre de 1978, en los estudios Polar de Estocolmo, y después se mezcló en el estudio que Jimmy Page tenía en su casa de Plumpton. John Paul Jones coescribió seis de las siete canciones, y eso se nota en el protagonismo de los teclados.',
+    'El disco suena más abierto y sintetizado que los anteriores. Carouselambra, de más de diez minutos, es su pieza más larga, y All My Love y Fool in the Rain muestran un lado más melódico del grupo.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['In the Evening', ''],
+      ['South Bound Saurez', ''],
+      ['Fool in the Rain', ''],
+      ['Hot Dog', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Carouselambra', ''],
+      ['All My Love', ''],
+      ['I\'m Gonna Crawl', '']
+    ]}
+  ],
+  picks: [
+    ['In the Evening', 'Un comienzo largo y tenso, que crece desde un zumbido hasta un riff pesado.'],
+    ['Fool in the Rain', 'Una canción alegre, con ritmo de samba y un cambio de aire a mitad de camino.'],
+    ['All My Love', 'Una balada de teclados amplios y un coro muy cantable.']
+  ],
   cover: 'assets/covers/inthroughtheoutdoor.jpg'
 },
 
-/* ---------- CODA (MAQUETA) */
+/* ---------- CODA */
 {
   id: 'coda',
   artist: 'Led Zeppelin',
   title: 'Coda',
   year: 1982,
-  genre: '',
-  length: '',
+  released: '26 de noviembre de 1982',
+  genre: 'Hard rock',
+  length: '33 min',
   issue: '',
   navLabel: 'Coda',
-  photo: '',
-  photoCaption: '',
-  resena: [],
-  tracks: [],
-  picks: [],
+  photo: 'assets/photos/coda.jpg',
+  photoCaption: 'Recorte de prensa sobre John Bonham',
+  resena: [
+    'Coda se publicó para cumplir compromisos contractuales con Atlantic Records y para cubrir reclamos de impuestos por ganancias anteriores. Reúne material que había quedado fuera de los discos de estudio, junto a registros en vivo, y no es un álbum pensado como un conjunto.',
+    'We\'re Gonna Groove se grabó en vivo en el Royal Albert Hall el 9 de enero de 1970, y Wearing and Tearing salió de las sesiones de Polar de noviembre de 1978. Bonzo\'s Montreux, firmada por John Bonham, es una pieza de batería con efectos.'
+  ],
+  tracks: [
+    { side: 'Lado 1', items: [
+      ['We\'re Gonna Groove', ''],
+      ['Poor Tom', ''],
+      ['I Can\'t Quit You Baby', ''],
+      ['Walter\'s Walk', '']
+    ]},
+    { side: 'Lado 2', items: [
+      ['Ozone Baby', ''],
+      ['Darlene', ''],
+      ['Bonzo\'s Montreux', ''],
+      ['Wearing and Tearing', '']
+    ]}
+  ],
+  picks: [
+    ['Wearing and Tearing', 'Un rock veloz y crudo, de las últimas sesiones del grupo en estudio.'],
+    ['Bonzo\'s Montreux', 'Un solo de batería tratado con efectos, firmado por Bonham.'],
+    ['I Can\'t Quit You Baby', 'Un blues grabado en vivo, lento y de mucho peso.']
+  ],
   cover: 'assets/covers/coda.jpg'
 },
 

@@ -126,6 +126,11 @@ LZ1 = carpeta('Led Zeppelin/Led Zeppelin I (')
 LZ2 = carpeta('Led Zeppelin/Led Zeppelin II (')
 LZ3 = carpeta('Led Zeppelin/Led Zeppelin III (')
 LZ4 = carpeta('Led Zeppelin/Led Zeppelin IV (')
+HOUSES = carpeta('Led Zeppelin/Houses of the Holy')
+PHYSG = carpeta('Led Zeppelin/Physical Graffiti')
+PRESENCE = carpeta('Led Zeppelin/Presence')
+ITTOD = carpeta('Led Zeppelin/In Through')
+CODA = carpeta('Led Zeppelin/Coda')
 PRIS1 = carpeta('Los Prisioneros/La Voz')
 PRIS2 = carpeta('Los Prisioneros/Pateando')
 PRIS3 = carpeta('Los Prisioneros/La Cultura')
@@ -313,6 +318,33 @@ ALBUMES = {
         'fondo': LZ4 + '/Led Zeppelin IV fondo.png',
         'foto': LZ4 + '/led zeppelin iv foto.png',
     },
+    # los fondos traen nombre generico (exec-...): se tomaron por ser la imagen apaisada de 1672x941
+    # presence: la foto original trae abajo una franja con texto de copyright; se uso una copia recortada
+    'housesoftheholy': {
+        'cover': HOUSES + '/houses of the holy portada.png',
+        'fondo': HOUSES + '/exec-27a0a01a-e8ae-48b8-8d20-3e74409f9c7d.png',
+        'foto': HOUSES + '/houses of the holy foto.png',
+    },
+    'physicalgraffiti': {
+        'cover': PHYSG + '/physical graffiti portada.jpeg',
+        'fondo': PHYSG + '/exec-6bc2f7bc-d662-4acf-94bf-baae2ae3e2ca.png',
+        'foto': PHYSG + '/physical graffiti foto.webp',
+    },
+    'presence': {
+        'cover': PRESENCE + '/presence portada.jpeg',
+        'fondo': PRESENCE + '/exec-2a93e567-869d-4837-869e-fb1db4040717.png',
+        'foto': PRESENCE + '/presence foto recortada.jpg',
+    },
+    'inthroughtheoutdoor': {
+        'cover': ITTOD + '/in through the out door portada.jpeg',
+        'fondo': ITTOD + '/exec-9e3f38a9-74e0-4a9b-a458-3250fd96c4f1.png',
+        'foto': ITTOD + '/in through the out door foto.jpg',
+    },
+    'coda': {
+        'cover': CODA + '/coda portada.jpeg',
+        'fondo': CODA + '/exec-536e8c96-6ae4-4a9f-86cf-7917fcdcbf96.png',
+        'foto': CODA + '/coda foto.jpeg',
+    },
 
     'lavozdelos80': {
         'cover': PRIS1 + '/La voz de los 80 portada.jpg',
@@ -417,7 +449,13 @@ def main():
                 print('%-13s %-7s FALTA  %s' % (album, tipo, origen_rel))
                 continue
 
-            if ancho is None:
+            if ancho is None and origen.lower().endswith(('.png', '.webp', '.avif')):
+                # portada en otro formato: se pasa a JPEG sin cambiar el tamano
+                from PIL import Image
+                Image.open(origen).convert('RGB').save(destino, 'JPEG', quality=92)
+                pix = pymupdf.Pixmap(destino)
+                w, h = pix.width, pix.height
+            elif ancho is None:
                 shutil.copyfile(origen, destino)
                 pix = pymupdf.Pixmap(destino)
                 w, h = pix.width, pix.height

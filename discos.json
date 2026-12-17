@@ -197,7 +197,7 @@
     "disco": "Houses of the Holy",
     "anio": 1973,
     "carpeta": "Led Zeppelin/Houses",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "wywh",
@@ -213,7 +213,7 @@
     "disco": "Physical Graffiti",
     "anio": 1975,
     "carpeta": "Led Zeppelin/Physical",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "songs",
@@ -229,7 +229,7 @@
     "disco": "Presence",
     "anio": 1976,
     "carpeta": "Led Zeppelin/Presence",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "animals",
@@ -253,7 +253,7 @@
     "disco": "In Through the Out Door",
     "anio": 1979,
     "carpeta": "Led Zeppelin/In Through",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "coda",
@@ -261,7 +261,7 @@
     "disco": "Coda",
     "anio": 1982,
     "carpeta": "Led Zeppelin/Coda",
-    "estado": "maqueta"
+    "estado": "publicado"
   },
   {
     "id": "finalcut",

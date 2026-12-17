@@ -79,41 +79,6 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Resena, tracklist y La Seleccion: redactados sin revista de origen, pendientes de revision
 - Duraciones de cada cancion
 
-## Houses of the Holy (Led Zeppelin, 1973)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Physical Graffiti (Led Zeppelin, 1975)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Presence (Led Zeppelin, 1976)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## In Through the Out Door (Led Zeppelin, 1979)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
-## Coda (Led Zeppelin, 1982)
-
-- Carpeta del disco: no existe (sin imagen de la revista ni portada)
-- Portada
-- Edicion, genero y duracion
-- Resena, tracklist y La Seleccion
-
 ## La voz de los '80 (Los Prisioneros, 1984)
 
 - Edicion (no hay imagen de revista). Genero y duracion: tomados de Wikipedia en ingles, no de la revista
@@ -162,7 +127,6 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Signos: 10 de noviembre de 1986, segun Wikipedia en espanol (no nombra el pais) y otras fuentes; Wikipedia en ingles solo da el mes
 - Nada Personal, Let It Be, Help!, Revolver, White Album, Abbey Road, A Hard Day's Night, Led Zeppelin IV, The Wall, Sueno Stereo, Corazones, Cultura de la basura: la pagina da la fecha sin nombrar el pais, se tomo la fecha principal.
 
-
 ## Pink Floyd, seis discos publicados sin revista (Piper, Saucerful, Atom Heart Mother, Obscured, Momentary Lapse, Division Bell)
 
 - Fechas, duraciones, generos y tracklists vienen de Wikipedia en ingles (fecha del Reino Unido). Los tracklists de cinco discos (todos menos Obscured by Clouds) no se leyeron literalmente en la pagina: conviene revisarlos.
@@ -171,4 +135,15 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Obscured by Clouds: la portada que llego mide solo 300x300 px (baja resolucion).
 - A Momentary Lapse of Reason: el pie de la foto dice "Camas en una playa" porque no consta quien aparece.
 - Pies de foto "Pink Floyd" sin ano: no se verifico cuando se tomaron.
+- Los fondos son imagenes de 1672x941 con nombre generico (exec-...), tomadas como fondo por tamano.
+
+## Led Zeppelin, cinco discos publicados sin revista (Houses of the Holy, Physical Graffiti, Presence, In Through the Out Door, Coda)
+
+- Fechas (Reino Unido, salvo Coda), duraciones, generos y tracklists vienen de Wikipedia en ingles. Los tracklists de los cuatro primeros no se leyeron literalmente en la pagina y las duraciones por tema no coinciden del todo con el total, asi que conviene revisarlos. El de Coda si es literal.
+- Houses of the Holy: Wikipedia da 28 de marzo en EE. UU. y 30 de marzo de 1973 en el Reino Unido (se uso el 30). Physical Graffiti: 24 de febrero en EE. UU., 28 de febrero de 1975 en el Reino Unido (se uso el 28). Presence: 31 de marzo en EE. UU., 2 de abril de 1976 en el Reino Unido (se uso el 2 de abril). In Through the Out Door: 22 de agosto en EE. UU., 24 de agosto de 1979 en el Reino Unido (se uso el 24). Coda: 26 de noviembre de 1982, sin pais en la pagina.
+- Physical Graffiti: la division en Disco 1 y Disco 2 (lados 1 y 2 / lados 3 y 4) no se leyo literal en el listado original.
+- Resenas y La Seleccion redactadas por Claude a partir de datos de Wikipedia; sin revision del usuario. Edicion (issue) vacia, no hay revista.
+- Coda: la portada mide 447x447 px y la foto (un recorte de prensa sobre John Bonham) solo 346x578 px, ambas de baja resolucion; el texto del recorte se ve chico.
+- Presence: la foto original traia abajo una franja con texto de copyright; se uso una copia recortada ("presence foto recortada.jpg" en su carpeta, no sube a GitHub). La portada mide 640x631 (no es cuadrada). El pie "Led Zeppelin en directo" se tomo del nombre del archivo (The Song Remains the Same).
+- Pies de foto sin ano: no se verifico cuando se tomaron las fotos.
 - Los fondos son imagenes de 1672x941 con nombre generico (exec-...), tomadas como fondo por tamano.
