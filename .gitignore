@@ -16,3 +16,7 @@
 Zoom_Musical_portable.html
 
 __pycache__/
+
+# skills de Claude Code (no se suben)
+.claude/skills/
+skills-lock.json

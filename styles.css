@@ -1149,61 +1149,54 @@ body[data-tone="dark"] .brand-zoom{ color:#fff; }
 
 /* =========================== HOME =========================== */
 main{ max-width:var(--maxw); margin:0 auto; padding:10px 24px 60px; }
-.home-hero{ position:relative; z-index:2; padding:60px 0 56px; max-width:640px; }
 body{ overflow-x:clip; }
 
-/* ---- carrusel de fondo (ocupa todo el ancho, detras del titulo) ---- */
+/* ---- portada: coverflow con fondo vivo (ocupa todo el ancho) ---- */
 .hero-wrap{
-  position:relative; width:100vw; margin-left:calc(50% - 50vw);
-  padding:0 max(60px, calc((100vw - var(--maxw)) / 2 + 24px));
-  box-sizing:border-box; min-height:440px; margin-bottom:28px; overflow:hidden;
-  display:flex; align-items:center;
+  position:relative; width:100vw; margin-left:calc(50% - 50vw); box-sizing:border-box;
+  padding:34px 24px 26px; margin-bottom:28px; overflow:hidden; text-align:center;
 }
-.hero-slider{ position:absolute; inset:0; z-index:0; }
-.hero-slider[hidden]{ display:none; }
-.hero-track{ display:flex; height:100%; transition:transform .7s cubic-bezier(.4,.1,.2,1); }
-.hero-slide{ position:relative; flex:0 0 100%; height:100%; overflow:hidden; }
-.hero-bg{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-/* velo: oscuro a la izquierda para que el titulo se lea */
-.hero-shade{
-  position:absolute; inset:0;
-  background:linear-gradient(90deg, rgba(10,10,12,.90) 0%, rgba(10,10,12,.72) 45%, rgba(10,10,12,.40) 100%);
+.cf-vivo{
+  position:absolute; inset:0; z-index:0;
+  -webkit-mask-image:linear-gradient(#000 70%, transparent); mask-image:linear-gradient(#000 70%, transparent);
 }
-.hero-inner{
-  position:relative; height:100%; box-sizing:border-box;
-  padding:0 max(60px, calc((100vw - var(--maxw)) / 2 + 24px));
-  display:flex; align-items:center; justify-content:flex-end;
+.cf-vivo i{
+  position:absolute; inset:-40px; background-size:cover; background-position:center;
+  filter:blur(26px) brightness(.45) saturate(1.2); opacity:0; transition:opacity 1s;
 }
-.hero-card{
-  background:none; border:0; padding:0; cursor:pointer; color:#fff; text-align:left;
-  display:flex; flex-direction:column; gap:10px; width:min(250px, 24vw);
-  margin-right:64px; transition:transform .35s cubic-bezier(.2,.8,.3,1);
+.cf-vivo i.on{ opacity:1; }
+.home-hero{ position:relative; z-index:2; max-width:var(--maxw); margin:0 auto; padding:0; }
+.home-hero .home-title{ font-size:clamp(34px,4.6vw,60px); text-shadow:0 2px 18px rgba(0,0,0,.55); }
+.home-hero .home-lead{ margin:12px auto 0; text-shadow:0 1px 10px rgba(0,0,0,.6); }
+.home-hero .kicker{ text-shadow:0 1px 8px rgba(0,0,0,.8); }
+.cf-wrap{ position:relative; z-index:2; max-width:var(--maxw); margin:8px auto 0; overflow-x:clip; }
+.cf-wrap[hidden]{ display:none; }
+.cf-stage{ position:relative; height:min(36vw,400px); min-height:300px; perspective:1200px; touch-action:pan-y; }
+.cf-item{
+  position:absolute; top:50%; left:50%; width:min(300px,44vw); aspect-ratio:1; padding:0; border:0; background:none; cursor:pointer;
+  transition:transform .7s cubic-bezier(.3,.7,.2,1), opacity .7s; transform-style:preserve-3d;
 }
-.hero-card:hover{ transform:translateY(-6px); }
-.hero-cover{ display:block; aspect-ratio:1/1; box-shadow:0 18px 40px rgba(0,0,0,.6); border-radius:2px; overflow:hidden; background:#222; }
-.hero-cover img{ width:100%; height:100%; object-fit:cover; display:block; }
-.hero-cap{ font-size:13px; line-height:1.35; text-shadow:0 1px 6px rgba(0,0,0,.8); }
-.hero-cap b{ display:block; font-family:'Oswald',sans-serif; font-weight:500; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#ffb39c; margin-bottom:2px; }
-.hero-arrow{
-  position:absolute; top:50%; transform:translateY(-50%); z-index:3;
-  width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.4);
-  background:rgba(0,0,0,.35); color:#fff; font-size:28px; line-height:1; cursor:pointer;
-  display:flex; align-items:center; justify-content:center; padding:0 0 4px;
-  transition:background-color .2s ease;
+.cf-item img{
+  width:100%; height:100%; object-fit:cover; display:block; border-radius:2px; box-shadow:0 24px 50px rgba(0,0,0,.7);
+  -webkit-box-reflect:below 4px linear-gradient(transparent 70%, rgba(255,255,255,.2));
 }
-.hero-arrow:hover{ background:rgba(0,0,0,.65); }
-.hero-prev{ left:12px; } .hero-next{ right:12px; }
-.hero-dots{ position:absolute; left:0; right:0; bottom:14px; z-index:3; display:flex; justify-content:center; gap:10px; }
-.hero-dots button{ width:10px; height:10px; padding:0; border-radius:50%; border:1px solid #fff; background:transparent; cursor:pointer; }
-.hero-dots button[aria-current="true"]{ background:#fff; }
+.cf-item:focus-visible{ outline:3px solid var(--accent); outline-offset:6px; }
+.cf-arrow{
+  position:absolute; top:38%; z-index:60; width:48px; height:48px; border-radius:50%;
+  border:1px solid rgba(255,255,255,.4); background:rgba(0,0,0,.4); color:#fff; font-size:28px; line-height:1;
+  cursor:pointer; padding:0 0 4px; transition:background-color .2s ease;
+}
+.cf-arrow:hover{ background:rgba(0,0,0,.7); }
+.cf-prev{ left:16px; } .cf-next{ right:16px; }
+.cf-info{ position:relative; z-index:2; margin:52px 0 0; min-height:70px; text-shadow:0 1px 10px rgba(0,0,0,.7); }
+.cf-art{ display:block; font:500 11px 'Oswald',sans-serif; letter-spacing:.2em; text-transform:uppercase; color:#ffb39c; }
+.cf-info b{ display:block; font-family:var(--font-title); font-style:var(--title-style); font-weight:400; font-size:clamp(26px,3.6vw,40px); margin-top:4px; }
+.hero-wrap .home-hint{ position:relative; z-index:2; margin:18px 0 0; }
 @media (max-width:760px){
-  .hero-wrap{ min-height:400px; padding:0 16px; }
-  .home-hero{ padding-top:36px; }
-  .hero-inner{ padding:24px 16px 0; align-items:flex-start; justify-content:flex-end; }
-  .hero-card{ width:84px; margin-right:0; }
-  .hero-cap{ display:none; }
-  .hero-shade{ background:linear-gradient(180deg, rgba(10,10,12,.88) 0%, rgba(10,10,12,.7) 100%); }
-  .hero-arrow{ display:none; }
+  .hero-wrap{ padding:26px 16px 22px; }
+  .cf-arrow{ display:none; }
+  .cf-stage{ height:260px; min-height:0; }
+  .cf-info{ margin-top:36px; }
 }
 .kicker{
   margin:0 0 10px; font-family:'Oswald',sans-serif; font-size:13px;

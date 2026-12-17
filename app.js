@@ -33,76 +33,102 @@ function buildGrid(){
 }
 
 
-/* ------------------------------------------- home: carrusel de fondo
-   Elige discos al azar entre los que ya tienen portada y fondo. Cada
-   carga de la pagina mezcla distinto. Se corre con las flechas, los
-   puntos, arrastrando o solo cada pocos segundos. */
-const HERO_SLIDES = 6;
-const HERO_MS = 6500;
-let hero = { i: 0, n: 0, timer: null, ids: [] };
+/* ------------------------------------------- home: coverflow con fondo vivo
+   Portadas en 3D que se corren de lado. El fondo se desenfoca con la foto
+   del disco que queda al centro. Se eligen al azar discos que ya tienen
+   portada y fondo; se mueve con flechas, arrastrando o con el teclado.
+   Al apretar la portada del centro se abre el disco; las de los lados
+   se acercan al centro. */
+const CF_MAX = 14;
+const CF_MS = 4500;                 // cada cuantos ms avanza solo
+let cf = { c: 0, list: [], items: [], capa: 0, timer: null, pausa: false };
 
-const existe = (url) => fetch(url, { method: 'HEAD' }).then(r => r.ok).catch(() => false);
+const cargaImg = (url) => new Promise(r => { const i = new Image(); i.onload = () => r(true); i.onerror = () => r(false); i.src = url; });
+const hayArchivo = (url) => fetch(url, { method: 'HEAD' }).then(r => r.ok).catch(() => false);
 
 async function buildHero(){
-  const mezcla = [...ALBUMS].sort(() => Math.random() - 0.5).slice(0, 16);
-  const ok = await Promise.all(mezcla.map(async a =>
-    (await existe(a.cover)) && (await existe(`assets/backgrounds/${a.id}.jpg`)) ? a : null));
-  const elegidos = ok.filter(Boolean).slice(0, HERO_SLIDES);
-  if (elegidos.length < 2) return;                 // sin material suficiente, no se muestra
-  hero.n = elegidos.length; hero.ids = elegidos.map(a => a.id);
-  el('heroTrack').innerHTML = elegidos.map((a, k) => `
-    <div class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="${k + 1} de ${elegidos.length}">
-      <img class="hero-bg" src="${conVersion('assets/backgrounds/' + a.id + '.jpg')}" alt="" ${k ? 'loading="lazy"' : ''}>
-      <div class="hero-shade"></div>
-      <div class="hero-inner">
-        <button class="hero-card" type="button" data-album="${a.id}" aria-label="Abrir ${a.title}, de ${a.artist}">
-          <span class="hero-cover"><img src="${conVersion(a.cover)}" alt="" ${k ? 'loading="lazy"' : ''}></span>
-          <span class="hero-cap"><b>${a.artist}</b>${a.title} &middot; ${a.year}</span>
-        </button>
-      </div>
-    </div>`).join('');
-  el('heroDots').innerHTML = elegidos.map((a, k) =>
-    `<button type="button" data-hero="${k}" aria-label="Ir al disco ${k + 1}"></button>`).join('');
-  el('heroSlider').hidden = false;
-  heroGo(0);
-  heroPlay();
+  const cand = [...ALBUMS].sort(() => Math.random() - 0.5).slice(0, CF_MAX + 8);
+  const ok = await Promise.all(cand.map(async a =>
+    (await cargaImg(conVersion(a.cover))) && (await hayArchivo(`assets/backgrounds/${a.id}.jpg`)) ? a : null));
+  cf.list = ok.filter(Boolean).slice(0, CF_MAX);
+  if (cf.list.length < 3) return;                  // sin material suficiente, no se muestra
+  el('cfStage').innerHTML = cf.list.map((a, j) =>
+    `<button type="button" class="cf-item" data-j="${j}" aria-label="${a.title}, de ${a.artist}">` +
+    `<img src="${conVersion(a.cover)}" alt="" width="500"></button>`).join('');
+  cf.items = [...el('cfStage').children];
+  el('cfWrap').hidden = false;
+  cfGo(0);
+  cfPlay();
 }
 
-function heroGo(k){
-  hero.i = (k + hero.n) % hero.n;
-  el('heroTrack').style.transform = `translateX(${-100 * hero.i}%)`;
-  el('heroDots').querySelectorAll('button').forEach((b, j) =>
-    b.setAttribute('aria-current', String(j === hero.i)));
-}
-function heroPlay(){
-  clearInterval(hero.timer);
+/* avanza solo; se detiene mientras el mouse o el foco estan sobre el carrusel */
+function cfPlay(){
+  clearInterval(cf.timer);
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  hero.timer = setInterval(() => { if (current === null && !document.hidden) heroGo(hero.i + 1); }, HERO_MS);
+  cf.timer = setInterval(() => {
+    if (current === null && !document.hidden && !cf.pausa) cfGo(cf.c + 1);
+  }, CF_MS);
 }
 
-/* arrastrar con el dedo o el mouse */
+function cfGo(n){
+  const L = cf.list, N = L.length;
+  cf.c = (n + N) % N;
+  const movil = innerWidth < 760, paso = movil ? 70 : 150, sep = movil ? 60 : 110;
+  cf.items.forEach((b, j) => {
+    let d = j - cf.c;
+    if (d > N / 2) d -= N;
+    if (d < -N / 2) d += N;
+    const ab = Math.abs(d);
+    b.style.transform = `translate(-50%,-50%) translateX(${d * paso + (d ? Math.sign(d) * sep : 0)}px) ` +
+      `translateZ(${ab ? -220 - ab * 30 : 0}px) rotateY(${Math.max(-60, Math.min(60, -d * 45))}deg)`;
+    b.style.opacity = ab > 3 ? 0 : 1 - ab * 0.18;
+    b.style.zIndex = 50 - ab;
+    b.style.pointerEvents = ab > 3 ? 'none' : 'auto';
+    b.tabIndex = ab > 3 ? -1 : 0;
+  });
+  const a = L[cf.c];
+  el('cfArt').textContent = a.artist;
+  el('cfTit').textContent = a.title + ' \u00b7 ' + a.year;
+  const capas = el('cfVivo').children;
+  cf.capa = 1 - cf.capa;
+  capas[cf.capa].style.backgroundImage = `url(${conVersion('assets/backgrounds/' + a.id + '.jpg')})`;
+  capas[cf.capa].classList.add('on');
+  capas[1 - cf.capa].classList.remove('on');
+}
+
 (function(){
-  const s = () => el('heroSlider');
-  let x0 = null, moved = false;
+  let x0 = null, arrastro = false;
+  const w = () => el('cfWrap');
+  w().addEventListener('mouseenter', () => { cf.pausa = true; });
+  w().addEventListener('mouseleave', () => { cf.pausa = false; });
+  w().addEventListener('focusin', () => { cf.pausa = true; });
+  w().addEventListener('focusout', () => { cf.pausa = false; });
   document.addEventListener('pointerdown', (e) => {
-    if (!e.target.closest('#heroSlider') || e.target.closest('.hero-arrow, .hero-dots')) return;
-    x0 = e.clientX; moved = false;
+    if (e.target.closest('#cfStage')){ x0 = e.clientX; arrastro = false; }
   });
   document.addEventListener('pointerup', (e) => {
     if (x0 === null) return;
     const dx = e.clientX - x0; x0 = null;
-    if (Math.abs(dx) > 50){ moved = true; heroGo(hero.i + (dx < 0 ? 1 : -1)); heroPlay(); }
+    if (Math.abs(dx) > 60){ arrastro = true; cfGo(cf.c + (dx < 0 ? 1 : -1)); cfPlay(); }
   });
-  /* si fue un arrastre, no abre el disco */
   document.addEventListener('click', (e) => {
-    if (moved && e.target.closest('#heroSlider')){ e.stopPropagation(); e.preventDefault(); moved = false; }
-  }, true);
-  document.addEventListener('keydown', (e) => {
-    if (current !== null || !s() || s().hidden) return;
-    if (e.target.closest('input, textarea')) return;
-    if (e.key === 'ArrowRight'){ heroGo(hero.i + 1); heroPlay(); }
-    if (e.key === 'ArrowLeft'){ heroGo(hero.i - 1); heroPlay(); }
+    const it = e.target.closest('.cf-item');
+    if (it){
+      if (arrastro){ arrastro = false; return; }
+      const j = Number(it.dataset.j);
+      if (j === cf.c) openAlbum(cf.list[j].id); else { cfGo(j); cfPlay(); }
+      return;
+    }
+    if (e.target.closest('.cf-prev')){ cfGo(cf.c - 1); cfPlay(); }
+    if (e.target.closest('.cf-next')){ cfGo(cf.c + 1); cfPlay(); }
   });
+  document.addEventListener('keydown', (e) => {
+    if (current !== null || !cf.list.length) return;
+    if (e.target.closest('input, textarea')) return;
+    if (e.key === 'ArrowRight'){ cfGo(cf.c + 1); cfPlay(); }
+    if (e.key === 'ArrowLeft'){ cfGo(cf.c - 1); cfPlay(); }
+  });
+  addEventListener('resize', () => { if (cf.list.length) cfGo(cf.c); });
 })();
 
 /* ------------------------------------------- nav superior
@@ -315,9 +341,6 @@ document.addEventListener('input', (e) => {
 document.addEventListener('click', (e) => {
   const home = e.target.closest('[data-go-home]');
   if (home){ e.preventDefault(); abrirMenu(null); cerrarBurger(); goHome(); return; }
-
-  const hp = e.target.closest('.hero-prev'), hn = e.target.closest('.hero-next'), hd = e.target.closest('[data-hero]');
-  if (hp || hn || hd){ heroGo(hd ? Number(hd.dataset.hero) : hero.i + (hn ? 1 : -1)); heroPlay(); return; }
 
   const burger = e.target.closest('.sw-burger');
   if (burger){
