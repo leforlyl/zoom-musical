@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=2">
   <link rel="icon" type="image/png" sizes="256x256" href="favicon.png?v=2">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-  <link rel="stylesheet" href="styles.css?v=58">
+  <link rel="stylesheet" href="styles.css?v=61">
 </head>
 <body data-theme="home">
 
@@ -31,11 +31,20 @@
   <main>
     <!-- ============ HOME ============ -->
     <section id="home" class="home">
-      <div class="home-hero">
-        <p class="kicker" id="kicker"></p>
-        <h1 class="home-title">Discos que<br>marcaron una época</h1>
-        <p class="home-lead" id="lead"></p>
-        <p class="home-hint"><span class="arrow">&#9660;</span> Haz clic en una portada</p>
+      <div class="hero-wrap">
+        <!-- carrusel de fondo: discos al azar, se corre hacia el lado -->
+        <div class="hero-slider" id="heroSlider" role="region" aria-roledescription="carrusel" aria-label="Discos destacados" hidden>
+          <div class="hero-track" id="heroTrack"></div>
+          <button class="hero-arrow hero-prev" type="button" aria-label="Disco anterior">&#8249;</button>
+          <button class="hero-arrow hero-next" type="button" aria-label="Disco siguiente">&#8250;</button>
+          <div class="hero-dots" id="heroDots"></div>
+        </div>
+        <div class="home-hero">
+          <p class="kicker" id="kicker"></p>
+          <h1 class="home-title">Discos que<br>marcaron una época</h1>
+          <p class="home-lead" id="lead"></p>
+          <p class="home-hint"><span class="arrow">&#9660;</span> Haz clic en una portada</p>
+        </div>
       </div>
 
       <div class="grid" id="grid"></div>
@@ -92,7 +101,7 @@
     <span id="footCount"></span>
   </footer>
 
-<script src="data.js?v=58"></script>
-<script src="app.js?v=58"></script>
+<script src="data.js?v=61"></script>
+<script src="app.js?v=61"></script>
 </body>
 </html>

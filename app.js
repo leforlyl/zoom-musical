@@ -32,6 +32,79 @@ function buildGrid(){
     </button>`).join('');
 }
 
+
+/* ------------------------------------------- home: carrusel de fondo
+   Elige discos al azar entre los que ya tienen portada y fondo. Cada
+   carga de la pagina mezcla distinto. Se corre con las flechas, los
+   puntos, arrastrando o solo cada pocos segundos. */
+const HERO_SLIDES = 6;
+const HERO_MS = 6500;
+let hero = { i: 0, n: 0, timer: null, ids: [] };
+
+const existe = (url) => fetch(url, { method: 'HEAD' }).then(r => r.ok).catch(() => false);
+
+async function buildHero(){
+  const mezcla = [...ALBUMS].sort(() => Math.random() - 0.5).slice(0, 16);
+  const ok = await Promise.all(mezcla.map(async a =>
+    (await existe(a.cover)) && (await existe(`assets/backgrounds/${a.id}.jpg`)) ? a : null));
+  const elegidos = ok.filter(Boolean).slice(0, HERO_SLIDES);
+  if (elegidos.length < 2) return;                 // sin material suficiente, no se muestra
+  hero.n = elegidos.length; hero.ids = elegidos.map(a => a.id);
+  el('heroTrack').innerHTML = elegidos.map((a, k) => `
+    <div class="hero-slide" role="group" aria-roledescription="diapositiva" aria-label="${k + 1} de ${elegidos.length}">
+      <img class="hero-bg" src="${conVersion('assets/backgrounds/' + a.id + '.jpg')}" alt="" ${k ? 'loading="lazy"' : ''}>
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <button class="hero-card" type="button" data-album="${a.id}" aria-label="Abrir ${a.title}, de ${a.artist}">
+          <span class="hero-cover"><img src="${conVersion(a.cover)}" alt="" ${k ? 'loading="lazy"' : ''}></span>
+          <span class="hero-cap"><b>${a.artist}</b>${a.title} &middot; ${a.year}</span>
+        </button>
+      </div>
+    </div>`).join('');
+  el('heroDots').innerHTML = elegidos.map((a, k) =>
+    `<button type="button" data-hero="${k}" aria-label="Ir al disco ${k + 1}"></button>`).join('');
+  el('heroSlider').hidden = false;
+  heroGo(0);
+  heroPlay();
+}
+
+function heroGo(k){
+  hero.i = (k + hero.n) % hero.n;
+  el('heroTrack').style.transform = `translateX(${-100 * hero.i}%)`;
+  el('heroDots').querySelectorAll('button').forEach((b, j) =>
+    b.setAttribute('aria-current', String(j === hero.i)));
+}
+function heroPlay(){
+  clearInterval(hero.timer);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  hero.timer = setInterval(() => { if (current === null && !document.hidden) heroGo(hero.i + 1); }, HERO_MS);
+}
+
+/* arrastrar con el dedo o el mouse */
+(function(){
+  const s = () => el('heroSlider');
+  let x0 = null, moved = false;
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.target.closest('#heroSlider') || e.target.closest('.hero-arrow, .hero-dots')) return;
+    x0 = e.clientX; moved = false;
+  });
+  document.addEventListener('pointerup', (e) => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50){ moved = true; heroGo(hero.i + (dx < 0 ? 1 : -1)); heroPlay(); }
+  });
+  /* si fue un arrastre, no abre el disco */
+  document.addEventListener('click', (e) => {
+    if (moved && e.target.closest('#heroSlider')){ e.stopPropagation(); e.preventDefault(); moved = false; }
+  }, true);
+  document.addEventListener('keydown', (e) => {
+    if (current !== null || !s() || s().hidden) return;
+    if (e.target.closest('input, textarea')) return;
+    if (e.key === 'ArrowRight'){ heroGo(hero.i + 1); heroPlay(); }
+    if (e.key === 'ArrowLeft'){ heroGo(hero.i - 1); heroPlay(); }
+  });
+})();
+
 /* ------------------------------------------- nav superior
    Barra de cabecera: Grupos y Decadas abren un panel con chips (bandas o
    decadas) y la lista de discos; las demas secciones todavia no tienen
@@ -243,6 +316,9 @@ document.addEventListener('click', (e) => {
   const home = e.target.closest('[data-go-home]');
   if (home){ e.preventDefault(); abrirMenu(null); cerrarBurger(); goHome(); return; }
 
+  const hp = e.target.closest('.hero-prev'), hn = e.target.closest('.hero-next'), hd = e.target.closest('[data-hero]');
+  if (hp || hn || hd){ heroGo(hd ? Number(hd.dataset.hero) : hero.i + (hn ? 1 : -1)); heroPlay(); return; }
+
   const burger = e.target.closest('.sw-burger');
   if (burger){
     const abierto = el('switcher').classList.toggle('is-open');
@@ -310,6 +386,7 @@ function buildCatalogTexts(){
 buildCatalogTexts();
 buildGrid();
 buildSwitcher();
+buildHero();
 markSwitcher();
 
 const start = location.hash.slice(1);
