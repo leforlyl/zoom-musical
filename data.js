@@ -24,7 +24,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "Please Please Me",
   photo: 'assets/photos/pleasepleaseme.jpg',
-  photoCaption: 'The Beatles',
+  photoCaption: 'Los cuatro Beatles posando juntos',
   resena: [
     "Please Please Me (1963) es el disco con el que The Beatles debutaron en larga duración. Abre con \"I Saw Her Standing There\" y cierra con \"Twist and Shout\", y en el medio reúne catorce canciones de ritmo directo, coros pegajosos y una energía de banda que toca en vivo.",
     "Es un álbum corto y sin adornos, hecho de estribillos simples y guitarras al frente. Incluye \"Love Me Do\" y la canción que le da título, y deja ver el sonido con el que el grupo empezó a conquistar al público británico."
@@ -69,7 +69,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "With the Beatles",
   photo: 'assets/photos/withthebeatles.jpg',
-  photoCaption: 'The Beatles',
+  photoCaption: 'The Beatles saludando desde la escalera de un avión',
   resena: [
     "With the Beatles (1963) es el segundo disco de The Beatles y salió en noviembre de ese año. Reúne catorce canciones que mezclan composiciones propias, como \"It Won't Be Long\" y \"All My Loving\", con versiones de temas de otros autores, como \"Roll Over Beethoven\" y \"Money (That's What I Want)\".",
     "Su portada en blanco y negro, con los cuatro rostros medio en sombra, se volvió una de las imágenes más reconocibles del grupo. El disco suena más seguro y más pulido que el debut, con coros más trabajados y un cierre muy enérgico."
@@ -114,7 +114,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "A Hard Day's Night",
   photo: 'assets/photos/harddaysnight.jpg',
-  photoCaption: 'The Beatles',
+  photoCaption: 'The Beatles corriendo por una calle',
   resena: [
     "A Hard Day's Night (1964) es el disco que acompaña la película del mismo nombre. En su versión británica tiene trece canciones, todas firmadas por Lennon y McCartney, y abre con ese acorde inicial de guitarra que lo hizo inmediatamente reconocible.",
     "El álbum pasa de temas rápidos como \"Can't Buy Me Love\" a baladas como \"If I Fell\" y \"And I Love Her\". Es un disco compacto, ágil y lleno de melodías, que muestra al grupo ya con una voz propia como compositor."
@@ -158,7 +158,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "Beatles for Sale",
   photo: 'assets/photos/beatlesforsale.jpg',
-  photoCaption: 'The Beatles',
+  photoCaption: 'The Beatles, retrato en blanco y negro',
   resena: [
     "Beatles for Sale (1964) salió en diciembre, apenas meses después de A Hard Day's Night. Tiene catorce canciones entre temas propios, como \"No Reply\" y \"Eight Days a Week\", y versiones de clásicos del rock and roll, como \"Rock and Roll Music\" y \"Kansas City / Hey-Hey-Hey-Hey!\".",
     "Su tono es más sobrio que el de los discos anteriores, con letras más melancólicas en canciones como \"I'm a Loser\" y \"Baby's in Black\". La portada, con los cuatro integrantes de cerca y con gesto serio, acompaña ese ánimo más reposado."
@@ -246,7 +246,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "Rubber Soul",
   photo: 'assets/photos/rubbersoul.jpg',
-  photoCaption: 'The Beatles',
+  photoCaption: 'The Beatles frente a una catedral',
   resena: [
     "Rubber Soul (1965) es el disco en que The Beatles empezaron a sonar distinto. Con catorce canciones, mezcla guitarras acústicas, armonías vocales y letras más personales, en temas como \"Norwegian Wood (This Bird Has Flown)\", \"Nowhere Man\" e \"In My Life\".",
     "Se nota un grupo que ya no busca solo el estribillo rápido: hay más matices, arreglos más cuidados y canciones que piden escucharse con calma. Muchos lo consideran el paso previo a sus discos más experimentales."
@@ -421,7 +421,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'The Piper at the Gates of Dawn',
   photo: 'assets/photos/pipergates.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Pink Floyd brindando y cortando una torta',
   resena: [
     'El debut de Pink Floyd se grabó en los estudios EMI de Abbey Road, en Londres, entre febrero y mayo de 1967, con Norman Smith como productor. Syd Barrett escribió casi todas las canciones, y su mirada de cuento infantil, de espacio y de fantasía le da al disco un tono que no se parece a ningún otro de la época.',
     'Entre canciones breves y juguetonas aparece Interstellar Overdrive, una pieza de casi diez minutos que deja a la banda improvisar sin red. Ese contraste entre lo ingenuo y lo vertiginoso es lo que hace de este álbum el retrato de un grupo recién nacido, todavía con Barrett al frente.'
@@ -524,7 +524,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'A Saucerful of Secrets',
   photo: 'assets/photos/saucerful.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Pink Floyd en una sesión de fotos con telas rosadas',
   resena: [
     'El segundo disco de Pink Floyd es un álbum de transición. David Gilmour se sumó en diciembre de 1967 como quinto integrante y Syd Barrett dejó la banda a fines de enero de 1968, así que el grupo grabó este trabajo entre dos épocas. Norman Smith produjo de nuevo, y Gilmour participa en todas las canciones salvo dos.',
     'La pieza que da nombre al disco, de casi doce minutos y dividida en cuatro secciones, muestra a la banda cambiando las canciones cortas por construcciones largas de ruido, silencio y coros. Set the Controls for the Heart of the Sun es el único tema en el que tocan los cinco.'
@@ -646,7 +646,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Led Zeppelin I',
   photo: 'assets/photos/ledzeppelin1.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin, retrato en blanco y negro',
   resena: [
     'El debut de Led Zeppelin llegó en 1969 como una declaración de principios: el blues de raíz llevado a un volumen y una intensidad que hasta entonces no se escuchaban. La guitarra y la producción de Jimmy Page marcan el rumbo, la voz de Robert Plant se mueve entre el susurro y el grito, y la base de John Paul Jones y John Bonham le da al disco un peso que parece venir de otro lugar.',
     'Entre canciones eléctricas de ataque directo, momentos de calma casi folk y largas improvisaciones que dejan respirar a la banda, el álbum muestra un grupo que ya sabe lo que quiere ser. Es el punto de partida de una de las carreras más influyentes del rock, con el dirigible de la portada como emblema.'
@@ -684,7 +684,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Led Zeppelin II',
   photo: 'assets/photos/ledzeppelin2.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin con placas de discos',
   resena: [
     'Led Zeppelin II salió el mismo año que el debut y lleva su fórmula todavía más lejos: riffs más pesados, una banda más ajustada y un sonido que se siente hecho para el escenario. Gestado entre giras, el disco captura la energía de un grupo en pleno ascenso y le da forma a lo que después se llamaría hard rock.',
     'Hay cambios de dinámica, solos de guitarra de gran personalidad, un bajo y una batería que empujan sin descanso y una voz que se atreve con todo. Es un álbum directo y potente, con canciones que siguen marcando la pauta de cómo debe sonar una guitarra eléctrica.'
@@ -764,7 +764,8 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Atom Heart Mother',
   photo: 'assets/photos/atomheart.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Pink Floyd, retrato en blanco y negro',
+  photoPos: 'center 22%',
   resena: [
     'Atom Heart Mother se grabó en los estudios EMI de Abbey Road entre marzo y julio de 1970, y fue el primer disco de Pink Floyd en llegar al número uno de las listas británicas. Ocupa todo el primer lado una suite con el mismo nombre del álbum, de casi veinticuatro minutos y seis partes.',
     'Para esa pieza la banda trabajó con Ron Geesin, coautor de la composición, y con el coro de John Alldis, que toma buena parte de las melodías principales. El segundo lado vuelve a un formato más cercano a la canción, con tres temas del grupo y el collage sonoro de Alan\'s Psychedelic Breakfast, de trece minutos.'
@@ -800,7 +801,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Led Zeppelin III',
   photo: 'assets/photos/ledzeppelin3.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin frente a un muro de piedra',
   resena: [
     'Con Led Zeppelin III la banda sorprendió al girar hacia lo acústico. Tras una temporada de retiro en el campo, en una cabaña de Gales, el grupo cambió parte de la electricidad por guitarras acústicas, mandolinas y banjos, sin perder la fuerza que lo definía.',
     'El resultado es un disco más variado y más íntimo: arranca con un grito de batalla, se detiene en baladas y piezas de aire folk, y vuelve al blues pesado cuando hace falta. Mostró que el grupo podía ser contundente sin subir el volumen, y abrió el camino hacia su obra más ambiciosa.'
@@ -874,7 +875,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Led Zeppelin IV',
   photo: 'assets/photos/ledzeppelin4.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin, retrato sobre fondo celeste',
   resena: [
     'El cuarto disco de Led Zeppelin no lleva título ni el nombre de la banda en la carátula: cada integrante eligió un símbolo propio, y la música tuvo que hablar sola. Es el álbum donde todas las facetas del grupo (el rock pesado, el folk, el blues y un aire casi mítico) conviven en un equilibrio difícil de repetir.',
     'Del golpe seco de la batería de Bonham a la suavidad de las guitarras acústicas, el disco pasa de la furia a la contemplación sin perder unidad. Contiene algunas de las canciones más conocidas del grupo, y suele figurar entre los discos de rock más queridos y citados de todos los tiempos.'
@@ -911,7 +912,8 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Obscured by Clouds',
   photo: 'assets/photos/obscured.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Pink Floyd con guitarras acústicas',
+  photoPos: 'center 8%',
   resena: [
     'Obscured by Clouds nació como banda sonora de la película La Vallée. Pink Floyd lo grabó entre febrero y abril de 1972 en el Château d\'Hérouville, en Francia, y lo mezcló en Londres a comienzos de abril. La producción corrió por cuenta de la propia banda.',
     'Al ser música pensada para el cine, el disco alterna temas instrumentales con canciones más breves y directas, de aire folk y rock. Es un álbum corto y sin grandes pretensiones, que muestra a un grupo trabajando con calma entre dos de sus discos más ambiciosos.'
@@ -991,7 +993,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Houses of the Holy',
   photo: 'assets/photos/housesoftheholy.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin, retrato en blanco y negro',
   resena: [
     'Houses of the Holy se grabó entre diciembre de 1971 y agosto de 1972, en parte con el estudio móvil de los Rolling Stones instalado en Stargroves y en Headley Grange, y en parte en los estudios Island y Olympic de Londres. Jimmy Page produjo el disco y Eddie Kramer se encargó de la mezcla.',
     'La canción que da nombre al álbum se grabó en esas sesiones pero quedó fuera, y recién se publicó en Physical Graffiti, en 1975. Aun así, el disco muestra a la banda abriéndose a terrenos nuevos dentro del hard rock, con pasajes de aire más cercano al art rock.'
@@ -1031,6 +1033,7 @@ const ALBUMS = [
   navLabel: 'Wish You Were Here',
   photo: 'assets/photos/wywh.jpg',
   photoCaption: 'Afiche de concierto de Pink Floyd',
+  photoPos: 'center 22%',
   resena: [
     'Wish You Were Here (1975) convierte la ausencia en una experiencia sonora. Sus guitarras expresivas y largos pasajes instrumentales evocan la distancia entre las personas, mientras la banda cuestiona la industria musical.',
     'La suite Shine On You Crazy Diamond aporta una dimensión monumental; la canción que da título al álbum, en cambio, es íntima y directa. La obra une nostalgia, crítica y una necesidad profunda de conexión humana.'
@@ -1111,6 +1114,7 @@ const ALBUMS = [
   navLabel: 'Songs in the Key of Life',
   photo: 'assets/photos/songs.jpg',
   photoCaption: 'Stevie Wonder en estudio, 1976',
+  photoPos: 'center 30%',
   resena: [
     'Songs in the Key of Life es la obra cumbre de Stevie Wonder y uno de los discos más ambiciosos de la música popular. Publicado en 1976, es un viaje sonoro y espiritual que combina soul, funk, R&amp;B, jazz y pop con una diversidad, una calidez y una claridad de propósito pocas veces igualadas.',
     'Más que una colección de canciones, es un retrato panorámico de la vida: el amor, la fe, la injusticia social, la alegría cotidiana y la búsqueda de un mundo más justo conviven en un flujo musical elogioso y vibrante.',
@@ -1291,7 +1295,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'In Through the Out Door',
   photo: 'assets/photos/inthroughtheoutdoor.jpg',
-  photoCaption: 'Led Zeppelin',
+  photoCaption: 'Led Zeppelin en un campo',
   resena: [
     'In Through the Out Door se grabó en tres semanas, entre noviembre y diciembre de 1978, en los estudios Polar de Estocolmo, y después se mezcló en el estudio que Jimmy Page tenía en su casa de Plumpton. John Paul Jones coescribió seis de las siete canciones, y eso se nota en el protagonismo de los teclados.',
     'El disco suena más abierto y sintetizado que los anteriores. Carouselambra, de más de diez minutos, es su pieza más larga, y All My Love y Fool in the Rain muestran un lado más melódico del grupo.'
@@ -1330,6 +1334,7 @@ const ALBUMS = [
   navLabel: 'Coda',
   photo: 'assets/photos/coda.jpg',
   photoCaption: 'Recorte de prensa sobre John Bonham',
+  photoPos: 'center 15%',
   resena: [
     'Coda se publicó para cumplir compromisos contractuales con Atlantic Records y para cubrir reclamos de impuestos por ganancias anteriores. Reúne material que había quedado fuera de los discos de estudio, junto a registros en vivo, y no es un álbum pensado como un conjunto.',
     'We\'re Gonna Groove se grabó en vivo en el Royal Albert Hall el 9 de enero de 1970, y Wearing and Tearing salió de las sesiones de Polar de noviembre de 1978. Bonzo\'s Montreux, firmada por John Bonham, es una pieza de batería con efectos.'
@@ -1368,7 +1373,7 @@ const ALBUMS = [
   issue: 'N.&ordm; 27 &middot; Primavera 1983',
   navLabel: 'The Final Cut',
   photo: 'assets/photos/finalcut.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Tres integrantes de Pink Floyd',
   resena: [
     'Con The Final Cut, Pink Floyd entrega en 1983 su obra más sombría, introspectiva y explícitamente política. Concebido en gran medida por Roger Waters, el álbum retoma el hilo de The Wall, pero desde una perspectiva más directa y despojada: la guerra, la memoria y la fractura emocional (tanto individual como colectiva) se convierten aquí en el eje de un relato amargo y profundamente humano.',
     'A lo largo de sus doce piezas, el disco traza un mosaico de recuerdos, pérdidas y desilusiones, con la guerra de las Malvinas como sombra contemporánea y la herencia de la Segunda Guerra Mundial latiendo en el trasfondo. La música, contenida y de gran carga atmosférica, privilegia la canción y la narración, con arreglos sobrios, orquestaciones precisas y la voz de Waters en primer plano, igual de vulnerable que combativa.',
@@ -1449,7 +1454,7 @@ const ALBUMS = [
   issue: '',
   navLabel: "La voz de los '80",
   photo: 'assets/photos/lavozdelos80.jpg',
-  photoCaption: 'Los Prisioneros',
+  photoCaption: 'Los Prisioneros junto a unos barriles',
   resena: [
     "Con La voz de los '80, Los Prisioneros debutaron en 1984 con un pop de sonido austero y letras directas, escritas desde la mirada de jóvenes que veían su país sin adornos. Las canciones hablan de la calle, la televisión, el consumo y la identidad latinoamericana, con una ironía afilada y estribillos que se pegan al primer escucha.",
     'El álbum fijó el tono del grupo: temas breves, humor ácido y una distancia crítica frente al mundo que los rodeaba. Con el tiempo se convirtió en un clásico del rock en español y en un retrato de su época.'
@@ -1565,7 +1570,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Pateando piedras',
   photo: 'assets/photos/pateandopiedras.jpg',
-  photoCaption: 'Los Prisioneros',
+  photoCaption: 'Los Prisioneros en un vagón de metro',
   resena: [
     'Pateando piedras (1986) es el segundo disco de Los Prisioneros y el que los consolidó como la voz de toda una generación. Sus canciones miran de frente la desigualdad, la falta de oportunidades y las ganas de salir adelante, con un pop directo y melodías que se aprenden a la primera.',
     'Entre himnos de estribillo claro, momentos más íntimos y letras de enojo contenido, el álbum se volvió una referencia del rock chileno y latinoamericano. Décadas después sigue siendo un símbolo de su época y de las que vinieron.'
@@ -1646,7 +1651,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'La cultura de la basura',
   photo: 'assets/photos/culturabasura.jpg',
-  photoCaption: 'Los Prisioneros',
+  photoCaption: 'Los Prisioneros de negro sobre un muro',
   resena: [
     'La cultura de la basura (1987) muestra a Los Prisioneros con una mirada todavía más ácida. El disco observa con humor y rabia el consumo, la televisión y la superficialidad, y lo hace con canciones de estribillo contundente.',
     'Con catorce temas, alterna himnos directos, piezas más livianas y momentos de ironía. Es un álbum de ritmo ágil y letras que apuntan sin rodeos a la sociedad de su tiempo.'
@@ -1691,6 +1696,7 @@ const ALBUMS = [
   navLabel: 'Doble Vida',
   photo: 'assets/photos/doblevida.jpg',
   photoCaption: 'Soda Stereo, 1988',
+  photoPos: 'center 8%',
   resena: [
     'Con Doble Vida, Soda Stereo consolida su madurez artística y abre una nueva etapa dentro del rock en español. El trío profundiza su exploración urbana, sumergiéndose en las tensiones de la gran ciudad, la soledad, el deseo y la convivencia de mundos opuestos (la calma y el vértigo, lo íntimo y lo colectivo) que dan sentido al título del álbum.',
     'Con una producción cuidada, texturas más densas y un equilibrio impecable entre tensión rockera y sensibilidad pop, el disco ofrece algunas de las canciones más emblemáticas del grupo, como "En la Ciudad de la Furia" y "Corazón Delator". Doble Vida es un álbum ambicioso, atmosférico y profundamente porteño, que confirma a Soda Stereo como la banda más influyente de su generación.'
@@ -1768,7 +1774,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'Corazones',
   photo: 'assets/photos/corazones.jpg',
-  photoCaption: 'Los Prisioneros',
+  photoCaption: 'Los Prisioneros, retrato con detalles en rojo',
   resena: [
     'Corazones (1990) cambia el tono: Los Prisioneros dejan atrás el enojo de sus primeros discos y se vuelven hacia el amor, el desencuentro y las relaciones íntimas. Producido por Gustavo Santaolalla, el álbum suena más cuidado y reflexivo.',
     'Abre con "Tren al sur", una de sus canciones más recordadas, y cierra con un vals triste. Entre medio hay baladas y canciones de ritmo más vivo, con letras de corazón expuesto. Marcó un antes y un después para el grupo.'
@@ -1847,7 +1853,7 @@ const ALBUMS = [
   issue: '',
   navLabel: 'The Division Bell',
   photo: 'assets/photos/divisionbell.jpg',
-  photoCaption: 'Pink Floyd',
+  photoCaption: 'Tres integrantes de Pink Floyd en una terraza',
   resena: [
     'The Division Bell se grabó a lo largo de 1993, entre enero y diciembre, en varios lugares de Londres como Britannia Row, Astoria y Abbey Road, además de Metropolis y The Creek. David Gilmour y Bob Ezrin firmaron la producción.',
     'Es un disco de tonos calmados y atmósferas amplias, con letras escritas en parte por Polly Samson. Richard Wright canta en Wearing the Inside Out, Keep Talking incluye fragmentos de la voz de Stephen Hawking, y el álbum termina con High Hopes, el tema más largo, de más de ocho minutos.'

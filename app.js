@@ -253,7 +253,7 @@ function paint(a){
   el('meta').innerHTML   = meta;
   el('meta').hidden      = !meta;
   el('photo').innerHTML  = a.photo
-    ? `<img src="${conVersion(a.photo)}" alt="${a.photoCaption}">` : '';
+    ? `<img src="${conVersion(a.photo)}" alt="${a.photoCaption}"${a.photoPos ? ` style="object-position:${a.photoPos}"` : ''}>` : '';
   el('photoCaption').innerHTML = a.photoCaption;
 
   el('resena').innerHTML = a.resena.map(p => `<p>${p}</p>`).join('');
