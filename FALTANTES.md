@@ -147,3 +147,12 @@ Datos y materiales que la revista o la carpeta no traen. Los campos quedan vacio
 - Presence: la foto original traia abajo una franja con texto de copyright; se uso una copia recortada ("presence foto recortada.jpg" en su carpeta, no sube a GitHub). La portada mide 640x631 (no es cuadrada). El pie "Led Zeppelin en directo" se tomo del nombre del archivo (The Song Remains the Same).
 - Pies de foto sin ano: no se verifico cuando se tomaron las fotos.
 - Los fondos son imagenes de 1672x941 con nombre generico (exec-...), tomadas como fondo por tamano.
+
+## Pies de foto (investigacion de contexto, diciembre 2026)
+
+- Respaldados por fuente: Rubber Soul (Duomo de Milan, junio de 1965), Let It Be (azotea de Apple, 30 de enero de 1969), Wish You Were Here (afiche del Paramount Theatre, 22 de octubre de 1971, por el texto del afiche), Presence (el original traia el texto de copyright de The Song Remains the Same, 1976), Pateando piedras (metro de Santiago, fotografo Jorge Brantmayer; el ano de la sesion no consta), Sgt. Pepper (sesion del 30 de marzo de 1967, no se confirmo que sea esa toma exacta), A Momentary Lapse of Reason (montaje de camas en Saunton Sands, 1987; no se confirmo que sea esa toma), Coda (muerte de Bonham, 25 de septiembre de 1980).
+- Con "hacia AAAA": el ano es el del disco, no esta verificado para la foto. Hay que confirmarlos con quien tenga la fuente.
+- A Saucerful of Secrets: una sola fuente atribuye la sesion rosa a Michael Ochs, Los Angeles, 1968; no se uso el nombre.
+- The Final Cut: el hombre barbudo de la foto no parece integrante de la banda, por eso el pie no dice "Pink Floyd".
+- Led Zeppelin III: el pie no lleva ano (la camiseta de Bonham dice 77, no consta la fecha de la foto).
+- No se pudo hacer busqueda inversa de imagen; ayudaria para las fotos sin fuente.
