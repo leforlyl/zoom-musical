@@ -255,6 +255,17 @@ function paint(a){
   el('photo').innerHTML  = a.photo
     ? `<img src="${conVersion(a.photo)}" alt="${a.photoCaption}"${a.photoPos ? ` style="object-position:${a.photoPos}"` : ''}>` : '';
   el('photoCaption').innerHTML = a.photoCaption;
+  /* el marco se adapta a la foto: las apaisadas se ven enteras (hasta 16:9) y
+     las verticales se recortan a 4:3 (photoPos elige que parte se ve) */
+  const imFoto = el('photo').querySelector('img');
+  el('photo').style.aspectRatio = '';
+  if (imFoto){
+    const ajustar = () => {
+      const r = imFoto.naturalWidth / imFoto.naturalHeight;
+      el('photo').style.aspectRatio = (r < 1.2 ? 4 / 3 : Math.min(r, 16 / 9)).toFixed(3);
+    };
+    imFoto.complete ? ajustar() : imFoto.addEventListener('load', ajustar);
+  }
 
   el('resena').innerHTML = a.resena.map(p => `<p>${p}</p>`).join('');
 
